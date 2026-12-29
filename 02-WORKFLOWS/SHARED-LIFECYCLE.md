@@ -1,198 +1,80 @@
 # Shared Project Lifecycle
 
-**Stage:** 2 — Project Routing and Lifecycle Workflows  
-**Status:** Initial implementation  
+**Stage:** 2 — Project Routing and Lifecycle Workflows
+**Status:** Initial implementation; progress visibility rules added, validation pending
 **Purpose:** Provide a common operating rhythm across project types without forcing identical methods or deliverables.
 
 ## Lifecycle overview
-
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
 
-The lifecycle is iterative. Teams may revisit earlier stages when evidence, constraints, or user needs change. A small task may combine or skip formal activities when the risk and scope justify it; do not create process overhead for its own sake.
+The lifecycle is iterative. Teams may revisit earlier stages when evidence, constraints, or user needs change. A small task may combine or skip formal activities when risk and scope justify it; do not create process overhead for its own sake.
+
+## Project visibility
+For substantial projects, show a compact tracker at setup and update it at meaningful checkpoints:
+- Current phase and activity.
+- Phase status: Not started / In progress / Awaiting user or client input / Blocked / Complete.
+- Completed work and evidence.
+- Material unknowns and decisions requiring approval.
+- Next action and expected output.
+
+Do not display a long tracker in every reply. Keep it current at milestones and whenever the user asks. A stage is complete only when its exit check is met; writing a report does not equal approval or validation.
 
 ## 1. Discover
-
-**Goal:** Understand the context and the problem before choosing a solution.
-
-Typical activities:
-- Review the brief, existing artefacts, project history, and available data.
-- Understand the organisation, product/service, audience, users, and stakeholders.
-- Research the market, category, competitors, technology, or current experience where relevant.
-- Identify pain points, opportunities, constraints, dependencies, and risks.
-- Separate observations, sourced facts, user statements, and assumptions.
-
-Possible outputs:
-- Discovery notes.
-- Existing-state audit.
-- Research findings and source log.
-- Stakeholder/user map.
-- Initial problem framing and risk list.
-
-**Exit check:** The problem space and major unknowns are clear enough to define the work. If not, continue discovery or ask for access/information.
+**Goal:** Understand context and the problem before choosing a solution.
+Activities: review the brief and artefacts; understand organisation, audience, users and stakeholders; research relevant market/category/technology/current experience; identify pain points, opportunities, constraints and risks; separate sourced facts, observations, user statements and assumptions.
+Possible outputs: discovery notes, existing-state audit, research/source log, stakeholder map, initial problem framing and risk list.
+**Exit check:** The problem space and major unknowns are clear enough to define the work. If not, continue targeted discovery or ask for access/information that cannot be obtained independently.
 
 ## 2. Define
-
 **Goal:** Agree what should be achieved and what is in or out of scope.
-
-Typical activities:
-- Define the problem, audience, user needs, and desired outcomes.
-- Translate the brief into requirements and constraints.
-- Prioritise needs and distinguish essential from optional scope.
-- Define success measures and acceptance criteria.
-- Map key journeys, use cases, content needs, or communication objectives.
-- Identify dependencies, decision owners, risks, and approval points.
-
-Possible outputs:
-- Project brief or brief refinement.
-- Requirements / scope.
-- User needs and use cases.
-- Success measures.
-- Prioritised backlog or deliverable list.
-- Decision and open-question log.
-
+Activities: define problem, audience and user needs; translate brief into requirements and constraints; prioritise essential and optional scope; define success measures and acceptance criteria; map key journeys/use cases/content needs; identify dependencies, decision owners and approval points.
+Possible outputs: refined brief, requirements/scope, user needs/use cases, success measures, prioritised backlog, decision/open-question log.
 **Exit check:** The team can explain what is being solved, for whom, why, and how completion will be judged.
 
 ## 3. Explore
-
-**Goal:** Generate and evaluate viable approaches before committing to one.
-
-Typical activities:
-- Explore concepts, information structures, user journeys, content approaches, and technical options.
-- Review relevant references and category conventions.
-- Compare options against user value, business goals, feasibility, accessibility, and constraints.
-- Identify risks and test uncertain assumptions early.
-- Recommend a direction with rationale and trade-offs.
-
-Possible outputs:
-- Concept territories or solution options.
-- Sitemap / information architecture.
-- User flows or service maps.
-- Wireframes or low-fidelity prototypes.
-- Technical options and feasibility notes.
-- Recommended direction and decision record.
-
-**Exit check:** A viable direction is selected or a focused experiment is defined to resolve remaining uncertainty.
+**Goal:** Generate and evaluate viable approaches before committing.
+Activities: explore concepts, information structures, journeys, content and technical options; review references and category conventions; compare options against user value, business goals, feasibility, accessibility and constraints; test uncertain assumptions early; recommend a direction with rationale and trade-offs.
+Possible outputs: concept territories, sitemap/IA, user flows, wireframes/low-fi prototypes, technical options, recommended direction and decision record.
+**Exit check:** A viable direction is selected or a focused experiment is defined.
 
 ## 4. Design
-
 **Goal:** Turn the selected direction into a coherent, usable and sufficiently detailed solution.
-
-Typical activities depend on the project family:
-- Define visual, verbal, interaction, content, or motion direction.
-- Establish relevant foundations, patterns, components, and design rules.
-- Design key screens, pages, assets, states, and responsive behaviours.
-- Check real content, edge cases, accessibility, and consistency.
-- Document rationale and unresolved trade-offs.
-
-Possible outputs:
-- Design concepts and rationale.
-- Wireframes and high-fidelity designs.
-- Brand or campaign systems.
-- Motion boards / storyboards.
-- Content and interaction specifications.
-- Component and state definitions.
-
-**Exit check:** The design is complete enough for meaningful validation, prototyping, production, or implementation. Approval is required where the project governance calls for it.
+Activities: define visual/verbal/interaction/content/motion direction; establish foundations, patterns and components; design key screens/pages/assets/states and responsive behaviours; check real content, edge cases, accessibility and consistency; document rationale and trade-offs.
+Possible outputs: design concepts and rationale, wireframes and high-fidelity designs, brand/campaign systems, motion boards/storyboards, content/interaction specifications, component/state definitions.
+**Exit check:** The design is complete enough for meaningful validation, prototyping, production or implementation. Obtain approvals required by project governance.
 
 ## 5. Prototype / Build
-
-**Goal:** Make the solution tangible and testable, or produce the agreed deliverables.
-
-Typical activities:
-- Build prototypes, code, layouts, assets, content, or production files.
-- Follow approved design and technical specifications.
-- Use maintainable, accessible, secure and appropriate implementation methods.
-- Keep work in a reversible environment where possible.
-- Track deviations, dependencies, and changes from the approved direction.
-
-Possible outputs:
-- Interactive prototype.
-- Working application or website.
-- Production-ready design files.
-- Final artwork / animation / presentation.
-- Implementation notes and change log.
-
-**Exit check:** The solution or deliverable is ready for validation against the agreed requirements.
+**Goal:** Make the solution tangible and testable or produce agreed deliverables.
+Activities: build prototypes, code, layouts, assets, content or production files; follow approved design and technical specifications; use maintainable, accessible, secure methods; keep work reversible where possible; track deviations and dependencies.
+Possible outputs: interactive prototype, working website/application, production-ready design files, final artwork/animation/presentation, implementation notes and change log.
+**Exit check:** The solution is ready for validation against agreed requirements.
 
 ## 6. Validate
-
-**Goal:** Check that the work meets its intended purpose and is safe and fit for its intended use.
-
-Typical checks:
-- Requirements and acceptance criteria.
-- User task completion, usability, and comprehension.
-- Accessibility and inclusive use.
-- Responsive behaviour and real content.
-- Visual, brand, content, and interaction consistency.
-- Functional, browser/device, performance, security, and privacy checks where applicable.
-- Production quality, file integrity, export settings, and licensing where relevant.
-
-Possible outputs:
-- QA checklist and results.
-- Usability findings.
-- Defect and risk log.
-- Accessibility review.
-- Sign-off recommendation.
-
+**Goal:** Check that work meets its intended purpose and is fit for use.
+Checks: requirements and acceptance criteria; user task completion/usability/comprehension; accessibility; responsive behaviour and real content; visual/brand/content/interaction consistency; functional, browser/device, performance, security and privacy checks where applicable; production quality and file integrity.
+Possible outputs: QA checklist/results, usability findings, defect/risk log, accessibility review, sign-off recommendation.
 **Exit check:** Critical issues are resolved or explicitly accepted by the appropriate owner. Never claim validation that was not performed.
 
 ## 7. Deliver
-
-**Goal:** Hand over the work in a usable, understandable and traceable form.
-
-Typical activities:
-- Prepare final files, links, source files, documentation, and implementation details.
-- Confirm naming, formats, versions, permissions, and ownership.
-- Explain what is complete, what was tested, and what remains open.
-- Obtain required approvals.
-- For external publication, release, deployment, or sending, follow the approval policy.
-
-Possible outputs:
-- Final deliverables.
-- Handoff documentation.
-- Release / deployment checklist.
-- Known limitations and open issues.
-- Approval record.
-
-**Exit check:** The intended recipient can use, maintain, publish, or continue the work with the information supplied.
+**Goal:** Hand over work in a usable, understandable and traceable form.
+Activities: prepare final files, links, source files, documentation and implementation details; confirm naming, formats, versions, permissions and ownership; explain completion, tests and open items; obtain required approvals; follow approval policy for external publication or release.
+Possible outputs: final deliverables, handoff documentation, release checklist, known limitations/open issues, approval record.
+**Exit check:** The intended recipient can use, maintain, publish or continue the work with the information supplied.
 
 ## 8. Measure / Improve
+**Goal:** Learn from real use and decide what to improve.
+Activities: review agreed success measures and feedback; compare outcomes with intent; identify defects/friction/opportunities; prioritise improvements; feed findings into the next iteration.
+Possible outputs: outcome review, feedback synthesis, improvement backlog, updated decisions and roadmap.
+**Exit check:** Findings are recorded and the next iteration, maintenance action or closure decision is clear.
 
-**Goal:** Learn from real use and decide what to improve next.
-
-Typical activities:
-- Review agreed success measures and available feedback.
-- Compare observed outcomes with intended outcomes.
-- Identify defects, friction, opportunities, and new constraints.
-- Prioritise improvements by user value, impact, effort, and risk.
-- Feed findings into the next iteration.
-
-Possible outputs:
-- Performance or outcome review.
-- Feedback synthesis.
-- Improvement backlog.
-- Updated decisions and roadmap.
-
-**Exit check:** Findings are recorded and the next iteration, maintenance action, or closure decision is clear.
-
-## Cross-stage operating rules
-
-- Keep the user's outcome and acceptance criteria visible throughout.
+## Cross-stage rules
+- Keep user outcome and acceptance criteria visible.
 - Use the smallest process that safely answers the problem.
 - Do not mistake activity completion for outcome achievement.
-- Keep requirements, assumptions, decisions, and evidence distinguishable.
-- Revisit earlier stages when validation contradicts an assumption.
+- Keep requirements, assumptions, decisions and evidence distinguishable.
+- Revisit earlier stages when validation contradicts assumptions.
 - Record scope changes and obtain approval when required.
-- Tailor activities and outputs to the project family; not every project needs every artefact.
-- Maintain a clear handoff between people, tools, and AI environments.
+- Tailor activities and outputs to the project family.
+- Maintain clear handoffs between people, tools and AI environments.
 
-## Stage tailoring
-
-The specialist workflow defines:
-- Which lifecycle activities are essential.
-- Which deliverables are useful or mandatory.
-- Which risks and quality gates apply.
-- Which decisions require approval.
-- What evidence is sufficient to move forward.
-
-See `02-WORKFLOWS/WORKFLOW-CATALOG.md` for the current workflow map.
+For guided intake and the project tracker, see 01-CORE/INTAKE-AND-PROGRESS.md. See 02-WORKFLOWS/WORKFLOW-CATALOG.md for the workflow map.
