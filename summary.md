@@ -5,7 +5,7 @@
 **Last updated:** 2026-12-29  
 **OS version:** Stage 2 initial routing and lifecycle (0.3.0)  
 **Current stage:** Stage 2 — Project Routing and Lifecycle Workflows  
-**Status:** Initial router, engagement modes, shared lifecycle, and workflow catalogue created; static repository verification pending completion; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
+**Status:** Initial router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot created; all new and updated repository files fetched successfully for static verification; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
 **Progression note:** User explicitly authorised proceeding to Stage 2 despite the pending Stage 1 pilot. This is not a retroactive Stage 1 pass.
 
 ## 1. Purpose
@@ -72,16 +72,14 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 - `CHATGPT-PROJECT-INSTRUCTIONS.md`
 - `CHANGELOG.md`
 - `01-CORE/` — universal foundation and Stage 1 validation.
-- `02-WORKFLOWS/` — project router, engagement modes, shared lifecycle, workflow catalogue.
+- `02-WORKFLOWS/` — project router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot.
 - `CHAT-SUMMARIES/` — dated continuity snapshots.
 
 ## 10. Next actions
-1. Verify the newly created Stage 2 files and all updated navigation/instruction files.
-2. Review routing coverage and remove contradictions or unnecessary process.
-3. Run the six scenarios in `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` in a fresh chat and record observed results.
-4. Correct routing failures and retest.
-5. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
-6. Run the Stage 1 core pilot when practical and record its results independently.
+1. Run the six scenarios in `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` in a fresh chat and record observed results.
+2. Correct routing failures and retest.
+3. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
+4. Run the Stage 1 core pilot when practical and record its results independently.
 
 ## Archive
 No dated snapshot required yet; active summary remains below the documented maintenance heuristic.
