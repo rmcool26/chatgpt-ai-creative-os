@@ -80,7 +80,6 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 2. Review routing coverage and remove contradictions or unnecessary process.
 3. Run the six scenarios in `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` in a fresh chat and record observed results.
 4. Correct routing failures and retest.
-4. Correct routing failures and record actual evidence.
 5. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
 6. Run the Stage 1 core pilot when practical and record its results independently.
 
