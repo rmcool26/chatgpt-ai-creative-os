@@ -39,8 +39,8 @@ Do the routing internally for simple tasks; do not burden the user with an unnec
 | Graphic / communication design | Communication-design workflow | Campaign concept, message hierarchy, key visual, layouts, adaptations and production files |
 | Motion / video | Motion workflow | Narrative, script, storyboard, visual direction, animation, edit, sound and exports |
 | Research / strategy | Research workflow | Research question, evidence base, synthesis, opportunity areas and recommendations |
-| Presentation / report | Communication-design workflow with presentation-specific requirements | Narrative, hierarchy, slide system, charts, visual storytelling and final deck |
-| Design system / component library | Product/platform workflow plus design-system discipline | Tokens, foundations, components, patterns, governance and adoption guidance |
+| Presentation / report | `04-SPECIALISTS/PRESENTATION-REPORT-WORKFLOW.md` | Narrative, hierarchy, slide system, charts, visual storytelling, editable deck/report and handoff |
+| Design system / component library | `03-DESIGN-FOUNDATIONS/DESIGN-SYSTEMS.md`, combined with the relevant product/platform workflow | Tokens, foundations, components, patterns, governance and adoption guidance |
 | Mixed / service / other | Compose relevant workflows | Explicitly mapped deliverables, touchpoints and dependencies |
 
 If no route fits, state the closest route and define a temporary workflow rather than forcing a poor match.
