@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — Stage 1 fresh-chat pilot preparation (2026-12-29)
+- Added `01-CORE/STAGE-1-PILOT-TEST.md` with four fresh-chat scenarios and explicit pass criteria.
+- Updated the index, README, validation record, and active summary to make the pilot the next action.
+- Confirmed that Stage 2 remains blocked until Stage 1 pilot findings are reviewed and Stage 1 is accepted.
+
 ## 0.2.1 — Stage 1 architecture and continuity sync (2026-12-29)
 - Added `OS-INDEX.md` for progressive file loading and architecture navigation.
 - Added approved architecture decisions: hybrid responsive standards, balanced file management, hybrid lifecycle/specialist methodology, and community OS plus personal configuration.
