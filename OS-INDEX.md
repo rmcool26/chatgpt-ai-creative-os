@@ -56,6 +56,10 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 - [09-RELEASE/STAGE-5-RELEASE-READINESS.md](09-RELEASE/STAGE-5-RELEASE-READINESS.md) — onboarding, governance, release QA, adoption, and exit criteria.
 - [09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md](09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md) — ownership, contributions, change control, privacy, and maintenance.
 
+## 10 — Adoption and continuous improvement
+- [10-ADOPTION/README.md](10-ADOPTION/README.md) — adoption overview.
+- [10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md](10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md) — pilot execution, feedback triage, improvement cycle, and exit criteria.
+
 ## Continuity
 [summary.md](summary.md) is the active OS handoff. [CHAT-SUMMARIES/](CHAT-SUMMARIES/) stores dated continuity snapshots when needed. Canonical files remain authoritative.
 
@@ -63,4 +67,4 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 — Operationalisation and Release Readiness — is in progress.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 6 — Adoption, Learning, and Continuous Improvement — is in progress.
