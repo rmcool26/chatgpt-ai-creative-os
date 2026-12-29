@@ -34,6 +34,8 @@ Review the start-here experience, README, OS index, summary, adapter guidance, m
 - Clear status labels for draft, review-ready, approved, implemented, tested, and released.
 
 ## 4. Governance and maintenance
+The working policy is documented in [GOVERNANCE-AND-MAINTENANCE.md](GOVERNANCE-AND-MAINTENANCE.md). It defines maintainer ownership, GitHub contribution routes, change control, versioning/deprecation, privacy/licensing, and regression checks. Confirm the policy during final release review.
+
 Define:
 - Maintainer and decision ownership.
 - How issues, suggestions, and contributions are submitted.
@@ -66,5 +68,12 @@ Stage 5 is complete when:
 - Known limitations and deferred work are visible.
 - User explicitly approves the release candidate.
 
-## 8. Next action
-Complete the release-readiness documentation and repository integrity review, then prepare a versioned release candidate for user review.
+## 8. Stage 5 progress checkpoint
+- Activation and onboarding documents reviewed: complete for the core activation path; repository access and no-connector fallback are explicitly covered.
+- README, OS index, and current summary aligned to version 0.8.0 / Stage 5: complete.
+- Governance and maintenance policy: drafted and committed; maintainer review remains part of release approval.
+- Key navigation documents checked for relative Markdown links: no missing file targets found; the CHAT-SUMMARIES directory reference resolves to an existing repository directory.
+- Full-repository link/index audit, first-release scope decision, adoption pilot, and final release QA: pending.
+
+## 9. Next action
+Complete the full repository integrity review and first-release scope definition, then prepare a versioned release candidate for user review.
