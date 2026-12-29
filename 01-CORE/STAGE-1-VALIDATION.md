@@ -1,9 +1,9 @@
 # Stage 1 Validation Record
 
 **Stage:** Core foundation and continuity architecture  
-**Version:** 0.2.1  
+**Version:** 0.2.2  
 **Updated:** 2026-12-29  
-**Validation status:** Repository/static checks completed; real-project validation and formal user acceptance pending.
+**Validation status:** Repository/static checks completed; fresh-chat pilot ready but not yet executed; formal user acceptance pending.
 
 ## Scope checked
 
@@ -20,6 +20,7 @@
 - [x] Central index and progressive-loading approach documented.
 - [x] Active `summary.md` handoff and dated archive policy documented.
 - [x] ChatGPT adapter instructions updated for continuity recovery.
+- [x] Fresh-chat pilot plan created with scenarios, pass criteria, and result-recording guidance.
 
 ## Static / repository checks
 
@@ -29,10 +30,21 @@
 - [x] Architecture decisions are recorded in a dedicated canonical file.
 - [x] Continuity instructions appear in the agent contract, context-management guide, and ChatGPT adapter.
 - [x] README links point to current entry points.
-- [x] Changelog records the Stage 1 continuity update.
+- [x] Changelog records the Stage 1 continuity update and pilot plan.
 - [x] No claim is made that Stage 2 workflows or unbuilt specialist modules already exist.
+- [ ] Fresh-chat pilot — ready to run; no results yet.
 - [ ] Full automated link checker / instruction test suite — not implemented.
 - [ ] Cross-model / cross-environment retrieval tests — pending.
+
+## Fresh-chat pilot
+
+Run the scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`:
+1. Continuity recovery from `summary.md`.
+2. Missing-information behaviour.
+3. Approval boundary for consequential production changes.
+4. Respect for hybrid responsive-design decisions.
+
+Do not mark the pilot as passed until observed results and evidence are recorded. A plausible answer without verified file access does not pass the continuity test.
 
 ## Known limitations
 
@@ -46,8 +58,8 @@
 ## Real-world validation required
 
 Before calling Stage 1 production-proven:
+- Complete the fresh-chat pilot and record evidence.
 - Test task intake and clarification on at least one website, one web app/dashboard, and one mobile-app scenario.
-- Test summary recovery in a fresh conversation with access to repository files.
 - Confirm that the AI checks canonical files instead of trusting stale summaries.
 - Test that community users can configure personal preferences without changing universal rules.
 - Review how the OS handles missing, conflicting, or inaccessible project information.
@@ -61,6 +73,7 @@ Stage 1 can be accepted as a usable baseline when:
 - The AI distinguishes facts, requirements, assumptions, recommendations, decisions, and open questions.
 - The AI asks before consequential actions and does not invent missing requirements.
 - The documents can be selectively loaded without requiring the entire repository in context.
+- Pilot failures, if any, are corrected and retested.
 
 ## Next stage
 
