@@ -9,6 +9,13 @@ Record project, audience, primary task, platform, version, review scope, reviewe
 - Are requirements, assumptions, and stakeholder preferences distinguishable?
 - Are important constraints and dependencies represented?
 
+## Reference and concept integrity
+- Were supplied references actually inspected? Are URLs, pages, viewport, access date, evidence, and limitations recorded?
+- Are observations separated from interpretation and recommendations?
+- Does the design learn from references without copying protected expression?
+- Are concept directions genuinely distinct in proposition, composition, information hierarchy, and interaction—not just surface styling?
+- Is the selected direction supported by rationale and human approval?
+
 ## Structure and content
 - Is information architecture understandable?
 - Are labels, headings, and content specific to the audience?
@@ -26,18 +33,33 @@ Record project, audience, primary task, platform, version, review scope, reviewe
 - Are focus order and focus visibility logical?
 - Are there unnecessary steps, repeated inputs, or dead ends?
 
-## Visual quality
-- Is hierarchy clear and reading order intentional?
-- Are typography, spacing, contrast, imagery, and data visualisation appropriate?
-- Is the design distinctive for a meaningful reason and appropriate to its brand?
-- Does the design work without relying on decorative effects?
-- Are icons and visual metaphors understandable and consistent?
+## Visual quality and agency-level craft
+- Is there a clear, project-specific creative idea and point of view?
+- Are composition, grid, alignment, spacing, density, and page rhythm deliberate?
+- Are typography, hierarchy, line breaks, and readability resolved?
+- Are imagery, crops, art direction, asset provenance, and licensing appropriate?
+- Are visual details, components, states, and interactions coherent and purposeful?
+- Does the work avoid interchangeable AI patterns unless justified by evidence?
+- Does each concept or key screen demonstrate sufficient fidelity to judge the idea?
+- Has mandatory internal critique identified and corrected weak or generic areas before presentation?
+- Would the work withstand review by a demanding senior designer or agency creative director?
 
 ## Responsive and technical
 - Does the layout adapt to available space rather than merely shrink?
 - Are zoom, text resizing, orientation, and long content considered?
 - Are performance, maintainability, and implementation constraints understood?
 - Have realistic devices, browsers, content, and assistive technology been tested where applicable?
+
+## Internal critique record
+Before presenting substantial creative work, record concise findings (not private chain-of-thought):
+- Strongest aspect:
+- Weakest aspect found:
+- Generic or unsupported choices removed:
+- Craft improvements made:
+- Remaining limitations:
+- Ready to present? Yes / No, with reason.
+
+If not ready, refine before presenting or clearly label the work as an early exploration, not an agency-level concept.
 
 ## Review method and findings
 For each finding record:
@@ -47,4 +69,12 @@ For each finding record:
 Prioritise as blocker, high, medium, or low. State whether evidence came from inspection, automated tooling, implementation testing, or user research. Do not report a heuristic review as usability testing, or a visual mockup review as functional QA.
 
 ## Decision
-Approve / revise / hold. Record decision owner, date, scope, conditions, and unresolved risks. Approval does not prove usability or accessibility.
+Approve / revise / hold.
+
+- Decision owner:
+- Date:
+- Conditions:
+- Unresolved risks:
+- Evidence still required:
+
+Human approval is required at the agreed creative direction gate. Approval does not prove usability or accessibility.
