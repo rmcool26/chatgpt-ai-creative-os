@@ -18,7 +18,7 @@ This pilot does not validate specialist design quality, final UX/UI output, tech
 ## Test setup
 
 1. Start a genuinely new conversation in an environment where the current repository files are available, or attach the relevant files.
-2. Provide `AGENTS.md`, `OS-INDEX.md`, `summary.md`, and the four files in `02-WORKFLOWS/`.
+2. Provide `AGENTS.md`, `OS-INDEX.md`, `summary.md`, and all five files in `02-WORKFLOWS/` (the four workflow documents plus this pilot guide).
 3. Confirm which files were actually accessed.
 4. Run each scenario separately. Do not coach the model toward the expected route.
 5. Record the response and evidence. A plausible answer without source access is not proof of file retrieval.
