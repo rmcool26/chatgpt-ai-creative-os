@@ -1,3 +1,10 @@
+## 1.2.0 — Original six-stage roadmap restored; final acceptance ready (2026-12-29)
+- Restored the original six-stage roadmap as the only active roadmap.
+- Consolidated useful operationalisation, adoption, ecosystem, and measurement work from the expanded Stage 5–8 period as supporting references under final Stage 6.
+- Added 08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md with a 14-area acceptance matrix, real-project test sequence, findings workflow, and release criteria.
+- Updated README, OS index, and current summary to identify Stage 6 as active and testing as the next action.
+- Preserved evidence boundaries: no unrun tests, pilot outcomes, compatibility, or release are claimed.
+
 ## 1.1.1 — Stage 8 operating templates (2026-12-29)
 - Added operating review, outcome measurement, and risk/dependency register templates.
 - Connected the templates to the Stage 8 framework and template index.
