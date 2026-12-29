@@ -5,7 +5,7 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Operating mode:** Semi-autonomous  
 **Current stage:** Stage 8 — Operational Maturity and Impact Measurement  
-**Version:** 1.1.0
+**Version:** 1.1.1
 
 ## Our guiding principle
 > **AI should make designers more capable, not make every designer produce the same design.**
@@ -24,10 +24,13 @@ The OS strengthens human judgement, creative authorship, exploration, and craft.
 - **03-DESIGN-FOUNDATIONS/** — UX, visual, responsive, interaction and design-system principles.
 - **04-SPECIALISTS/** — eight discipline-specific playbooks.
 - **05-QUALITY/** — quality gates, accessibility, UX/UI review and handoff.
-- **06-TEMPLATES/** — brief, research, decision, design review, QA and handoff templates.
+- **06-TEMPLATES/** — project, research, decision, QA, handoff, adoption, and Stage 8 operating templates.
 - **07-ADAPTERS/** — environment-specific setup and capability guidance.
 - **08-VALIDATION/** — integrated validation plan and evidence register.
 - **09-RELEASE/** — onboarding, governance, release QA and adoption readiness.
+- **10-ADOPTION/** — pilot execution, learning, and continuous improvement.
+- **11-ECOSYSTEM/** — extension contracts, integration governance, and responsible scale.
+- **12-OPERATIONS/** — operating cadence, outcome measurement, risk/dependency management, and module lifecycle.
 - **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
 ## Development status
