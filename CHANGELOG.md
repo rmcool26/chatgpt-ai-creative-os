@@ -1,10 +1,12 @@
-## 0.8.0 — Stage 5 operationalisation (2026-12-29)
-- Recorded the user's explicit Stage 4 testing/approval and decision to proceed.
-- Preserved the distinction between user acceptance and detailed scenario evidence, which was not supplied in this conversation.
-- Added Stage 5 release-readiness framework covering onboarding, activation, governance, repository QA, adoption, and release criteria.
-- Updated README, OS index, and summary for Stage 5.
-
 # Changelog
+
+## 0.8.0 — Stage 5 operationalisation (2026-12-29)
+- Recorded the user's explicit Stage 4 testing/approval and decision to proceed, without inventing scenario-level evidence.
+- Added Stage 5 release-readiness framework covering onboarding, activation, governance, repository QA, adoption, and release criteria.
+- Corrected stale version and stage status in README and current summary.
+- Corrected release-section formatting and navigation in OS index.
+- Added governance and maintenance guidance.
+- Began repository integrity and onboarding consistency review.
 
 ## 0.7.0 — Stage 4 validation protocol (2026-12-29)
 - Added integrated Stage 4 validation plan and evidence register.
