@@ -2,88 +2,53 @@
 
 A modular, reusable operating framework for AI-assisted research, strategy, design, product development, implementation, QA, and delivery.
 
-**Repository:** `rmcool26/chatgpt-ai-creative-os`  
-**Initial environment:** ChatGPT  
+**Repository:** rmcool26/chatgpt-ai-creative-os  
+**Initial environment:** ChatGPT; designed for cross-tool adaptation  
 **Operating mode:** Semi-autonomous  
-**Current status:** Stage 2 — Project routing and lifecycle workflows (initial implementation)  
+**Current status:** Stage 2 — project routing and lifecycle workflows, with guided-intake improvements  
 **Stage 1 acceptance:** Pending fresh-chat pilot and user review
 
 ## What this is
-
-AI Creative OS is not a prompt collection. It separates universal operating rules from specialist workflows, project knowledge, platform adapters, and each user's personal agent configuration.
-
-The long-term goal is a community-reusable OS that helps people configure capable agents without making every user inherit the same personal preferences or design taste.
+AI Creative OS is not a prompt collection. It separates universal operating rules from specialist workflows, project knowledge, platform adapters, and each user's personal agent configuration. Its long-term goal is a community-reusable OS that helps people configure capable agents without imposing one person's preferences on everyone.
 
 ## Start here
+1. Open START-AI-CREATIVE-OS.md and copy its universal activation prompt into a new AI conversation.
+2. The AI must verify it can access the GitHub repository; a URL alone does not grant access.
+3. The AI reads AGENTS.md, then OS-INDEX.md and only relevant modules.
+4. For a continuing OS/project effort, verify summary.md and canonical files.
+5. For substantial work, route through 02-WORKFLOWS/PROJECT-ROUTER.md.
+6. Provide the project brief naturally; a formal brief is not required.
 
-1. Read [`AGENTS.md`](AGENTS.md), the primary operating contract.
-2. Read [`summary.md`](summary.md) when continuing an existing conversation or recovering after interruption.
-3. Read [`OS-INDEX.md`](OS-INDEX.md) to find the relevant files.
-4. For substantial work, route through [`02-WORKFLOWS/PROJECT-ROUTER.md`](02-WORKFLOWS/PROJECT-ROUTER.md).
-5. Load only the applicable core references and project/specialist modules.
-6. Verify canonical files and artefacts before relying on summary statements.
+## Guided intake
+The OS is designed to manage the process for the user:
+- Up to three consolidated intake rounds for substantial projects where practical: basic brief, AI-led investigation, consolidated confirmation.
+- Concise MCQ/multi-select for simple choices, with Other, Not sure / recommend, Not decided, and AI can research where useful.
+- All of the above only when logically valid.
+- Independent research before asking the user for information that can be verified.
+- A compact project-stage tracker at meaningful checkpoints.
+- No repeated discovery questions without a material reason.
+
+See 01-CORE/INTAKE-AND-PROGRESS.md.
 
 ## Architecture decisions
+- Responsive design — Hybrid: universal baseline principles adapted to project/content/platform.
+- File management — Balanced: focused cohesive files; no rigid 100-line cap.
+- Methodology — Hybrid: shared lifecycle plus specialist workflows.
+- Community vision — Both: reusable community OS plus separate personal-agent configuration.
 
-The Stage 1 architecture follows four user-approved decisions:
+See 01-CORE/ARCHITECTURE-DECISIONS.md.
 
-- **Responsive design — Hybrid:** universal baseline standards adapted to content, project type, platform, and audience.
-- **File management — Balanced:** focused, cohesive documents with practical size ranges; no rigid 100-line rule.
-- **Methodology — Hybrid:** a shared iterative lifecycle plus distinct workflows for different project types.
-- **Community vision — Both:** a reusable community OS plus a separate personal-agent configuration layer.
+## Stage 2 — Project routing and lifecycle
+- 02-WORKFLOWS/PROJECT-ROUTER.md — engagement mode, project family, guided intake and progress.
+- 02-WORKFLOWS/ENGAGEMENT-MODES.md — create, audit, revamp, extend, maintain, troubleshoot, research and advise.
+- 02-WORKFLOWS/SHARED-LIFECYCLE.md — iterative lifecycle and stage exit checks.
+- 02-WORKFLOWS/WORKFLOW-CATALOG.md — workflow map and implementation boundaries.
+- 02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md — six-scenario routing pilot.
 
-See [`01-CORE/ARCHITECTURE-DECISIONS.md`](01-CORE/ARCHITECTURE-DECISIONS.md).
+The detailed specialist playbooks and design foundations are not yet implemented. The lifecycle is iterative, not a fixed waterfall.
 
-## Stage 2 — Project routing and lifecycle workflows
-
-Stage 2 adds a common way to classify the engagement and route work to the right project family:
-
-- [Project router](02-WORKFLOWS/PROJECT-ROUTER.md) — create, audit, revamp, extend, maintain, troubleshoot, research and advise; routes by project family.
-- [Engagement modes](02-WORKFLOWS/ENGAGEMENT-MODES.md) — defines how each mode should be approached.
-- [Shared lifecycle](02-WORKFLOWS/SHARED-LIFECYCLE.md) — Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
-- [Workflow catalogue](02-WORKFLOWS/WORKFLOW-CATALOG.md) — maps website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentations and design systems.
-- [Stage 2 routing pilot](02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md) — six scenarios to test routing in a clean chat.
-
-The lifecycle is iterative, not a fixed waterfall. Specialist workflows must preserve the different decisions, deliverables, risks, and quality gates of each discipline.
-
-## Current file structure
-
-- `AGENTS.md` — primary operating contract.
-- `OS-INDEX.md` — navigation and progressive-loading guide.
-- `summary.md` — current conversation/project handoff.
-- `CHATGPT-PROJECT-INSTRUCTIONS.md` — ChatGPT adapter instructions.
-- `CHANGELOG.md` — meaningful OS changes.
-- `01-CORE/` — identity, operating rules, design philosophy, context management, decision-making, architecture decisions, and Stage 1 validation/pilot.
-- `02-WORKFLOWS/` — project router, engagement modes, shared lifecycle, and workflow catalogue.
-- `CHAT-SUMMARIES/` — dated summary snapshots when the active summary needs archival.
-
-See [`OS-INDEX.md`](OS-INDEX.md) for the full file map and target architecture. Detailed specialist playbooks and design foundations are not yet implemented.
-
-## Continuity and recovery
-
-`summary.md` is the active compact handoff. It records the current stage, approved decisions, completed work, open questions, blockers, relevant file paths, and next action.
-
-Update it after meaningful decisions, approvals, scope changes, research conclusions, major deliverables, validation, or changes to the next step. When it approaches approximately 180 lines or 6,000 tokens, create a dated snapshot under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` before condensing it. These are maintenance heuristics, not model context limits.
-
-The summary is not a substitute for source files. Detailed requirements, evidence, designs, and technical decisions belong in their canonical documents. Verify file updates before reporting success.
-
-## Stage 1 pilot
-
-The [Stage 1 fresh-chat pilot](01-CORE/STAGE-1-PILOT-TEST.md) checks continuity recovery, missing-information behaviour, approval boundaries, and respect for the hybrid responsive-design decision. It remains pending; Stage 2 was started only after the user explicitly authorised proceeding despite this gate.
-
-## How to use in ChatGPT
-
-Add the relevant instructions to the ChatGPT Project and attach the files the project needs. A GitHub repository is the canonical source of truth, but a chat cannot be assumed to have repository access or automatic synchronization. Confirm access before claiming to have read or updated repository content.
-
-## Change control
-
-- Keep universal rules tool-neutral where possible.
-- Separate universal standards from project-specific decisions and personal preferences.
-- Add specialist modules when repeatable workflows or capabilities are defined.
-- Avoid duplicating rules; link to canonical guidance.
-- Record meaningful changes in `CHANGELOG.md` and update `summary.md` when continuity changes.
-- Validate file links, consistency, and actual behaviour before calling a stage accepted.
+## Continuity
+summary.md is the active compact handoff for the OS repository. It is not a substitute for canonical files and should not be used as the client brief for a new project. Client projects should maintain their own handoff and source of truth.
 
 ## Validation status
-
-The written Stage 1 structure and continuity rules are documented; its fresh-chat pilot and formal acceptance remain pending. Stage 2 routing/lifecycle modules have been created but have not yet been pilot-tested. Specialist workflows, design foundations, real-project trials, and cross-environment tests remain future work. Do not describe the OS as production-proven.
+Stage 1 written foundation exists; fresh-chat pilot and formal acceptance remain pending. Stage 2 routing/lifecycle modules exist; new guided-intake and progress behaviour requires fresh-chat validation. Specialist workflows, design foundations, real-project trials, and cross-environment tests remain future work. Do not describe the OS as production-proven.
