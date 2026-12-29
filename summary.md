@@ -3,7 +3,7 @@
 > Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 1 architecture baseline (repository sync)  
+**OS version:** Stage 1 architecture and continuity sync (0.2.1)  
 **Current stage:** Stage 1 — Core foundation and continuity  
 **Status:** Structurally documented; real-project validation and formal user acceptance pending  
 **Next stage:** Stage 2 — Project Routing and Lifecycle Workflows (not started)
@@ -50,16 +50,18 @@ This is a target structure; not all modules have been created yet. See `OS-INDEX
 - `summary.md` is the active compact handoff.
 - Update it after meaningful decisions, approvals, scope changes, research conclusions, deliverables, validation, blockers, and next-step changes.
 - Use dated snapshots under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` when the active summary approaches approximately 180 lines or 6,000 tokens.
+- `CHAT-SUMMARIES/README.md` documents archive naming and handling.
 - Keep the summary as an index/handoff, not a replacement for detailed canonical documents.
 - Verify every file write before reporting success.
 - The exact thresholds are maintenance heuristics, not AI context hard limits.
 
 Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 
-## 7. Stage 1 file set
+## 7. Current repository files
 - `AGENTS.md`
 - `OS-INDEX.md`
 - `README.md`
+- `summary.md`
 - `CHATGPT-PROJECT-INSTRUCTIONS.md`
 - `CHANGELOG.md`
 - `01-CORE/IDENTITY.md`
@@ -69,13 +71,18 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 - `01-CORE/DECISION-MAKING.md`
 - `01-CORE/ARCHITECTURE-DECISIONS.md`
 - `01-CORE/STAGE-1-VALIDATION.md`
+- `CHAT-SUMMARIES/README.md`
 
 ## 8. Work completed
 - Original core foundation created and pushed to GitHub.
 - Four architecture decisions agreed with the user.
-- Continuity summary structure defined.
-- Repository inspected on 2026-12-29; original `main` branch contained only the initial foundation, not the continuity update package.
-- Current repository sync updates the Stage 1 instructions and adds index, architecture-decision record, and summary handoff.
+- Continuity summary structure defined and added as `summary.md`.
+- Repository inspected on 2026-12-29; initial main branch contained only the original foundation.
+- Updated `AGENTS.md`, `01-CORE/CONTEXT-MANAGEMENT.md`, and `CHATGPT-PROJECT-INSTRUCTIONS.md` with summary recovery and archive rules.
+- Added `OS-INDEX.md` and `01-CORE/ARCHITECTURE-DECISIONS.md`.
+- Updated `README.md`, `CHANGELOG.md`, and `01-CORE/STAGE-1-VALIDATION.md`.
+- Added `CHAT-SUMMARIES/README.md` to document dated archive handling.
+- Verified the repository tree and key file presence on the main branch after the sync.
 
 ## 9. Outstanding validation and decisions
 - Stage 1 has not been formally accepted by the user.
@@ -89,4 +96,4 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 Ask the user to review the updated GitHub repository and confirm whether Stage 1 is accepted. If accepted, begin Stage 2 planning/build: project router and lifecycle workflows. If not, capture requested corrections first.
 
 ## Archive
-No dated archive required yet; this is the first active summary in the repository.
+No dated snapshot required yet; this is the first active summary in the repository.
