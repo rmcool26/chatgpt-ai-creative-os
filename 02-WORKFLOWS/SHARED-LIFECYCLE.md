@@ -5,9 +5,9 @@
 **Purpose:** Provide a common operating rhythm across project types without forcing identical methods or deliverables.
 
 ## Lifecycle overview
-Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
+Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall.
 
-The lifecycle is iterative. Teams may revisit earlier stages when evidence, constraints, or user needs change. A small task may combine or skip formal activities when risk and scope justify it; do not create process overhead for its own sake.
+For UX/product/website work, connect the research story to measurable outcomes: problem → evidence → insight → hypothesis → experience/flow → experiment → metric → learning. Use the UX Research & Product Strategy Canvas when a stakeholder-facing visual synthesis will help.
 
 ## Project visibility
 For substantial projects, show a compact tracker at setup and update it at meaningful checkpoints:
@@ -26,21 +26,21 @@ Possible outputs: discovery notes, existing-state audit, research/source log, st
 **Exit check:** The problem space and major unknowns are clear enough to define the work. If not, continue targeted discovery or ask for access/information that cannot be obtained independently.
 
 ## 2. Define
-**Goal:** Agree what should be achieved and what is in or out of scope.
-Activities: define problem, audience and user needs; translate brief into requirements and constraints; prioritise essential and optional scope; define success measures and acceptance criteria; map key journeys/use cases/content needs; identify dependencies, decision owners and approval points.
-Possible outputs: refined brief, requirements/scope, user needs/use cases, success measures, prioritised backlog, decision/open-question log.
-**Exit check:** The team can explain what is being solved, for whom, why, and how completion will be judged.
+**Goal:** Agree what should be achieved, for whom, and how success will be judged.
+Activities: define problem, audience and user needs; translate brief into requirements and constraints; prioritise essential and optional scope; define success measures and acceptance criteria; map key journeys/use cases/content needs; identify dependencies, decision owners and approval points. For UX/product work, define measurable hypotheses, primary and guardrail metrics, baseline availability, and what evidence is needed to forecast outcomes.
+Possible outputs: refined brief, requirements/scope, user needs/use cases, success measures, hypothesis register, measurement plan, prioritised backlog, decision/open-question log.
+**Exit check:** The team can explain what is being solved, for whom, why, and how completion will be judged. Metric definitions and baseline gaps are explicit.
 
 ## 3. Explore
 **Goal:** Generate and evaluate viable approaches before committing.
 Activities: explore concepts, information structures, journeys, content and technical options; review references and category conventions; compare options against user value, business goals, feasibility, accessibility and constraints; test uncertain assumptions early; recommend a direction with rationale and trade-offs.
-Possible outputs: concept territories, sitemap/IA, user flows, wireframes/low-fi prototypes, technical options, recommended direction and decision record.
-**Exit check:** A viable direction is selected or a focused experiment is defined.
+Possible outputs: concept territories, sitemap/IA, journeys and role-based user/system flows, wireframes/low-fi prototypes, CRO opportunities and experiment ideas, technical options, recommended direction and decision record. For substantial research, synthesise findings into a copy-ready canvas for Figma/FigJam/Miro when useful.
+**Exit check:** A viable direction is selected or a focused experiment is defined. Material hypotheses have a validation approach.
 
 ## 4. Design
 **Goal:** Turn the selected direction into a coherent, usable and sufficiently detailed solution.
 Activities: define visual/verbal/interaction/content/motion direction; establish foundations, patterns and components; design key screens/pages/assets/states and responsive behaviours; check real content, edge cases, accessibility and consistency; document rationale and trade-offs.
-Possible outputs: design concepts and rationale, wireframes and high-fidelity designs, brand/campaign systems, motion boards/storyboards, content/interaction specifications, component/state definitions.
+Possible outputs: design concepts and rationale, wireframes and high-fidelity designs, board-linked flows, experiment variants, content/interaction specifications, component/state definitions.
 **Exit check:** The design is complete enough for meaningful validation, prototyping, production or implementation. Obtain approvals required by project governance.
 
 ## 5. Prototype / Build
@@ -51,20 +51,20 @@ Possible outputs: interactive prototype, working website/application, production
 
 ## 6. Validate
 **Goal:** Check that work meets its intended purpose and is fit for use.
-Checks: requirements and acceptance criteria; user task completion/usability/comprehension; accessibility; responsive behaviour and real content; visual/brand/content/interaction consistency; functional, browser/device, performance, security and privacy checks where applicable; production quality and file integrity.
-Possible outputs: QA checklist/results, usability findings, defect/risk log, accessibility review, sign-off recommendation.
+Checks: requirements and acceptance criteria; user task completion/usability/comprehension; accessibility; responsive behaviour and real content; visual/brand/content/interaction consistency; functional, browser/device, performance, security and privacy checks where applicable; production quality and file integrity. For experiments, verify instrumentation, sample/traffic suitability, metric definitions, guardrails, and the pre-agreed decision rule.
+Possible outputs: QA checklist/results, usability findings, experiment readout, CRO analysis, defect/risk log, accessibility review, sign-off recommendation.
 **Exit check:** Critical issues are resolved or explicitly accepted by the appropriate owner. Never claim validation that was not performed.
 
 ## 7. Deliver
 **Goal:** Hand over work in a usable, understandable and traceable form.
 Activities: prepare final files, links, source files, documentation and implementation details; confirm naming, formats, versions, permissions and ownership; explain completion, tests and open items; obtain required approvals; follow approval policy for external publication or release.
-Possible outputs: final deliverables, handoff documentation, release checklist, known limitations/open issues, approval record.
+Possible outputs: final deliverables, handoff documentation, release checklist, known limitations/open issues, approval record. Include the canvas and evidence appendix when part of scope.
 **Exit check:** The intended recipient can use, maintain, publish or continue the work with the information supplied.
 
 ## 8. Measure / Improve
 **Goal:** Learn from real use and decide what to improve.
-Activities: review agreed success measures and feedback; compare outcomes with intent; identify defects/friction/opportunities; prioritise improvements; feed findings into the next iteration.
-Possible outputs: outcome review, feedback synthesis, improvement backlog, updated decisions and roadmap.
+Activities: review agreed success measures and feedback; compare outcomes with intent; identify defects/friction/opportunities; prioritise improvements; feed findings into the next iteration. Distinguish measured post-launch outcomes from forecast scenarios and targets.
+Possible outputs: outcome review, experiment results, feedback synthesis, improvement backlog, updated decisions and roadmap.
 **Exit check:** Findings are recorded and the next iteration, maintenance action or closure decision is clear.
 
 ## Cross-stage rules
@@ -76,5 +76,6 @@ Possible outputs: outcome review, feedback synthesis, improvement backlog, updat
 - Record scope changes and obtain approval when required.
 - Tailor activities and outputs to the project family.
 - Maintain clear handoffs between people, tools and AI environments.
+- Forecasts are scenarios, not promises; do not invent baselines, uplift, or business value.
 
 For guided intake and the project tracker, see 01-CORE/INTAKE-AND-PROGRESS.md. See 02-WORKFLOWS/WORKFLOW-CATALOG.md for the workflow map.
