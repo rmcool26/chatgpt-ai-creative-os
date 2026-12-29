@@ -1,9 +1,9 @@
 # AI Creative OS — Current Summary
 
 **Last updated:** 2026-12-29  
-**OS version:** 0.6.0 — Stage 3 detailed refinement  
-**Current stage:** Stage 3 — detailed refinement completed; validation planning recorded  
-**Status:** All Stage 3 modules have been refined and repository files re-fetched for verification. Behavioural validation remains pending.
+**OS version:** 0.7.0 — Stage 4 validation protocol  
+**Current stage:** Stage 4 — Integrated Validation & Real-World Testing  
+**Status:** Stage 4 authorised and protocol committed. Execution evidence is pending; no behavioural tests are marked passed.
 
 ## Purpose and north star
 AI Creative OS is a community-oriented, reusable framework for research, strategy, UX/UI, visual design, product development, implementation, QA and delivery.
@@ -21,38 +21,44 @@ The OS standardises responsible practice and quality, not visual taste or aesthe
 
 See 01-CORE/ARCHITECTURE-DECISIONS.md.
 
-## Implemented repository layers
-- Root: AGENTS.md, OS-INDEX.md, README.md, summary.md, CHANGELOG.md, activation prompt and ChatGPT instructions.
-- 01-CORE/: identity, operating rules, intake/progress, design philosophy, context, decisions and Stage 1 validation.
-- 02-WORKFLOWS/: router, engagement modes, lifecycle, catalogue and Stage 2 pilot.
-- 03-DESIGN-FOUNDATIONS/: design principles, UX, visual, responsive/interaction and design systems.
-- 04-SPECIALISTS/: website, web app/SaaS, mobile, brand identity, graphic communication, motion/video, research/strategy and presentation/report playbooks.
-- 05-QUALITY/: quality gates, accessibility checklist, UX/UI review and handoff.
-- 06-TEMPLATES/: project brief, research log, decision log, design review, QA record and handoff.
-- 07-ADAPTERS/: adapter requirements and ChatGPT adapter.
+## Stage 3 — detailed refinement complete
+- Five design-foundation modules refined.
+- Accessibility checklist updated with WCAG 2.2 reference and testing limitations.
+- All eight specialist workflows deeply refined.
+- Quality gates, UX/UI review, and delivery handoff expanded.
+- Six project templates improved.
+- ChatGPT adapter strengthened.
+- Changed files re-fetched and verified during refinement.
 
-## Stage 3 refinement completed
-- Expanded all five design-foundation modules with decision methods, practical examples, states, evidence discipline, responsive behaviour, and system governance.
-- Updated accessibility checklist to reference WCAG 2.2, clarify test methods, and prevent unsupported conformance claims.
-- Deepened all eight specialist playbooks with project-family routing, activities, deliverables, acceptance gates, risks, and approval boundaries.
-- Expanded quality gates, UX/UI review, and delivery handoff guidance.
-- Improved all six templates so they capture evidence, acceptance, ownership, risks, limitations, and next actions.
-- Strengthened the ChatGPT adapter with repository verification, module loading, tool limits, approvals, and continuity rules.
-- Re-fetched changed files after commits and verified their current blob SHAs and non-empty content.
+## Stage 4 — integrated validation
+User authorised Stage 4 on 2026-12-29. Added:
+- 08-VALIDATION/STAGE-4-VALIDATION-PLAN.md.
+- 08-VALIDATION/VALIDATION-REGISTER.md.
+- Updated Stage 1 validation record to remove obsolete Stage 3 hold wording.
+- Updated workflow catalogue to distinguish Stage 3 refinement completion from Stage 4 behavioural validation.
 
-## Validation status — separate from implementation
-- Stage 1 core fresh-chat pilot: pending.
-- Guided intake/progress retest: pending.
-- Stage 2 routing pilot: pending.
-- Stage 3 static refinement and file verification: completed.
-- Stage 3 end-to-end practical validation: pending.
-- AstonGreens end-to-end design quality: pending; earlier conversation was partial only.
-- Cross-tool activation beyond this connected GitHub environment: pending.
+Workstreams:
+A. Stage 1 core fresh-chat tests (six scenarios).
+B. Stage 2 routing pilot (six scenarios).
+C. Eight specialist workflow scenarios.
+D. End-to-end real project, with AstonGreens as the prior partial pilot if materials and approvals remain available.
+E. Cross-tool activation in another configured AI environment.
+F. Regression and repository integrity.
 
-A completed refinement pass does not mean behavioural validation passed. Do not describe the OS as production-proven until relevant pilots and real-world workflows pass.
+## Validation status
+- Stage 3 detailed refinement: complete.
+- Stage 4 protocol: committed.
+- Stage 1 fresh-chat execution: pending.
+- Stage 2 routing execution: pending.
+- Eight specialist behavioural scenarios: pending.
+- End-to-end real project: pending; earlier AstonGreens pilot was partial.
+- Cross-tool activation: pending.
+- Stage 4 user acceptance: pending.
+
+Do not mark tests passed without observable evidence. Do not call the OS production-proven until Stage 4 exit criteria are met and accepted.
 
 ## Next action
-Begin the Stage 3 practical validation pass using representative projects across the specialist playbooks. Record observed behaviour, failures, and corrections. Revisit Stage 1 and Stage 2 pilots as part of the integrated validation plan.
+Execute Workstream A in a genuinely fresh conversation using 01-CORE/STAGE-1-PILOT-TEST.md. Record actual repository files accessed, environment, prompt, response evidence, result, and any defects in 08-VALIDATION/VALIDATION-REGISTER.md.
 
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
