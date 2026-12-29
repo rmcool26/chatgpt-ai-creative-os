@@ -1,48 +1,29 @@
 # Specialist Workflow Catalogue
 
-**Stage:** 2 — Project Routing and Lifecycle Workflows  
-**Status:** Routing map; detailed specialist modules are future work.
+**Stage:** 3 — Initial specialist playbooks implemented  
+**Status:** Playbooks are baseline modules; depth review and behavioural validation remain open.
 
-This catalogue routes work to the correct discipline. It does not claim that the detailed specialist playbooks are already implemented. Use the shared lifecycle and relevant core rules until a specialist module is available.
+This catalogue routes work to the correct discipline. Load the matching playbook under 04-SPECIALISTS and combine it with the shared lifecycle, relevant design foundations, and quality gates.
 
 ## Workflow map
 
-| Workflow | Route when | Core activities to tailor | Main quality concerns |
-|---|---|---|---|
-| Marketing / corporate website | Public-facing website, campaign site, corporate site, landing page | Business and audience context, content/SEO, sitemap, page journeys, art direction, responsive design, build and launch | Clarity, conversion, content quality, SEO, accessibility, performance, responsive behaviour |
-| Web application / SaaS | Portal, dashboard, internal tool, multi-role product, SaaS | Business process, roles/permissions, requirements, task analysis, IA, flows, data/system constraints, states, prototype/build | Task success, permissions, error/recovery states, data integrity, security, accessibility, maintainability |
-| Mobile application | Native or cross-platform mobile product | Mobile use cases, platform conventions, navigation, journeys, native capabilities, device contexts, release | Touch usability, platform fit, permissions, offline/edge states, device coverage, accessibility |
-| Branding / identity | New brand, rebrand, sub-brand, identity system | Discovery, positioning, audience, personality, verbal identity, creative territories, logo, identity system, applications | Strategic fit, distinctiveness, legibility, flexibility, consistency, licensing and production |
-| Graphic / communication design | Campaigns, posters, banners, newsletters, event collateral, reports | Objective, audience/channel, message hierarchy, concept, art direction, layout, adaptation, production | Message clarity, hierarchy, brand fit, readability, channel/format, print/digital production |
-| Motion / video | Explainers, films, reels, animation, UI motion | Objective, narrative, script, storyboard, visual direction, timing, animation, edit, sound, exports | Narrative clarity, pacing, continuity, legibility, sound, platform specs, accessibility |
-| Research / strategy | Market, competitor, user, technology, or opportunity research | Question framing, method, source selection, evidence capture, synthesis, gaps, recommendations | Source quality, recency, bias, traceability, confidence, decision relevance |
-| Presentation / report | Executive deck, pitch, training, internal communication, report | Narrative, audience, message hierarchy, slide/section structure, data storytelling, visual system, delivery | Story flow, accuracy, readability, consistency, accessibility, editability |
-| Design system | Foundations, tokens, components, patterns, governance | Audit, principles, foundations, component inventory, variants/states, documentation, adoption | Accessibility, consistency, scalability, implementation parity, governance |
+| Workflow | Specialist module | Route when |
+|---|---|---|
+| Marketing / corporate website | 04-SPECIALISTS/WEBSITE-WORKFLOW.md | Public websites, campaigns and landing pages |
+| Web application / SaaS | 04-SPECIALISTS/WEB-APP-SAAS-WORKFLOW.md | Portals, dashboards, internal tools and SaaS |
+| Mobile application | 04-SPECIALISTS/MOBILE-APP-WORKFLOW.md | Native and cross-platform mobile products |
+| Branding / identity | 04-SPECIALISTS/BRAND-IDENTITY-WORKFLOW.md | New identity, rebrand and sub-brand |
+| Graphic / communication design | 04-SPECIALISTS/GRAPHIC-COMMUNICATION-WORKFLOW.md | Campaigns, posters, reports and collateral |
+| Motion / video | 04-SPECIALISTS/MOTION-VIDEO-WORKFLOW.md | Films, reels, explainers and animation |
+| Research / strategy | 04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md | Market, competitor, user and opportunity research |
+| Presentation / report | 04-SPECIALISTS/PRESENTATION-REPORT-WORKFLOW.md | Decks, pitches, training and reports |
+| Design system | 03-DESIGN-FOUNDATIONS/DESIGN-SYSTEMS.md | Tokens, components, patterns and governance |
 
-## Minimum workflow expectations
+## Shared expectations
+Every workflow should define trigger/scope, inputs/access, material questions, lifecycle activities, deliverables, acceptance criteria, quality gates, risks/approvals, handoff, and evidence/standards. Tailor depth to project size and risk.
 
-For every specialist workflow, define:
+## Stage 3 implementation boundary
+Initial specialist playbooks and design foundations now exist. They are starting baselines, not exhaustive methods. Refine each through domain research, project evidence, examples, and practical validation. Do not claim that a workflow is production-proven solely because a file exists.
 
-1. Trigger and scope.
-2. Required inputs and access.
-3. Key questions and assumptions.
-4. Lifecycle activities and decision points.
-5. Deliverables and acceptance criteria.
-6. Discipline-specific quality gates.
-7. Risks and approval boundaries.
-8. Handoff and maintenance needs.
-9. Evidence or standards relevant to the discipline.
-
-## Current implementation boundary
-
-Stage 2 implements:
-- Project engagement-mode routing.
-- Project-family routing.
-- Shared lifecycle.
-- Workflow selection and handoff logic.
-
-Stage 2 does not yet implement full specialist playbooks, design-system foundations, detailed UX/UI standards, accessibility test procedures, or technical build playbooks. These should be developed and validated as separate modules after the router is reviewed.
-
-## Adding a specialist workflow
-
-Create a focused module under an appropriate `03-SPECIALISTS/` subfolder only when the workflow is sufficiently defined. Update this catalogue and `OS-INDEX.md` with its path, trigger, and scope. Avoid copying universal rules into each specialist file; link to the canonical source.
+## Adding or refining a workflow
+Keep specialist details in the relevant module. Link to canonical universal rules rather than duplicating them. Update this catalogue and OS-INDEX.md when adding or renaming a module.
