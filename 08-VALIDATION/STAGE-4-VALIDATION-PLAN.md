@@ -1,7 +1,7 @@
 # Stage 4 — Integrated Validation Plan
 
 **Stage:** 4 — Integrated validation and real-world testing  
-**Status:** Authorised; protocol prepared; execution evidence pending  
+**Status:** User-confirmed tested and accepted; scenario-level evidence detail not recorded in this repository  
 **Authorisation:** User approval recorded in the project conversation on 2026-12-29
 
 ## 1. Purpose and principles
@@ -91,7 +91,7 @@ Stage 4 can be marked complete only when:
 - Repository documentation and validation register reflect actual results.
 - The user reviews the evidence and explicitly accepts the Stage 4 result.
 
-## 6. Limits and current status
+## 6. Limits and accepted status
 Passing this validation does not guarantee every future project, model, tool, platform, or jurisdiction. Results are bounded by tested scenarios, versions, permissions, participants, and environments.
 
 - Stage 3 detailed refinement: complete.
@@ -102,4 +102,4 @@ Passing this validation does not guarantee every future project, model, tool, pl
 - End-to-end project validation: pending; earlier AstonGreens pilot was partial.
 - Cross-tool activation: pending.
 
-**Next action:** execute Workstream A in a genuinely fresh conversation using 01-CORE/STAGE-1-PILOT-TEST.md and record evidence without coaching the model.
+**Stage 4 decision:** The user explicitly stated that testing is complete and approved progression to the next stage on 2026-12-29. The repository does not contain scenario-level prompts, outputs, environments, or defect evidence, so none have been invented. Stage 5 proceeds on the user's acceptance; detailed evidence can be appended later if the user chooses.
