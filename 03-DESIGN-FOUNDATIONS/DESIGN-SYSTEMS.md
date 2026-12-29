@@ -1,23 +1,59 @@
 # Design Systems
 
 ## Purpose
-Create shared product language and implementation consistency without turning the system into a creative straightjacket.
+Create a shared product language and implementation consistency without turning the system into a creative straightjacket. A design system should solve recurring product needs; it is not a requirement to build a component library for every project.
 
-## Layers
-1. Principles and governance.
-2. Design tokens: colour roles, typography, spacing, sizing, radius, elevation, motion and breakpoints where useful.
-3. Components: anatomy, variants, states, behaviour, accessibility and content guidance.
-4. Patterns: task-level compositions and flows.
-5. Templates: repeatable page or screen structures where appropriate.
+## 1. Decide whether a system is needed
+Assess product scale, number of surfaces, team size, repeated patterns, release cadence, accessibility risk, and maintenance capacity. For a small one-off deliverable, a documented set of styles and reusable assets may be more appropriate than a full system.
 
-## Build process
-Audit existing UI and code; identify repeated needs; define foundations; prioritise components by usage and risk; document variants and states; align design and code; test with real content; publish versioned guidance.
+Audit existing UI, code, brand rules, components, dependencies, and user pain before proposing a replacement.
 
-## Component specification
-Document purpose, when to use/not use, anatomy, variants, states, responsive behaviour, keyboard and assistive-technology behaviour, content rules, examples, and implementation notes.
+## 2. System layers
+1. **Principles and governance:** purpose, design values, ownership, contribution, and decision rights.
+2. **Foundations and tokens:** colour roles, typography, spacing, sizing, radius, elevation, motion, and breakpoints where useful.
+3. **Components:** anatomy, variants, states, behaviour, accessibility, and content guidance.
+4. **Patterns:** task-level compositions and flows made from components.
+5. **Templates:** repeatable page or screen structures where they genuinely help.
+6. **Guidance and examples:** usage rules, do/don't examples, code references, and migration notes.
 
-## Governance
-Name owners, contribution process, review cadence, versioning, deprecation, and migration expectations. Avoid adding components for one-off decoration. Measure adoption and usability rather than component count.
+## 3. Token practice
+- Use semantic names that describe purpose, not only raw appearance (for example, text-primary rather than blue-900).
+- Separate primitive values from semantic tokens when scale and theming justify it.
+- Define relationships and fallback behaviour for themes and modes.
+- Keep tokens traceable between design files and implementation.
+- Avoid tokenising every one-off value without a real reuse or governance need.
+- Document contrast intent and usage restrictions for semantic colours.
 
-## Guardrail
-Reuse patterns when it reduces cognitive load or implementation cost. Permit justified exceptions. A design system should support a product's identity, not erase it.
+## 4. Component specification
+For each component document:
+- Name, purpose, and user problem it supports.
+- When to use and when not to use.
+- Anatomy and semantic structure.
+- Variants, properties, and default behaviour.
+- Interaction states and state transitions.
+- Responsive behaviour and content limits.
+- Keyboard, focus, accessible name, role, and assistive-technology behaviour.
+- Content, validation, and error guidance.
+- Design reference and implementation reference.
+- Known limitations, examples, and owner.
+
+A visual component without behaviour, state, and accessibility guidance is not a complete component specification.
+
+## 5. Build and adoption process
+1. Audit existing design and implementation.
+2. Identify repeated needs and high-risk patterns.
+3. Agree principles, foundations, naming, and governance.
+4. Prioritise components by user impact, reuse, and implementation risk.
+5. Design and implement in partnership; do not let design and code drift.
+6. Test with real content, responsive conditions, keyboard, and assistive technology.
+7. Document, version, publish, and communicate changes.
+8. Monitor adoption, defects, user friction, and contribution needs.
+
+## 6. Governance and change
+Define system owner, decision rights, contribution process, review cadence, versioning, deprecation, migration expectations, and support channel. Breaking changes need impact assessment and migration guidance. Do not silently remove or rename shared tokens/components.
+
+## 7. Measure usefulness
+Useful signals may include adoption across eligible product areas, duplicate patterns, accessibility defects, implementation consistency, contribution turnaround, upgrade effort, and user task outcomes. Component count and library size are not success measures by themselves.
+
+## 8. Exceptions
+Permit justified product-specific exceptions. Record why the shared pattern does not fit, who accepted the exception, and whether it should inform a future system change. Reuse patterns when it reduces cognitive load or implementation cost; do not force sameness for its own sake.
