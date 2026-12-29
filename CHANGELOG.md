@@ -1,3 +1,9 @@
+## 0.9.0 — Stage 6 adoption and continuous improvement (2026-12-29)
+- Recorded the user's approval to proceed from Stage 5; remaining repository QA and pilot evidence are carried forward rather than represented as complete.
+- Added Stage 6 adoption and continuous-improvement plan, including pilot selection, evidence capture, issue triage, regression, and exit criteria.
+- Added the 10-ADOPTION documentation section.
+- Updated README and OS index to version 0.9.0 and Stage 6.
+
 # Changelog
 
 ## 0.8.0 — Stage 5 operationalisation (2026-12-29)
