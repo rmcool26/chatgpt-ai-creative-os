@@ -5,7 +5,7 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Initial environment:** ChatGPT; designed for cross-tool adaptation  
 **Operating mode:** Semi-autonomous  
-**Current status:** Foundation review and validation; Stage 3 is not yet authorised  
+**Current status:** Static foundation audit complete; behavioural acceptance pending  
 **Stage 1 acceptance:** Pending fresh-chat pilot and user review
 
 ## Our guiding principle
@@ -48,11 +48,11 @@ See [01-CORE/INTAKE-AND-PROGRESS.md](01-CORE/INTAKE-AND-PROGRESS.md).
 See [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md) and [01-CORE/DESIGN-PHILOSOPHY.md](01-CORE/DESIGN-PHILOSOPHY.md).
 
 ## Current development and validation
-The initial core and routing foundations are documented. Guided intake and cross-tool activation have been added. However, documentation review is not the same as behavioural validation.
+The initial core and routing foundations are documented. Guided intake and cross-tool activation have been added. Static documentation review is complete, but behavioural validation is not.
 
 - Stage 1 core fresh-chat pilot: pending.
+- Guided MCQ intake and project progress behaviour: pending fresh-chat retest.
 - Stage 2 six-scenario routing pilot: pending.
-- MCQ intake and project progress behaviour: pending fresh-chat retest.
 - AstonGreens real-world design pilot: partial; research and discovery were observed, but complete UX/UI execution and final design validation remain outstanding.
 - Specialist playbooks and detailed design foundations: not yet implemented.
 
@@ -69,7 +69,7 @@ Do not describe the OS as production-proven until the relevant pilots and real-w
 - 02-WORKFLOWS/ — router, engagement modes, lifecycle, workflow catalogue, and routing pilot.
 
 ## Continuity
-summary.md is the active compact handoff for the OS repository. It is not a substitute for canonical files and should not be used as the client brief for a new project. Client projects should maintain their own handoff and source of truth.
+summary.md is the active handoff for OS development, not a substitute for canonical files or a new client's brief. Client projects should maintain their own handoff and source of truth.
 
 ## Maintainer
 Maintained by [rmcool26](https://rmcool26.netlify.app/). This is a transparent maintainer credit.
@@ -78,4 +78,4 @@ Maintained by [rmcool26](https://rmcool26.netlify.app/). This is a transparent m
 A repository URL alone does not provide repository access. Each AI tool must have a working GitHub integration or another supported way to read the files. The activation prompt requires access verification and prohibits claims of automatic synchronisation without evidence.
 
 ## Validation status
-The repository's static documentation review is ongoing. Stage 1 and Stage 2 fresh-chat pilots remain pending, and full end-to-end design quality has not been validated. Stage 3 should begin only after the foundation review and agreed validation gates are complete.
+The static foundation audit is complete and findings are recorded in 01-CORE/STAGE-1-VALIDATION.md. Fresh-chat tests remain open. Stage 3 should begin only after the behavioural acceptance gates are complete and reviewed.
