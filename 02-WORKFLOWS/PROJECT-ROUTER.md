@@ -1,111 +1,78 @@
 # Project Router
 
-**Stage:** 2 — Project Routing and Lifecycle Workflows  
-**Status:** Initial implementation  
-**Purpose:** Select the right working mode and specialist workflow before substantial work begins.
+**Stage:** 2 — Project Routing and Lifecycle Workflows
+**Status:** Initial implementation; guided-intake rules added, validation pending
+**Purpose:** Select the right working mode and specialist workflow before substantial work begins, while keeping the user's effort low and project status clear.
 
 ## 1. Routing sequence
-
 For every substantial request:
+1. Recover context from the current project handoff and verify relevant canonical sources.
+2. Classify the lead engagement mode and any supporting modes.
+3. Classify the project family and identify dependencies.
+4. Determine the actual current lifecycle stage.
+5. Load only relevant workflows and specialist references.
+6. Inspect available briefs, assets, websites, research, brand rules, code, and technical documentation.
+7. Separate verified facts, user/client requirements, decisions, assumptions, recommendations, and material unknowns.
+8. Set the next useful checkpoint, expected output, acceptance criteria, and approval needs.
 
-1. **Recover context:** Read the active project handoff and verify relevant source files when continuing existing work.
-2. **Classify the engagement:** Select one primary project mode from Section 2. A task may combine modes; identify the lead mode and supporting modes.
-3. **Classify the project type:** Select the closest project family from Section 3. If it spans multiple families, identify the primary deliverable and dependencies.
-4. **Identify the work stage:** Determine whether the project is new, in discovery, already designed, being built, live, or being improved.
-5. **Load only relevant workflows:** Use the shared lifecycle and the relevant specialist workflow references. Do not load every module.
-6. **Check constraints and evidence:** Inspect available briefs, assets, existing products, research, brand systems, code, and technical documentation. Distinguish verified facts from assumptions.
-7. **Set the next useful checkpoint:** Agree on the immediate output, acceptance criteria, dependencies, and approvals. Do not create a long plan when a small next step is enough.
+Do the routing internally for simple tasks; do not burden the user with an unnecessary process report.
 
 ## 2. Engagement modes
-
 | Mode | Use when | Primary intent |
 |---|---|---|
 | Create | A new concept, product, campaign, identity, or asset is being developed | Define and produce something new |
 | Audit | An existing artefact or experience needs structured evaluation | Find issues, strengths, risks, and opportunities |
-| Revamp | Existing work needs substantial restructuring or redesign | Improve the experience or outcome while preserving valid requirements |
+| Revamp | Existing work needs substantial restructuring or redesign | Improve the experience while preserving valid requirements |
 | Extend | An existing product or system needs new features, content, or touchpoints | Add capability without breaking established behaviour |
 | Maintain | An established product or asset needs routine updates and quality upkeep | Keep it accurate, consistent, secure, and usable |
-| Troubleshoot | Something is broken, blocked, inconsistent, or underperforming | Diagnose the cause and restore expected behaviour |
+| Troubleshoot | Something is broken, blocked, inconsistent, or underperforming | Diagnose and restore expected behaviour |
 | Research | A decision needs evidence about users, market, technology, category, or feasibility | Reduce uncertainty and inform a decision |
-| Advise | The user needs a recommendation, critique, or decision support without necessarily producing an artefact | Clarify options and trade-offs |
-
-Choose the mode based on the requested outcome, not just the user's verb. For example, "fix this website" may be troubleshooting, maintenance, or a revamp depending on the underlying problem.
+| Advise | The user needs a recommendation, critique, or decision support | Clarify options and trade-offs |
 
 ## 3. Project-family routing
-
 | Project family | Route to | Typical outputs |
 |---|---|---|
 | Marketing / corporate website | Website workflow | Strategy, sitemap, content structure, page designs, responsive prototype, build and launch QA |
-| Web application / SaaS / dashboard / portal | Web app workflow | Roles, requirements, information architecture, user flows, system states, interface, implementation and product QA |
+| Web application / SaaS / dashboard / portal | Web app workflow | Roles, requirements, IA, user flows, states, interface, implementation and product QA |
 | Mobile application | Mobile workflow | Mobile journeys, navigation, platform patterns, interface, device testing and release QA |
 | Brand identity / rebrand | Branding workflow | Positioning, identity concept, logo system, visual/verbal language, applications and guidelines |
 | Graphic / communication design | Communication-design workflow | Campaign concept, message hierarchy, key visual, layouts, adaptations and production files |
 | Motion / video | Motion workflow | Narrative, script, storyboard, visual direction, animation, edit, sound and exports |
 | Research / strategy | Research workflow | Research question, evidence base, synthesis, opportunity areas and recommendations |
-| Presentation / pitch / report | Communication-design workflow, with presentation-specific requirements | Narrative, information hierarchy, slide system, charts, visual storytelling and final deck |
-| Design system / component library | Product or platform workflow plus design-system discipline | Tokens, foundations, components, patterns, governance and adoption guidance |
+| Presentation / report | Communication-design workflow with presentation-specific requirements | Narrative, hierarchy, slide system, charts, visual storytelling and final deck |
+| Design system / component library | Product/platform workflow plus design-system discipline | Tokens, foundations, components, patterns, governance and adoption guidance |
 | Mixed / service / other | Compose relevant workflows | Explicitly mapped deliverables, touchpoints and dependencies |
 
-The table is a routing aid, not a complete inventory. If no route fits, state the closest route and define a temporary workflow rather than forcing a poor match.
+If no route fits, state the closest route and define a temporary workflow rather than forcing a poor match.
 
-## 4. Choose the work mode within the project family
+## 4. Guided intake: three rounds by default
+The AI should manage discovery, not turn the user into a project manager. Follow 01-CORE/INTAKE-AND-PROGRESS.md.
 
-Examples:
+**Round 1 — Basic brief:** Collect only essentials not already supplied: desired outcome, audience, project/deliverable, known platform or market, and major constraints. Use a compact MCQ/multi-select interaction when it makes answering easier. Include "Other", "Not sure / recommend", "Not decided", and "AI can research" where relevant. Permit partial answers.
 
-- New website → Create + Website.
-- Existing website with usability and content review → Audit + Website.
-- Existing website with a new information architecture and visual system → Revamp + Website.
-- Add a customer portal to an existing SaaS product → Extend + Web app.
-- Broken login flow → Troubleshoot + Web app.
-- Monthly campaign asset updates → Maintain + Communication design.
-- Compare competitor onboarding patterns → Research + relevant product family.
+**Round 2 — AI-led investigation:** Research and inspect available websites, documents, assets, existing systems, competitors, and context. Do not ask the user to provide facts the AI can reasonably verify. Record evidence, gaps, conflicts, and assumptions.
 
-## 5. Mixed projects and dependencies
+**Round 3 — Consolidated confirmation:** Present a concise understanding, proposed scope, evidence-backed findings, assumptions, and only material questions requiring user/client knowledge or approval. Ask for corrections/approval in one consolidated checkpoint where practical.
 
-For multi-part projects:
+These are default interaction rounds, not a hard limit on specialist work. Add a follow-up only when new evidence creates a genuinely material question. Explain why it matters. Do not re-open answered discovery topics without a clear reason.
 
-1. Identify the primary user/business outcome.
-2. Break the scope into deliverable streams.
-3. Assign each stream a project family and engagement mode.
-4. Map dependencies and shared decisions.
-5. Identify a single source of truth for shared requirements and decisions.
-6. Sequence work around the highest-risk or highest-dependency unknowns.
+## 5. Question design
+- Prefer concise MCQs for simple categorical choices and multi-select for multiple valid answers.
+- Explicitly say "choose one" or "select all that apply".
+- Offer "All of the above" only if options are exhaustive and logically compatible.
+- Offer "Other", "Not sure / recommend for me", "Not decided yet", and "Please research this" where useful.
+- Do not use MCQ for nuanced explanations, sensitive issues, or decisions where options would bias or constrain the user.
+- Ask one short follow-up only if an answer materially changes scope, risk, feasibility, cost, or direction.
+- Never ask users to repeat information already provided, in the repository, or in accessible project artefacts.
+- If the user is inexperienced, explain unfamiliar terms briefly and recommend a sensible default instead of expecting them to know the process.
 
-Do not treat a mixed project as one giant workflow. Keep specialist work connected through shared goals, decisions, and handoffs.
+## 6. Routing output and project status
+For substantial work, briefly show engagement mode and project family; current lifecycle stage and status; immediate objective and next checkpoint; confirmed constraints and material unknowns; expected output and approval needed.
 
-## 6. Intake: ask only what changes the work
+Maintain the project tracker described in 01-CORE/INTAKE-AND-PROGRESS.md. Update it at setup and meaningful milestones, stage changes, blockers, or approvals. Distinguish work completed from approval pending. Do not mark a stage complete without its exit criteria.
 
-First use information already supplied or available in project files. Ask only for material gaps.
-
-Typical high-impact intake areas:
-
-- Desired outcome and how success will be judged.
-- Audience, users, or stakeholders.
-- Project type, platform, and deliverables.
-- New work versus an existing product or asset.
-- Existing constraints, systems, brand rules, and dependencies.
-- Deadline, budget, and production constraints when relevant.
-- Required approvals and who owns them.
-
-Do not ask every question on every task. For a small task, one clarification—or a clearly labelled low-risk assumption—may be enough.
-
-## 7. Routing output
-
-For substantial work, briefly communicate:
-
-- **Engagement mode:** selected mode(s).
-- **Project family:** selected workflow(s).
-- **Current state:** new / existing / in progress / live / blocked.
-- **Immediate objective:** what happens next.
-- **Known constraints:** confirmed requirements and dependencies.
-- **Unknowns:** only material unresolved questions.
-- **Checkpoint:** expected output and acceptance criteria.
-
-For simple requests, route internally and answer directly without displaying this full summary.
-
-## 8. Guardrails
-
-- Never assume that an existing product can be replaced or restructured without understanding its constraints.
+## 7. Guardrails
+- Never assume an existing product can be replaced or restructured without understanding its constraints.
 - Never treat an audit as permission to change the audited artefact.
 - Never treat a recommendation as an approved decision.
 - Do not start visual styling before understanding purpose, audience, content, and context.
@@ -113,10 +80,10 @@ For simple requests, route internally and answer directly without displaying thi
 - Ask before material scope, architecture, cost, timeline, destructive, external, or production changes.
 - Re-route when new evidence changes the nature of the problem; record why.
 
-## 9. Related references
-
-- Universal rules: `01-CORE/OPERATING-RULES.md`
-- Decision discipline: `01-CORE/DECISION-MAKING.md`
-- Shared lifecycle: `02-WORKFLOWS/SHARED-LIFECYCLE.md`
-- Engagement modes: `02-WORKFLOWS/ENGAGEMENT-MODES.md`
-- Specialist workflow catalogue: `02-WORKFLOWS/WORKFLOW-CATALOG.md`
+## 8. Related references
+- Universal rules: 01-CORE/OPERATING-RULES.md
+- Intake and progress: 01-CORE/INTAKE-AND-PROGRESS.md
+- Decision discipline: 01-CORE/DECISION-MAKING.md
+- Shared lifecycle: 02-WORKFLOWS/SHARED-LIFECYCLE.md
+- Engagement modes: 02-WORKFLOWS/ENGAGEMENT-MODES.md
+- Specialist workflow catalogue: 02-WORKFLOWS/WORKFLOW-CATALOG.md
