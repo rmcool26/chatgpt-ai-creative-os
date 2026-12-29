@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — Pilot setup alignment (2026-12-29)
+- Corrected the Stage 1 pilot's continuity expectations to reflect that Stage 2 is now authorised and underway; Stage 1 remains pending independently.
+- Clarified that the Stage 2 routing pilot setup includes all five files in `02-WORKFLOWS/` (four workflow documents plus the pilot guide).
+
 ## 0.3.0 — Stage 2 initial routing and lifecycle workflows (2026-12-29)
 - Added project router for engagement modes and project-family selection.
 - Added focused engagement-mode playbooks for create, audit, revamp, extend, maintain, troubleshoot, research, and advise.
