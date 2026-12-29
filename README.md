@@ -4,8 +4,8 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Operating mode:** Semi-autonomous  
-**Current stage:** Stage 3 — foundations and specialist workflows  
-**Validation:** Implementation in progress; behavioural acceptance pending
+**Current stage:** Stage 3 detailed refinement complete; practical validation pending  
+**Version:** 0.6.0
 
 ## Our guiding principle
 
@@ -28,7 +28,7 @@ The AI manages discovery. It asks only material questions, researches independen
 - **03-DESIGN-FOUNDATIONS/** — reusable UX, visual, responsive, interaction and design-system principles.
 - **04-SPECIALISTS/** — tailored playbooks for websites, web apps/SaaS, mobile, branding, graphic communication, motion/video, research and presentations.
 - **05-QUALITY/** — quality gates, accessibility, UX/UI review and handoff.
-- **06-TEMPLATES/** — project brief, research, decision, design review, QA and handoff templates.
+- **06-TEMPLATES/** — project brief, research, decision, design review, QA and handoff.
 - **07-ADAPTERS/** — environment-specific setup and capability guidance.
 - **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
@@ -38,7 +38,9 @@ The shared lifecycle is Discover → Define → Explore → Design → Prototype
 Foundations are decision aids, not aesthetic templates. A design system supports consistency where it helps, while allowing justified exceptions. AI must not flatten individual creative direction.
 
 ## Development and validation
-Stage 1 core and Stage 2 routing are documented; their fresh-chat pilots remain pending. Stage 3 implementation is now authorised and initial modules have been added. Static review, depth checks, link checks, and behavioural testing are still required. The AstonGreens website pilot remains partial: discovery was observed, but full design execution and validation were not completed.
+Stage 3 detailed refinement is complete. The design foundations, eight specialist workflows, quality modules, templates, and ChatGPT adapter have been expanded and verified against the committed repository files.
+
+Practical behavioural validation remains pending. Stage 1 core and Stage 2 routing fresh-chat pilots also remain pending. The earlier AstonGreens website pilot was partial: discovery was observed, but full design execution and validation were not completed.
 
 Do not describe the OS as production-proven until relevant pilots and real-world workflows pass.
 
