@@ -32,7 +32,7 @@ See [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md).
 Created:
 - [09-RELEASE/README.md](09-RELEASE/README.md).
 - [09-RELEASE/STAGE-5-RELEASE-READINESS.md](09-RELEASE/STAGE-5-RELEASE-READINESS.md).
-- Governance and maintenance guidance is being added.
+- [09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md](09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md) — ownership, contributions, change control, privacy, licensing, and maintenance.
 
 Workstreams:
 1. Define first-release scope and supported environments.
@@ -49,13 +49,13 @@ Workstreams:
 - Do not describe the OS as production-proven across all tools or project types.
 
 ## Current findings
-- README and summary had stale Stage 4 status/version text; these are being aligned to 0.8.0 and Stage 5.
+- README and summary had stale Stage 4 status/version text; these are now aligned to 0.8.0 and Stage 5.
 - OS-INDEX contained literal escaped newline sequences in its release section; corrected.
 - Governance and maintenance needed a dedicated, discoverable document.
 - Full-repository link and reference QA remains in progress.
 
 ## Next action
-Finish the governance document, audit internal relative links and index coverage, verify all changed files, then prepare a release candidate for explicit user review. Do not publish or tag a release without approval.
+Complete the full internal-link and index-coverage audit, verify all changed files, then prepare a release candidate for explicit user review. Do not publish or tag a release without approval.
 
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
