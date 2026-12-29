@@ -1,33 +1,63 @@
 # Accessibility Checklist
 
-Use this as a practical review aid, not a formal conformance claim. Select applicable criteria and test with appropriate tools and people.
+## Purpose and limits
+Use this as a practical design and QA review aid, not a substitute for the applicable standard, specialist evaluation, or testing with people with disabilities. Select criteria relevant to the product and context. Do not make a WCAG conformance claim from this checklist alone.
+
+## Reference baseline
+For web content, use **WCAG 2.2** as the default technical reference unless a contract, regulation, procurement requirement, or client policy specifies another target. Confirm the required conformance level and jurisdiction with the responsible owner. WCAG conformance is assessed against the full applicable requirements; passing selected checks is not equivalent to conformance.
+
+Primary reference: https://www.w3.org/TR/WCAG22/
+W3C overview and supporting resources: https://www.w3.org/WAI/standards-guidelines/wcag/
 
 ## Perceivable
-- Text and meaningful UI contrast are checked.
-- Information is not conveyed by colour alone.
-- Text can resize and content reflows where applicable.
-- Images have appropriate alternatives; decorative images are ignored by assistive technology.
-- Captions/transcripts are available for relevant media.
-- Structure and reading order are meaningful.
+- Text alternatives communicate the purpose of meaningful images; decorative images are ignored by assistive technology.
+- Audio/video alternatives, captions, and transcripts are provided where applicable.
+- Content structure, headings, labels, and reading order are meaningful.
+- Colour is not the only way information or status is communicated.
+- Text and meaningful non-text UI elements have sufficient contrast against adjacent colours.
+- Text can be resized and content reflows without loss of information or functionality, within applicable criteria.
+- Content is not dependent on visual position, shape, or sensory characteristics alone.
+- Charts and complex visuals have an equivalent explanation or data representation where needed.
 
 ## Operable
-- Core tasks work with keyboard.
-- Focus is visible, logical, and not obscured.
-- Controls have usable target sizes and spacing.
-- No keyboard traps.
-- Motion can be reduced; flashing hazards are avoided.
-- Time limits can be extended or are justified.
+- All essential functionality is available from a keyboard.
+- Keyboard focus is visible, logical, and not trapped or obscured.
+- Focus order follows a meaningful sequence.
+- Controls and targets are usable without unnecessary precision; check WCAG 2.2 target-size requirements where applicable.
+- Dragging actions have an alternative single-pointer method where required.
+- Hover/focus content can be accessed and dismissed appropriately.
+- Time limits, moving content, flashing, and animation do not create avoidable barriers.
+- Authentication does not rely on an inaccessible cognitive test where alternatives are required.
+- Help mechanisms are consistently located where applicable.
 
 ## Understandable
-- Labels, instructions, and errors are clear.
+- Page and content language are identified correctly.
+- Labels, instructions, and error messages are clear and specific.
+- Required fields, formats, and consequences are explained before avoidable errors occur.
 - Navigation and repeated patterns are predictable.
-- Input errors identify the problem and how to fix it.
-- Language changes and unusual terms are identified where supported.
+- Input errors identify the affected field and explain how to correct the issue.
+- Users are not asked to re-enter information unnecessarily.
+- Unexpected context changes do not occur merely because a control receives focus or input.
 
 ## Robust
-- Semantic elements and accessible names are used.
-- Status changes are announced appropriately.
-- Components work with supported assistive technologies.
+- Semantic elements and accessible names, roles, and states are implemented.
+- Dynamic status changes are exposed to assistive technology where appropriate.
+- Custom components work with supported browsers and assistive technologies.
+- Markup and component behaviour follow platform accessibility patterns.
 
-## Record
-Document page/component, criterion, test method, result, severity, evidence, and retest. Automated scans alone do not establish accessibility.
+## Test beyond automated scans
+Combine automated checks with manual review. At minimum, evaluate keyboard operation, focus visibility/order, zoom/reflow, contrast, names/roles/states, forms and errors, and critical task flows. Include screen-reader testing and people with relevant lived experience when risk, scope, or assurance needs justify it. Automated tools can identify some issues but cannot establish accessibility by themselves.
+
+## Record findings
+For each issue capture:
+- Page, component, and user task.
+- Applicable WCAG criterion or other requirement, if identified.
+- Test method, environment, and assistive technology.
+- Expected and actual result.
+- Evidence and reproducible steps.
+- Severity, user impact, and scope.
+- Owner, remediation, and retest result.
+
+## Sources
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/
+- W3C Web Accessibility Initiative, WCAG overview: https://www.w3.org/WAI/standards-guidelines/wcag/
