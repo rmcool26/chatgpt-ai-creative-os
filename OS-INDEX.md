@@ -9,28 +9,34 @@
 
 ## How to use
 1. Read AGENTS.md and this index.
-2. Read summary.md only when continuing OS development or an established project.
+2. Read summary.md only when continuing an established OS/project effort.
 3. Load relevant core modules.
 4. Route substantial work through 02-WORKFLOWS/PROJECT-ROUTER.md.
 5. Load only relevant foundation, specialist, quality, and template modules.
 6. Verify canonical files and record evidence; summaries are not substitutes.
 
-## 01 — Core
-- IDENTITY.md — purpose and role.
-- OPERATING-RULES.md — universal execution and approval rules.
-- INTAKE-AND-PROGRESS.md — guided intake and tracker.
-- DESIGN-PHILOSOPHY.md — creative agency, originality, UX and craft.
-- CONTEXT-MANAGEMENT.md — continuity and progressive disclosure.
-- DECISION-MAKING.md — evidence and decisions.
-- ARCHITECTURE-DECISIONS.md — approved architecture.
-- STAGE-1-VALIDATION.md and STAGE-1-PILOT-TEST.md — core behavioural acceptance.
+## Original six-stage roadmap
+1. **Stage 1 — Foundation:** identity, operating rules, intake, context, decisions.
+2. **Stage 2 — Routing and lifecycle:** project router, engagement modes, shared lifecycle.
+3. **Stage 3 — Design foundations and specialist workflows:** foundations and eight specialist playbooks.
+4. **Stage 4 — Quality and validation:** quality gates, accessibility, UX/UI review, integrated validation.
+5. **Stage 5 — Adapters and environment readiness:** activation and environment-specific capability guidance.
+6. **Stage 6 — Integrated completion, real-project testing, and release readiness:** end-to-end acceptance, fixes, evidence, and release decision.
 
-## 02 — Project routing
-- PROJECT-ROUTER.md — engagement and project-family routing.
-- ENGAGEMENT-MODES.md — create, audit, revamp, extend, maintain, troubleshoot, research and advise.
-- SHARED-LIFECYCLE.md — iterative lifecycle.
-- WORKFLOW-CATALOG.md — specialist map.
-- STAGE-2-ROUTING-PILOT.md — six-scenario routing test.
+The roadmap ends at Stage 6. Former Stage 5–8 operational/adoption/ecosystem/measurement documents are retained as supporting references, not additional roadmap stages or mandatory sequential gates.
+
+## 01 — Core
+- [01-CORE/IDENTITY.md](01-CORE/IDENTITY.md) — purpose and role.
+- [01-CORE/OPERATING-RULES.md](01-CORE/OPERATING-RULES.md) — universal execution and approval rules.
+- [01-CORE/INTAKE-AND-PROGRESS.md](01-CORE/INTAKE-AND-PROGRESS.md) — guided intake and tracker.
+- [01-CORE/DESIGN-PHILOSOPHY.md](01-CORE/DESIGN-PHILOSOPHY.md) — creative agency, originality, UX and craft.
+- [01-CORE/CONTEXT-MANAGEMENT.md](01-CORE/CONTEXT-MANAGEMENT.md) — continuity and progressive disclosure.
+- [01-CORE/DECISION-MAKING.md](01-CORE/DECISION-MAKING.md) — evidence and decisions.
+- [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md) — approved architecture.
+- [01-CORE/STAGE-1-VALIDATION.md](01-CORE/STAGE-1-VALIDATION.md) and [01-CORE/STAGE-1-PILOT-TEST.md](01-CORE/STAGE-1-PILOT-TEST.md) — foundation acceptance.
+
+## 02 — Project routing and lifecycle
+See [02-WORKFLOWS/PROJECT-ROUTER.md](02-WORKFLOWS/PROJECT-ROUTER.md), [02-WORKFLOWS/ENGAGEMENT-MODES.md](02-WORKFLOWS/ENGAGEMENT-MODES.md), [02-WORKFLOWS/SHARED-LIFECYCLE.md](02-WORKFLOWS/SHARED-LIFECYCLE.md), and [02-WORKFLOWS/WORKFLOW-CATALOG.md](02-WORKFLOWS/WORKFLOW-CATALOG.md).
 
 ## 03 — Design foundations
 See [03-DESIGN-FOUNDATIONS/README.md](03-DESIGN-FOUNDATIONS/README.md). Includes design principles, UX, visual, responsive/interaction, and design-system foundations.
@@ -42,37 +48,29 @@ See [04-SPECIALISTS/README.md](04-SPECIALISTS/README.md). Eight playbooks: websi
 See [05-QUALITY/README.md](05-QUALITY/README.md). Includes quality gates, accessibility, UX/UI review, and delivery handoff.
 
 ## 06 — Templates
-See [06-TEMPLATES/README.md](06-TEMPLATES/README.md) for project, research, decision, design review, QA, handoff, adoption, and Stage 8 operating records.
+See [06-TEMPLATES/README.md](06-TEMPLATES/README.md) for project, research, decision, design review, QA, handoff, adoption, and operating records. Use only the templates relevant to the task.
 
 ## 07 — Adapters
-See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instructions must preserve universal OS rules and disclose tool limitations.
+See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instructions must preserve universal OS rules and disclose tool limitations. Do not claim support without testing.
 
-## 08 — Validation
-- [08-VALIDATION/STAGE-4-VALIDATION-PLAN.md](08-VALIDATION/STAGE-4-VALIDATION-PLAN.md) — integrated validation workstreams and exit criteria.
+## 08 — Validation and final acceptance
+- [08-VALIDATION/STAGE-4-VALIDATION-PLAN.md](08-VALIDATION/STAGE-4-VALIDATION-PLAN.md) — original validation workstreams.
 - [08-VALIDATION/VALIDATION-REGISTER.md](08-VALIDATION/VALIDATION-REGISTER.md) — evidence, defects, retests, exceptions, and acceptance record.
+- [08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md](08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md) — final Stage 6 acceptance matrix and real-project test sequence.
 
-## 09 — Release and operationalisation
-- [09-RELEASE/README.md](09-RELEASE/README.md) — release documentation.
-- [09-RELEASE/STAGE-5-RELEASE-READINESS.md](09-RELEASE/STAGE-5-RELEASE-READINESS.md) — onboarding, governance, release QA, adoption, and exit criteria.
-- [09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md](09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md) — ownership, contributions, change control, privacy, and maintenance.
+## Supporting references
+- [09-RELEASE/README.md](09-RELEASE/README.md) — release-readiness and governance references.
+- [10-ADOPTION/README.md](10-ADOPTION/README.md) — pilot and continuous-improvement guidance.
+- [11-ECOSYSTEM/README.md](11-ECOSYSTEM/README.md) — extension and integration governance.
+- [12-OPERATIONS/README.md](12-OPERATIONS/README.md) — operating cadence, outcomes, and risk guidance.
 
-## 10 — Adoption and continuous improvement
-- [10-ADOPTION/README.md](10-ADOPTION/README.md) — adoption overview.
-- [10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md](10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md) — pilot execution, feedback triage, improvement cycle, and exit criteria.
-
-## 11 — Ecosystem, extensibility, and scale
-- [11-ECOSYSTEM/README.md](11-ECOSYSTEM/README.md) — overview and entry point.
-- [11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md](11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md) — extension contracts, integrations, compatibility, contributor experience, and scale gates.
-
-## 12 — Operational maturity and impact measurement
-- [12-OPERATIONS/README.md](12-OPERATIONS/README.md) — Stage 8 overview and entry point.
-- [12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md](12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md) — operating cadence, outcome measures, risk register, module lifecycle, and change governance.
+These folders retain useful work created during the expanded roadmap. Their former stage numbers are historical labels only. They are not extra roadmap stages and must not distract from core project execution or final Stage 6 testing.
 
 ## Continuity
 [summary.md](summary.md) is the active OS handoff. [CHAT-SUMMARIES/](CHAT-SUMMARIES/) stores dated continuity snapshots when needed. Canonical files remain authoritative.
 
-## Methodology
+## Shared methodology
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
-## Status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 8 — Operational Maturity and Impact Measurement — is active. Stage 8 operating templates are implemented; adoption learning, ecosystem evidence, and repository-wide QA remain ongoing.
+## Current status
+Stage 6 — Core OS Completion and Acceptance — is active. The acceptance framework is prepared and real-project testing can begin. Behavioural evidence, pilot outcomes, and cross-environment compatibility must be recorded only when actually tested. No public release or universal production-readiness claim is implied.
