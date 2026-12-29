@@ -4,8 +4,8 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Operating mode:** Semi-autonomous  
-**Current stage:** Stage 5 — Operationalisation and Release Readiness  
-**Version:** 0.8.0
+**Current stage:** Stage 6 — Adoption, Learning, and Continuous Improvement  
+**Version:** 0.9.0
 
 ## Our guiding principle
 > **AI should make designers more capable, not make every designer produce the same design.**
@@ -31,7 +31,7 @@ The OS strengthens human judgement, creative authorship, exploration, and craft.
 - **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
 ## Development status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression to Stage 5. That approval is recorded; detailed scenario-level evidence was not supplied in this repository and is not fabricated here. Stage 5 covers onboarding, governance, repository integrity, adoption, and release readiness.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression to Stage 5. That approval is recorded; detailed scenario-level evidence was not supplied in this repository and is not fabricated here. Stage 5 progression was approved by the user. Remaining repository-wide QA and adoption evidence are carried forward into Stage 6; approval is not represented as detailed test evidence. Stage 6 focuses on authorised pilots, feedback, regression checks, and measured improvements.
 
 The OS is not being described as production-proven across all tools or project types. Stage 1/2 pilot records and other behavioural evidence must retain their actual evidence status; user approval to proceed is not a substitute for detailed test records.
 
