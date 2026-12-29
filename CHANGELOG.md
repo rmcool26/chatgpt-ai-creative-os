@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0 — Stage 3 detailed refinement (2026-12-29)
+- Expanded all five design-foundation modules with practical decision frameworks, examples, evidence handling, responsive behaviour, and design-system governance.
+- Updated accessibility guidance to use WCAG 2.2 as the web baseline reference and distinguish checklist review from conformance assessment.
+- Deepened all eight specialist playbooks with discipline-specific methods, deliverables, acceptance gates, and risk/approval guardrails.
+- Expanded quality gates, UX/UI review, and delivery handoff requirements.
+- Improved all six project templates to capture evidence, decisions, acceptance, limitations, ownership, and next actions.
+- Strengthened ChatGPT adapter guidance for repository verification, module loading, research, tool limitations, approvals, and continuity.
+- Re-fetched modified files after commits and verified current blob SHAs and non-empty content.
+- Recorded practical behavioural validation as pending; implementation/refinement does not imply pilot success.
+
 ## 0.5.0 — Stage 3 initial implementation (2026-12-29)
 - Added 03-DESIGN-FOUNDATIONS: design principles, UX, visual, responsive/interaction, and design-system foundations.
 - Added 04-SPECIALISTS: eight initial discipline playbooks.
