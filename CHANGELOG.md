@@ -5,6 +5,7 @@
 - Added focused engagement-mode playbooks for create, audit, revamp, extend, maintain, troubleshoot, research, and advise.
 - Added shared iterative lifecycle with goals, activities, possible outputs, and exit checks.
 - Added specialist workflow catalogue with clear boundaries between routing foundations and detailed future playbooks.
+- Added a six-scenario Stage 2 routing pilot with explicit pass criteria.
 - Integrated project routing into the primary agent instructions and ChatGPT adapter.
 - Updated README, OS index, Stage 1 validation record, and active summary.
 - Recorded the user's explicit authorisation to begin Stage 2 while the Stage 1 fresh-chat pilot remains pending; Stage 1 is not marked passed or accepted.
