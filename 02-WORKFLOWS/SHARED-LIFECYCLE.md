@@ -9,6 +9,8 @@ Discover → Define → Explore → Design → Prototype/Build → Validate → 
 
 For UX/product/website work, connect the research story to measurable outcomes: problem → evidence → insight → hypothesis → experience/flow → experiment → metric → learning. Use the UX Research & Product Strategy Canvas when a stakeholder-facing visual synthesis will help.
 
+The default creative ambition for substantial design work is premium agency-level craft, defined in 01-CORE/DESIGN-PHILOSOPHY.md. This is a quality bar, not a shared visual style. Mandatory internal critique applies before presenting substantial concepts or high-fidelity design.
+
 ## Project visibility
 For substantial projects, show a compact tracker at setup and update it at meaningful checkpoints:
 - Current phase and activity.
@@ -33,14 +35,14 @@ Possible outputs: refined brief, requirements/scope, user needs/use cases, succe
 
 ## 3. Explore
 **Goal:** Generate and evaluate viable approaches before committing.
-Activities: explore concepts, information structures, journeys, content and technical options; review references and category conventions; compare options against user value, business goals, feasibility, accessibility and constraints; test uncertain assumptions early; recommend a direction with rationale and trade-offs.
-Possible outputs: concept territories, sitemap/IA, journeys and role-based user/system flows, wireframes/low-fi prototypes, CRO opportunities and experiment ideas, technical options, recommended direction and decision record. For substantial research, synthesise findings into a copy-ready canvas for Figma/FigJam/Miro when useful.
-**Exit check:** A viable direction is selected or a focused experiment is defined. Material hypotheses have a validation approach.
+Activities: explore concepts, information structures, journeys, content and technical options; inspect and document supplied references when accessible; distinguish direct observations from interpretations; compare options against user value, business goals, feasibility, accessibility and constraints; test uncertain assumptions early; recommend a direction with rationale and trade-offs. When creative exploration is needed, develop genuinely different propositions and compositions rather than surface variations. Complete and record internal critique before presentation.
+Possible outputs: reference analysis, concept territories, sitemap/IA, journeys and role-based user/system flows, wireframes/low-fi prototypes, CRO opportunities and experiment ideas, technical options, recommended direction and decision record.
+**Exit check:** A viable direction is selected or a focused experiment is defined. Material hypotheses have a validation approach. For substantial visual work, the human design owner has approved the direction.
 
 ## 4. Design
 **Goal:** Turn the selected direction into a coherent, usable and sufficiently detailed solution.
-Activities: define visual/verbal/interaction/content/motion direction; establish foundations, patterns and components; design key screens/pages/assets/states and responsive behaviours; check real content, edge cases, accessibility and consistency; document rationale and trade-offs.
-Possible outputs: design concepts and rationale, wireframes and high-fidelity designs, board-linked flows, experiment variants, content/interaction specifications, component/state definitions.
+Activities: define visual/verbal/interaction/content/motion direction; establish foundations, patterns and components; design key screens/pages/assets/states and responsive behaviours; check real content, edge cases, accessibility and consistency; critique and refine craft before presenting milestones; document rationale and trade-offs.
+Possible outputs: approved visual direction, wireframes and high-fidelity designs, board-linked flows, experiment variants, content/interaction specifications, component/state definitions.
 **Exit check:** The design is complete enough for meaningful validation, prototyping, production or implementation. Obtain approvals required by project governance.
 
 ## 5. Prototype / Build
@@ -77,5 +79,3 @@ Possible outputs: outcome review, experiment results, feedback synthesis, improv
 - Tailor activities and outputs to the project family.
 - Maintain clear handoffs between people, tools and AI environments.
 - Forecasts are scenarios, not promises; do not invent baselines, uplift, or business value.
-
-For guided intake and the project tracker, see 01-CORE/INTAKE-AND-PROGRESS.md. See 02-WORKFLOWS/WORKFLOW-CATALOG.md for the workflow map.
