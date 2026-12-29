@@ -5,6 +5,7 @@ Use templates as starting points. Remove irrelevant sections and do not make use
 ## Project and delivery
 - PROJECT-BRIEF.md
 - RESEARCH-LOG.md
+- UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md — stakeholder-facing visual synthesis: problem, users/roles, evidence, opportunities, hypotheses, role-based flows, CRO experiments, baseline/scenario forecasts, and measurement plan.
 - DECISION-LOG.md
 - DESIGN-REVIEW.md
 - QA-TEST-RECORD.md
