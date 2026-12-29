@@ -78,7 +78,8 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 ## 10. Next actions
 1. Verify the newly created Stage 2 files and all updated navigation/instruction files.
 2. Review routing coverage and remove contradictions or unnecessary process.
-3. Run a Stage 2 fresh-chat routing pilot with representative website, SaaS/web app, mobile, branding, communication, and motion briefs.
+3. Run the six scenarios in `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` in a fresh chat and record observed results.
+4. Correct routing failures and retest.
 4. Correct routing failures and record actual evidence.
 5. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
 6. Run the Stage 1 core pilot when practical and record its results independently.
