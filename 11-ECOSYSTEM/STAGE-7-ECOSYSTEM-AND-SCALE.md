@@ -1,6 +1,6 @@
 # Stage 7 — Ecosystem, Extensibility, and Scale
 
-**Status:** Active  
+**Status:** User approved progression to Stage 8; ecosystem and scale evidence remains subject to its recorded criteria.  
 **Version:** 1.0.0  
 **Purpose:** Make AI Creative OS easier to extend, integrate, contribute to, and scale responsibly without weakening its human-led creative principles.
 
@@ -102,5 +102,5 @@ Stage 7 can be considered complete when:
 - Repository navigation and references have been audited.
 - Maintainer reviews the resulting version and explicitly approves the next release decision.
 
-## 10. Immediate next action
-Define and implement the extension metadata contract, then complete the repository-wide navigation and reference audit. Keep all compatibility claims scoped to evidence actually collected.
+## 10. Stage transition and carry-forward
+The user approved progression beyond Stage 7. This is a transition decision, not proof that every Stage 7 exit criterion has been independently evidenced. Extension metadata implementation, representative extension/integration evaluation, compatibility evidence, and the full repository navigation/reference audit remain carry-forward work. No broad compatibility or production-support claim is implied.
