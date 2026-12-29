@@ -1,58 +1,74 @@
 # Stage 1 Validation Record
 
-**Stage:** Core foundation  
-**Version:** 0.1.0  
-**Validation status:** Static consistency review completed; real-world validation pending.
+**Stage:** Core foundation and continuity architecture  
+**Version:** 0.2.1  
+**Updated:** 2026-12-29  
+**Validation status:** Repository/static checks completed; real-project validation and formal user acceptance pending.
 
 ## Scope checked
 
-- [x] Universal role and mission defined.
-- [x] Instruction hierarchy defined.
-- [x] Semi-autonomous operating mode defined.
-- [x] Approval boundaries defined.
-- [x] Clarification policy defined.
-- [x] Evidence and honesty standards defined.
+- [x] Universal role, mission, and instruction hierarchy defined.
+- [x] Semi-autonomous operating mode and approval boundaries defined.
+- [x] Clarification, evidence, and honesty standards defined.
 - [x] Design philosophy and originality principles defined.
-- [x] Context and token-management rules defined.
+- [x] Context and token-management principles defined.
 - [x] Decision categories and approval records defined.
-- [x] Later-stage capabilities clearly marked as not yet implemented.
+- [x] User-approved responsive, file-management, methodology, and community architecture decisions documented.
+- [x] Shared iterative lifecycle documented.
+- [x] Project-type-specific workflows identified as future specialist modules.
+- [x] Personal-agent configuration separated from universal community OS rules.
+- [x] Central index and progressive-loading approach documented.
+- [x] Active `summary.md` handoff and dated archive policy documented.
+- [x] ChatGPT adapter instructions updated for continuity recovery.
 
-## Cross-file consistency checks
+## Static / repository checks
 
-- [x] `AGENTS.md` links to all five core reference files.
-- [x] Core files do not define conflicting approval modes.
-- [x] User retains final authority.
-- [x] Research claims require evidence.
-- [x] No file claims that unbuilt workflows or integrations already exist.
-- [x] Context rules favour progressive disclosure.
-- [x] Design philosophy does not confuse novelty with relevance.
-- [x] Delivery rules require truthful test reporting.
+- [x] `AGENTS.md` is the primary entry point.
+- [x] `OS-INDEX.md` maps current core files and distinguishes existing files from target architecture.
+- [x] `summary.md` records current stage, decisions, file map, validation status, and next action.
+- [x] Architecture decisions are recorded in a dedicated canonical file.
+- [x] Continuity instructions appear in the agent contract, context-management guide, and ChatGPT adapter.
+- [x] README links point to current entry points.
+- [x] Changelog records the Stage 1 continuity update.
+- [x] No claim is made that Stage 2 workflows or unbuilt specialist modules already exist.
+- [ ] Full automated link checker / instruction test suite — not implemented.
+- [ ] Cross-model / cross-environment retrieval tests — pending.
 
 ## Known limitations
 
-1. This is a written instruction baseline, not an autonomous software agent.
-2. ChatGPT's ability to access repository files depends on available connections or files attached to the ChatGPT Project.
-3. No automated policy test suite has been implemented.
-4. Scratch, revamp, extend, and maintenance workflows are not yet defined.
-5. Specialist modules and detailed QA checklists are not yet included.
-6. The rules have not yet been validated across multiple real projects or AI models.
+1. This is an instruction and documentation framework, not an autonomous software agent by itself.
+2. Repository access depends on the AI environment's connected GitHub permissions or files supplied to the project.
+3. Updating `summary.md` requires actual write access; an AI must not claim it has saved changes when it has only drafted text.
+4. The 180-line / 6,000-token archive threshold is a maintenance heuristic, not a universal model limit.
+5. Project-specific workflows, design foundations, quality gates, templates, and platform adapters beyond ChatGPT are not yet implemented.
+6. No multi-project field validation has been completed.
 
-## Acceptance criteria for Stage 1
+## Real-world validation required
+
+Before calling Stage 1 production-proven:
+- Test task intake and clarification on at least one website, one web app/dashboard, and one mobile-app scenario.
+- Test summary recovery in a fresh conversation with access to repository files.
+- Confirm that the AI checks canonical files instead of trusting stale summaries.
+- Test that community users can configure personal preferences without changing universal rules.
+- Review how the OS handles missing, conflicting, or inaccessible project information.
+
+## Stage 1 acceptance criteria
 
 Stage 1 can be accepted as a usable baseline when:
-- The user can identify the system's role and approval model.
-- A new task can be handled without re-entering universal preferences.
-- The AI distinguishes facts, assumptions, recommendations, and decisions.
-- The AI asks before consequential actions.
-- The AI avoids unsupported claims of inspection or testing.
-- The core files remain concise enough to load selectively.
+- The user understands the OS role, source-of-truth model, and approval boundaries.
+- The architecture decisions are represented consistently across the index, instructions, and core files.
+- A new conversation can resume from `summary.md` and verify canonical files.
+- The AI distinguishes facts, requirements, assumptions, recommendations, decisions, and open questions.
+- The AI asks before consequential actions and does not invent missing requirements.
+- The documents can be selectively loaded without requiring the entire repository in context.
 
 ## Next stage
 
-Stage 2: Project routing and lifecycle workflows:
+Proposed Stage 2: Project Routing and Lifecycle Workflows:
 - Create from scratch.
 - Audit and revamp.
 - Extend an existing product.
 - Maintain or troubleshoot an existing product.
+- Route by project type: website, web app/SaaS, mobile app, branding, graphic communication, motion/video, and research.
 
-Do not begin Stage 2 until the user has reviewed and accepted the Stage 1 foundation.
+**Do not begin Stage 2 until the user has reviewed and accepted Stage 1.**
