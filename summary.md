@@ -1,9 +1,9 @@
 # AI Creative OS — Current Summary
 
 **Last updated:** 2026-12-29  
-**OS version:** 1.0.0 — Stage 7 ecosystem and scale  
-**Current stage:** Stage 7 — Ecosystem, Extensibility, and Scale  
-**Status:** Active. The user approved progression beyond Stage 6. Adoption learning and repository-wide QA remain ongoing; no missing pilot evidence is fabricated.
+**OS version:** 1.1.0 — Stage 8 operational maturity and impact measurement  
+**Current stage:** Stage 8 — Operational Maturity and Impact Measurement  
+**Status:** Active. The user approved progression beyond Stage 7. Adoption learning, ecosystem evidence, and repository-wide QA remain ongoing; no missing evidence is fabricated.
 
 ## Purpose and north star
 AI Creative OS is a community-oriented, reusable framework for research, strategy, UX/UI, visual design, product development, implementation, QA and delivery.
@@ -52,6 +52,9 @@ Prepare the pilot record and begin the first authorised representative project. 
 
 ## Stage 7 — Ecosystem, Extensibility, and Scale
 Focus: extension contracts, integration governance, compatibility records, contributor experience, and responsible scale. See [11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md](11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md).
+
+## Stage 8 — Operational Maturity and Impact Measurement
+Focus: sustainable operating cadence, evidence-based outcome measures, risk/dependency management, module lifecycle, and change governance. See [12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md](12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md).
 
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
