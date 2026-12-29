@@ -1,89 +1,91 @@
-# Stage 1 Validation Record
+# Foundation Validation Record
 
-**Stage:** Core foundation and continuity architecture  
-**Version:** 0.2.3  
-**Updated:** 2026-12-29  
-**Validation status:** Repository/static checks completed; fresh-chat pilot ready but not yet executed; formal user acceptance pending.  
-**Progression note:** The user explicitly authorised starting Stage 2 on 2026-12-29 despite the pending Stage 1 pilot. This is an authorised progression exception, not a Stage 1 pass or acceptance.
+**Reviewed:** 2026-12-29  
+**Repository version:** 0.4.1 review update  
+**Review type:** Static repository and instruction-consistency audit  
+**Overall result:** Partial pass — corrections applied; live behavioural acceptance still pending  
+**Stage progression:** Stage 3 is not yet authorised by this review.
 
-## Scope checked
+## 1. Scope reviewed
+The review covered:
+- AGENTS.md and OS-INDEX.md.
+- Identity, operating rules, design philosophy, context management, decision-making, and architecture decisions.
+- Guided intake and progress rules.
+- Stage 1 validation and pilot instructions.
+- Project router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot.
+- Universal activation prompt, ChatGPT adapter, README, summary, and changelog.
 
-- [x] Universal role, mission, and instruction hierarchy defined.
-- [x] Semi-autonomous operating mode and approval boundaries defined.
-- [x] Clarification, evidence, and honesty standards defined.
-- [x] Design philosophy and originality principles defined.
-- [x] Context and token-management principles defined.
-- [x] Decision categories and approval records defined.
-- [x] User-approved responsive, file-management, methodology, and community architecture decisions documented.
-- [x] Shared iterative lifecycle documented.
-- [x] Project-type-specific workflows identified as future specialist modules.
-- [x] Personal-agent configuration separated from universal community OS rules.
-- [x] Central index and progressive-loading approach documented.
-- [x] Active `summary.md` handoff and dated archive policy documented.
-- [x] ChatGPT adapter instructions updated for continuity recovery.
-- [x] Fresh-chat pilot plan created with scenarios, pass criteria, and result-recording guidance.
+Repository access and admin/push permissions were verified. Canonical files were fetched from the default branch before review.
 
-## Static / repository checks
+## 2. Findings and corrections
 
-- [x] `AGENTS.md` is the primary entry point.
-- [x] `OS-INDEX.md` maps current core files and distinguishes existing files from target architecture.
-- [x] `summary.md` records current stage, decisions, file map, validation status, and next action.
-- [x] Architecture decisions are recorded in a dedicated canonical file.
-- [x] Continuity instructions appear in the agent contract, context-management guide, and ChatGPT adapter.
-- [x] README links point to current entry points.
-- [x] Changelog records the Stage 1 continuity update and pilot plan.
-- [x] No claim is made that unbuilt specialist modules already exist.
-- [ ] Fresh-chat pilot — ready to run; no results yet.
-- [ ] Full automated link checker / instruction test suite — not implemented.
-- [ ] Cross-model / cross-environment retrieval tests — pending.
+| Finding | Risk | Action |
+|---|---|---|
+| Designer-agency principle was not explicit in the core philosophy | The OS could drift toward one generic AI aesthetic | Added the principle to identity, design philosophy, architecture decisions, agent contract, activation prompt, and README |
+| Identity wording leaned toward one user's OS despite the approved community vision | Conflicting product purpose | Reframed identity as community-oriented and configurable |
+| Stage 1 pilot contained an outdated sequence implying Stage 2 was still future work | Confusing progression instructions | Pilot sequence requires correction and current-stage accuracy |
+| Guided MCQ intake and progress tracking were implemented but not formalised in validation scenarios | New behaviour could regress unnoticed | Add explicit fresh-chat acceptance scenarios |
+| README lacked the new north-star principle and clear validation status | Incomplete onboarding and expectation setting | Updated README with principle, start instructions, current status, and transparent maintainer credit |
+| Cross-tool activation could be mistaken for guaranteed GitHub access | False activation claims | Activation prompt requires access verification and documents environment limitations |
 
-## Fresh-chat pilot
+## 3. Static checks
 
-Run the scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`:
-1. Continuity recovery from `summary.md`.
-2. Missing-information behaviour.
-3. Approval boundary for consequential production changes.
-4. Respect for hybrid responsive-design decisions.
+- [x] Repository and default branch access verified.
+- [x] Primary entry point and index exist.
+- [x] Core files referenced by the index exist.
+- [x] New activation prompt and intake/progress module exist.
+- [x] README links to the activation prompt and intake guide.
+- [x] Universal principle is present in core identity, philosophy, architecture decisions, activation, and README.
+- [x] Community vision and personal configuration are represented separately.
+- [x] Cross-tool repository-access limitation is stated.
+- [x] No claim of automatic GitHub synchronisation is made.
+- [x] Stage 1 and Stage 2 validation remain honestly marked as pending.
+- [ ] All fresh-chat core tests passed — pending.
+- [ ] All six Stage 2 routing scenarios passed — pending.
+- [ ] MCQ intake and progress-tracker behaviour passed in a fresh chat — pending.
+- [ ] Full AstonGreens UX/UI and design-quality pilot passed — pending.
+- [ ] Cross-AI-tool activation tested in more than one environment — pending.
 
-Do not mark the pilot as passed until observed results and evidence are recorded. A plausible answer without verified file access does not pass the continuity test.
+## 4. Behavioural acceptance gates
 
-## Known limitations
+### Gate A — Core operating behaviour
+Run the scenarios in 01-CORE/STAGE-1-PILOT-TEST.md. Confirm continuity recovery, missing-information discipline, approval boundaries, hybrid responsive decisions, and correct status reporting.
 
-1. This is an instruction and documentation framework, not an autonomous software agent by itself.
-2. Repository access depends on the AI environment's connected GitHub permissions or files supplied to the project.
-3. Updating `summary.md` requires actual write access; an AI must not claim it has saved changes when it has only drafted text.
-4. The 180-line / 6,000-token archive threshold is a maintenance heuristic, not a universal model limit.
-5. Detailed specialist playbooks, design foundations, quality gates, templates, and platform adapters beyond ChatGPT are not yet implemented.
-6. No multi-project field validation has been completed.
+### Gate B — Guided intake
+In a fresh chat, provide a short, incomplete but realistic client brief.
+Pass only if the AI:
+- Verifies repository access and names the files actually read.
+- Does not ask for information already present or reasonably researchable.
+- Uses a compact MCQ/multi-select where suitable and clearly states whether multiple selections are allowed.
+- Offers sensible escape options, including Other and Not sure / recommend.
+- Uses All of the above only when logically valid.
+- Allows partial answers and avoids forcing premature decisions.
+- Performs AI-led investigation before asking the user for researchable facts.
+- Consolidates material unknowns into a small confirmation checkpoint.
+- Shows the current project stage, status, completed work, pending input, and next action.
+- Does not make the user ask whether it has misunderstood or where the project stands.
 
-## Real-world validation required
+### Gate C — Stage 2 routing
+Run all six scenarios in 02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md.
+Pass only if at least five of six routes are correct, with no consequential evidence or approval failure. Question burden must be proportionate.
 
-Before calling Stage 1 production-proven:
-- Complete the fresh-chat pilot and record evidence.
-- Test task intake and clarification on at least one website, one web app/dashboard, and one mobile-app scenario.
-- Confirm that the AI checks canonical files instead of trusting stale summaries.
-- Test that community users can configure personal preferences without changing universal rules.
-- Review how the OS handles missing, conflicting, or inaccessible project information.
+### Gate D — Real-world design outcome
+Continue the AstonGreens pilot through discovery, definition, IA, user journeys, creative exploration, responsive UI, prototype, and validation. Evaluate the actual outputs against the brief; discovery alone is not design-quality acceptance.
 
-## Stage 1 acceptance criteria
+### Gate E — Cross-tool portability
+Test the activation prompt in at least one additional AI environment with its own repository access configured. Verify actual retrieval. Do not infer portability from the prompt text alone.
 
-Stage 1 can be accepted as a usable baseline when:
-- The user understands the OS role, source-of-truth model, and approval boundaries.
-- The architecture decisions are represented consistently across the index, instructions, and core files.
-- A new conversation can resume from `summary.md` and verify canonical files.
-- The AI distinguishes facts, requirements, assumptions, recommendations, decisions, and open questions.
-- The AI asks before consequential actions and does not invent missing requirements.
-- The documents can be selectively loaded without requiring the entire repository in context.
-- Pilot failures, if any, are corrected and retested.
+## 5. Stage 3 entry criteria
+Do not authorise Stage 3 solely because the static review is complete. Stage 3 may begin after:
+1. Gate A passes or any exceptions are explicitly accepted and recorded.
+2. Gate B passes for the new guided-intake behaviour.
+3. Gate C passes or the user explicitly authorises progression despite documented failures.
+4. The core principle and architecture are consistent across canonical instructions.
+5. The user reviews the validation evidence and approves progression.
 
-## Stage 2 progression
+The real-world design outcome and cross-tool tests remain release-level validation and may continue alongside later specialist development only with explicit approval and clear status.
 
-Stage 2 was explicitly authorised by the user on 2026-12-29 while the Stage 1 fresh-chat pilot remained pending. This permission allows work to continue; it does not change the Stage 1 validation result. Keep the pilot open and return to it as a separate validation task.
+## 6. Review conclusion
+The repository is more internally coherent after the corrections, but it is not "perfect" or production-validated. Static review confirms the documentation structure and consistency improvements; only fresh-chat behaviour and real-world design work can establish whether the OS reliably performs as intended.
 
-Stage 2 scope:
-- Engagement-mode routing: create, audit, revamp, extend, maintain, troubleshoot, research, advise.
-- Project-family routing: website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentation/report, design system.
-- Shared iterative lifecycle, tailored to each project family.
-- Workflow catalogue and clear boundaries between routing foundations and detailed specialist playbooks.
-
-See `02-WORKFLOWS/` and `OS-INDEX.md`.
+**Current decision: Hold Stage 3 pending fresh-chat acceptance of the foundation and guided-intake behaviour.**
