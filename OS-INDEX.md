@@ -49,6 +49,7 @@ See [05-QUALITY/README.md](05-QUALITY/README.md). Includes quality gates, access
 
 ## 06 — Templates
 See [06-TEMPLATES/README.md](06-TEMPLATES/README.md) for project, research, decision, design review, QA, handoff, adoption, and operating records. Use only the templates relevant to the task.
+- [06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md](06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md) — stakeholder-facing research board structure with role-based flows, hypotheses, CRO experiments, forecast scenarios, and measurement plan.
 
 ## 07 — Adapters
 See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instructions must preserve universal OS rules and disclose tool limitations. Do not claim support without testing.
@@ -62,7 +63,7 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 - [09-RELEASE/README.md](09-RELEASE/README.md) — release-readiness and governance references.
 - [10-ADOPTION/README.md](10-ADOPTION/README.md) — pilot and continuous-improvement guidance.
 - [11-ECOSYSTEM/README.md](11-ECOSYSTEM/README.md) — extension and integration governance.
-- [12-OPERATIONS/README.md](12-OPERATIONS/README.md) — operating cadence, outcomes, and risk guidance.
+- [12-OPERATIONS/README.md](12-OPERATIONS/README.md) — operating cadence, outcomes, and risk reference.
 
 These folders retain useful work created during the expanded roadmap. Their former stage numbers are historical labels only. They are not extra roadmap stages and must not distract from core project execution or final Stage 6 testing.
 
