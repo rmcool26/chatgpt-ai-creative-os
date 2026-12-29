@@ -1,20 +1,20 @@
 # AI Creative OS — Current Summary
 
-> Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
+> Primary continuity handoff. Read this when resuming OS development; verify canonical files before changing them.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 2 initial routing and lifecycle (0.3.1)  
-**Current stage:** Stage 2 — Project Routing and Lifecycle Workflows  
-**Status:** Initial router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot created; both pilot guides aligned with the current authorised stage status and setup; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
-**Progression note:** User explicitly authorised proceeding to Stage 2 despite the pending Stage 1 pilot. This is not a retroactive Stage 1 pass.
+**OS version:** 0.4.0 — guided intake and activation improvements  
+**Current stage:** Stage 2 — Project routing and lifecycle workflows  
+**Status:** Initial routing/lifecycle architecture is implemented. Guided intake, MCQ-first questions, progress visibility, and a universal activation prompt have been added. Fresh-chat validation of these changes is pending.
 
 ## 1. Purpose
-AI Creative OS is a modular, reusable operating framework for AI-assisted research, strategy, design, product development, build, QA, and delivery. It should support individual designers, developers, freelancers, and community members in configuring capable personal agents without re-teaching their working methods every time.
+AI Creative OS is a modular, reusable operating framework for AI-assisted research, strategy, design, product development, implementation, QA, and delivery. It should support designers, developers, freelancers, and community members in configuring capable agents without repeatedly teaching workflows.
 
-This is a reusable OS, not merely a prompt collection. Initial environment: ChatGPT; architecture should remain tool-neutral where possible and allow future adapters.
+It is a reusable OS, not merely a prompt collection. Initial environment: ChatGPT; architecture should remain tool-neutral and support other AI tools through adapters and verified integrations.
 
 ## 2. Working model
 - Semi-autonomous: research, analysis, drafting, and reversible low-risk work can proceed within scope.
+- AI owns process management; users provide context, preferences, decisions, and approvals that cannot be reliably obtained elsewhere.
 - User owns final decisions.
 - Approval required for consequential, destructive, external, paid, production, or materially scope-changing actions.
 - Evidence and honest verification over invented certainty.
@@ -23,63 +23,75 @@ This is a reusable OS, not merely a prompt collection. Initial environment: Chat
 
 ## 3. Approved architecture decisions
 1. **Responsive design — Hybrid:** universal baseline principles with project/content/platform-specific adaptation. Exact values are not universally fixed.
-2. **File management — Balanced:** cohesive focused files and practical ranges; no rigid 100-line cap. Split when retrieval/maintainability benefits.
-3. **Methodology — Hybrid:** shared iterative lifecycle plus distinct specialist workflows for different project types.
+2. **File management — Balanced:** cohesive focused files and practical ranges; no rigid 100-line cap.
+3. **Methodology — Hybrid:** shared iterative lifecycle plus distinct specialist workflows.
 4. **Community vision — Both:** reusable community OS plus separate personal-agent configuration.
 
-See `01-CORE/ARCHITECTURE-DECISIONS.md` for the canonical decision record.
+See 01-CORE/ARCHITECTURE-DECISIONS.md.
 
 ## 4. Shared lifecycle
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
 
-This is iterative, not a rigid waterfall. Specialist workflows tailor deliverables, decisions, and quality gates to the project type. See `02-WORKFLOWS/SHARED-LIFECYCLE.md`.
+This is iterative, not a rigid waterfall. Specialist workflows tailor deliverables, decisions, and quality gates.
 
 ## 5. Stage 2 — Project routing and lifecycle workflows
-Initial modules created:
-- `02-WORKFLOWS/PROJECT-ROUTER.md` — routes by engagement mode and project family; defines intake and routing output.
-- `02-WORKFLOWS/ENGAGEMENT-MODES.md` — create, audit, revamp, extend, maintain, troubleshoot, research, advise.
-- `02-WORKFLOWS/SHARED-LIFECYCLE.md` — lifecycle goals, activities, possible outputs, exit checks, cross-stage rules.
-- `02-WORKFLOWS/WORKFLOW-CATALOG.md` — routes website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentations/reports, and design systems.
-- `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` — six fresh-chat scenarios and pass criteria for routing validation.
+Implemented modules:
+- 02-WORKFLOWS/PROJECT-ROUTER.md — engagement-mode and project-family routing, three-round intake default, question design, and progress reporting.
+- 02-WORKFLOWS/ENGAGEMENT-MODES.md — create, audit, revamp, extend, maintain, troubleshoot, research, and advise.
+- 02-WORKFLOWS/SHARED-LIFECYCLE.md — lifecycle goals, activities, outputs, exit checks, and visible project status.
+- 02-WORKFLOWS/WORKFLOW-CATALOG.md — workflow map and implementation boundaries.
+- 02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md — six-scenario routing pilot.
 
-The catalogue is a routing map, not a claim that detailed specialist playbooks already exist. Specialist modules and minimum design foundations remain future work.
+## 6. Guided intake and activation improvements (0.4.0)
+Added:
+- 01-CORE/INTAKE-AND-PROGRESS.md — guided three-round intake, MCQ/multi-select standards, escape options, progress tracker, and pre-question self-check.
+- START-AI-CREATIVE-OS.md — universal copy-ready prompt for activating the OS in a new AI conversation/tool.
+- Updated AGENTS.md, OS-INDEX.md, README.md, CHATGPT-PROJECT-INSTRUCTIONS.md, OPERATING-RULES.md, PROJECT-ROUTER.md, ENGAGEMENT-MODES.md, and SHARED-LIFECYCLE.md.
 
-## 6. Validation strategy
-- **Stage 1 core pilot:** still pending. It checks continuity recovery, missing-information behaviour, approval boundaries, and evidence/decision discipline using `01-CORE/STAGE-1-PILOT-TEST.md`.
-- **Stage 2 workflow validation:** now required. Test the router with representative briefs across project families and engagement modes; verify it asks only material questions and selects sensible workflows.
-- **Design pilot:** after minimum UX/UI workflow and design foundations exist, use a realistic, preferably anonymised client-style brief in a clean chat.
-- **Broader validation:** repeat end-to-end testing as additional specialist workflows are built. Do not call the OS production-proven based on one successful pilot.
+Important cross-tool limitation: a repository URL alone does not grant access. Each AI tool must verify repository access through its own GitHub integration or supported file mechanism. The activation prompt explicitly prohibits claiming activation without verification. Automatic synchronisation is not assumed.
 
-## 7. Stage 1 status and progression exception
-Stage 1 repository/static documentation work is complete as documented, but its fresh-chat pilot has not been run and formal user acceptance remains pending. On 2026-12-29, the user explicitly instructed: "Ok proceed to stage 2 .." This authorises Stage 2 work despite the pending pilot. Do not rewrite the Stage 1 status as passed or accepted. Keep the pilot open for later review.
+## 7. AstonGreens real-world pilot findings
+The user tested the OS in a fresh conversation using an AstonGreens website revamp brief and supplied a 14-page PDF of the full conversation.
 
-## 8. Continuity system
-- `summary.md` is the active compact handoff.
-- Update after meaningful decisions, approvals, scope changes, research conclusions, deliverables, validation, blockers, and next-step changes.
-- Use dated snapshots under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` when the active summary approaches approximately 180 lines or 6,000 tokens.
-- `CHAT-SUMMARIES/README.md` documents archive naming and handling.
-- Keep the summary as an index/handoff, not a replacement for detailed canonical documents.
-- Verify every file write before reporting success.
-- The exact thresholds are maintenance heuristics, not AI context hard limits.
+Observed strengths:
+- The AI attempted OS activation and project routing.
+- It understood the assignment as a corporate website revamp.
+- It explored business areas, audiences, markets, website state, content approval, and competitor context.
+- It did not immediately jump to visual design.
 
-Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
+Observed weaknesses reported by the user:
+- Too many separate questions and repeated discovery effort.
+- The user could not tell which project stage they were in.
+- The user had to prompt the AI to check whether it had misunderstood.
+- The experience was frustrating and placed process-management burden on the user.
 
-## 9. Repository structure
-- `AGENTS.md`
-- `OS-INDEX.md`
-- `README.md`
-- `summary.md`
-- `CHATGPT-PROJECT-INSTRUCTIONS.md`
-- `CHANGELOG.md`
-- `01-CORE/` — universal foundation and Stage 1 validation.
-- `02-WORKFLOWS/` — project router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot.
-- `CHAT-SUMMARIES/` — dated continuity snapshots.
+The PDF review also showed that research depth, competitor benchmarking, UX execution, visual design, prototype, usability validation, and final delivery were not yet demonstrated. Do not call the design pilot passed.
 
-## 10. Next actions
-1. Run the six scenarios in `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` in a fresh chat and record observed results.
-2. Correct routing failures and retest.
-3. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
-4. Run the Stage 1 core pilot when practical and record its results independently.
+## 8. Validation status
+- **Stage 1 core pilot:** repository's original fresh-chat pilot remains independently pending; the AstonGreens trial provides additional observations but does not retroactively mark Stage 1 accepted.
+- **Stage 2 routing/lifecycle:** initial implementation exists; the AstonGreens conversation is a partial real-world observation, not a complete routing validation.
+- **Guided intake 0.4.0:** implemented in canonical files; requires a fresh-chat retest to confirm question reduction, MCQ usability, progress visibility, and correct repository activation.
+- **End-to-end design quality:** not yet validated. Continue AstonGreens through discovery, UX, design, prototype, and validation after the intake retest.
+- **Cross-tool portability:** activation prompt is written, but actual access and behaviour must be tested separately in each AI tool.
+
+## 9. Next actions
+1. Verify the 0.4.0 files and links on GitHub.
+2. Run a fresh-chat activation test using START-AI-CREATIVE-OS.md and the same AstonGreens brief.
+3. Check that the new chat verifies GitHub access, asks a compact MCQ-first intake, performs AI-led research, and shows a clear stage tracker.
+4. If it passes, resume AstonGreens with the consolidated discovery/audit report and proceed into UX strategy and design.
+5. Build and validate the detailed specialist playbooks and design foundations; do not claim the entire OS is complete until each planned module and representative real-world workflow is tested.
+
+## 10. Repository structure
+- AGENTS.md — primary operating contract.
+- START-AI-CREATIVE-OS.md — universal new-chat activation prompt.
+- OS-INDEX.md — navigation and progressive loading.
+- README.md — overview and onboarding.
+- summary.md — active OS continuity handoff.
+- CHATGPT-PROJECT-INSTRUCTIONS.md — ChatGPT adapter.
+- CHANGELOG.md — meaningful OS changes.
+- 01-CORE/ — universal foundation, guided intake, decisions, and Stage 1 validation.
+- 02-WORKFLOWS/ — router, engagement modes, lifecycle, workflow catalogue, and routing pilot.
+- CHAT-SUMMARIES/ — dated continuity snapshots when needed.
 
 ## Archive
-No dated snapshot required yet; active summary remains below the documented maintenance heuristic.
+No dated snapshot required; active summary remains below the documented maintenance heuristic.
