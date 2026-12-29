@@ -1,9 +1,9 @@
 # Stage 6 — Adoption, Learning, and Continuous Improvement
 
-**Status:** In progress  
+**Status:** User approved progression to Stage 7; adoption learning remains ongoing.  
 **Purpose:** Move AI Creative OS from a documented operating framework into repeatable use across representative projects, capture real-world learning, and improve the system without weakening its human-led creative principles.
 
-Stage 6 follows the user's approval to proceed from Stage 5. That approval is recorded as a progression decision. It does not invent detailed test evidence or imply that every environment or project family has been independently validated.
+The user has approved progression beyond Stage 6. This is a stage-transition decision; it does not create missing pilot records or claims about outcomes that are not documented.
 
 ## 1. Adoption objectives
 - Establish a practical first-use path for the maintainer and invited early users.
@@ -75,5 +75,9 @@ Stage 6 can be considered complete when:
 - No representative adoption pilot outcomes are claimed yet.
 - No public release tag or release publication is implied by this stage transition.
 
-## 9. Immediate next action
-Prepare a pilot record template and run the first authorised representative project through the OS. Capture only the evidence needed to improve the system.
+## 9. Evidence and carry-forward
+- Maintain private pilot records where authorised.
+- Keep observable outcomes and limitations distinct from approval decisions.
+- Full repository-wide link and reference audit remains ongoing.
+- No public release or production-wide support claim is implied.
+
