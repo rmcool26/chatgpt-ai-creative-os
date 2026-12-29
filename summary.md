@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-29  
 **OS version:** 1.2.0  
 **Current stage:** Stage 6 — Core OS Completion and Acceptance  
-**Status:** Acceptance framework committed. Ready for maintainer-led real-project testing. Not yet declared production-proven or publicly released.
+**Status:** Acceptance framework committed. Agency-level creative standard and mandatory critique guidance integrated. Real-project behavioural validation remains pending; not publicly released or production-proven.
 
 ## Purpose and north star
 AI Creative OS is a reusable framework for research, strategy, UX/UI, visual design, product development, implementation, QA, and delivery.
@@ -21,6 +21,13 @@ The OS standardises responsible practice and quality, not visual taste or aesthe
 
 See [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md).
 
+## Default creative quality standard
+The maintainer has explicitly selected **premium agency-level creative quality** for substantial brand, website, digital-product, campaign, and visual-design work, with **mandatory internal critique before presentation**.
+
+This standard governs thinking, research, concept strength, art direction, visual craft, refinement, and presentation quality. It does not impose a single visual aesthetic. Project-specific art direction and human creative authorship remain essential. Enterprise-grade UX, accessibility, feasibility, performance, and maintainability remain non-negotiable.
+
+Before presenting substantial concepts or high-fidelity design, the AI must critique and refine its work. It should identify generic or unsupported choices, improve weak composition and craft, and provide a concise critique summary. If the work is not ready, it must label it as early exploration and continue refining rather than claim agency-level quality. Do not expose private chain-of-thought.
+
 ## Original six-stage roadmap
 1. **Stage 1 — Foundation:** core identity, principles, rules, intake, context, decisions.
 2. **Stage 2 — Routing and lifecycle:** project routing, engagement modes, shared lifecycle.
@@ -35,29 +42,34 @@ The original roadmap ends at Stage 6. No Stage 7, 8, or 9 will be added.
 During implementation, operationalisation, adoption, ecosystem, and measurement work was labelled Stages 5–8. That expanded roadmap is now closed. Useful material in 09-RELEASE/, 10-ADOPTION/, 11-ECOSYSTEM/, and 12-OPERATIONS/ remains as supporting reference material and is consolidated under final Stage 6. The old labels are historical, not additional stages or required gates.
 
 ## UX research canvas and CRO addition
-A reusable [UX Research & Product Strategy Canvas](06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md) has been added as an optional, stakeholder-facing research synthesis artefact. It translates research into a visual story: problem/context, users and roles, evidence and insights, competitive alternatives, hypotheses, role-based user/system flows, CRO opportunities, forecast scenarios, measurement, scope, and decisions.
+A reusable [UX Research & Product Strategy Canvas](06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md) is an optional, stakeholder-facing research synthesis artefact. It translates research into a visual story: problem/context, users and roles, evidence and insights, competitive alternatives, hypotheses, role-based user/system flows, CRO opportunities, forecast scenarios, measurement, scope, and decisions.
 
 For substantial UX, website, portal, SaaS, and product research, the AI should consider producing board-ready content suitable for Figma/FigJam/Miro. Provide clear frames/sections, concise cards, connectors/branches, role-based flows, and an evidence appendix. Use the destination tool's native integration only when available and verified; otherwise deliver copy-ready structured content and honest paste/import instructions.
 
-Stakeholder outcome expectations are now explicitly addressed. Establish metric definitions and baselines first. Where reliable data exists, calculate conservative/expected/upside scenarios and show formulas, inputs, assumptions, uncertainty, guardrails, and measurement method. Where no baseline exists, say so and propose instrumentation/baseline collection. Never invent conversion rates, uplift, revenue, traffic, or guaranteed outcomes. Forecasts are scenarios, not promises.
+Stakeholder outcome expectations are explicitly addressed. Establish metric definitions and baselines first. Where reliable data exists, calculate conservative/expected/upside scenarios and show formulas, inputs, assumptions, uncertainty, guardrails, and measurement method. Where no baseline exists, say so and propose instrumentation/baseline collection. Never invent conversion rates, uplift, revenue, traffic, or guaranteed outcomes. Forecasts are scenarios, not promises.
 
-This is a refinement within the existing research/strategy workflow and shared lifecycle—not a new roadmap stage, mandatory artefact, or separate governance layer. Use it when it materially helps the decision; tailor or omit sections when unnecessary.
+## Focused creative-quality refinements
+The following canonical files now carry the agency-level standard and critique workflow:
+- [01-CORE/DESIGN-PHILOSOPHY.md](01-CORE/DESIGN-PHILOSOPHY.md) — default quality ambition, designer agency, reference intelligence, mandatory critique.
+- [03-DESIGN-FOUNDATIONS/VISUAL-FOUNDATIONS.md](03-DESIGN-FOUNDATIONS/VISUAL-FOUNDATIONS.md) — agency craft expectations across concept, composition, typography, imagery, detail, system, and production.
+- [04-SPECIALISTS/WEBSITE-WORKFLOW.md](04-SPECIALISTS/WEBSITE-WORKFLOW.md) — evidence-based reference inspection, materially distinct territories, critique, and human approval gates.
+- [02-WORKFLOWS/SHARED-LIFECYCLE.md](02-WORKFLOWS/SHARED-LIFECYCLE.md) — critique integrated into Explore and Design.
+- [05-QUALITY/UX-UI-REVIEW.md](05-QUALITY/UX-UI-REVIEW.md) — reference integrity, craft, critique record, and approval.
+- [06-TEMPLATES/DESIGN-REVIEW.md](06-TEMPLATES/DESIGN-REVIEW.md) — structured concept comparison and internal critique record.
+- [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md) — carries the selected standard into new conversations.
+
+This is a focused refinement of Stages 2–4 within the original roadmap, not a new stage, new module family, or mandate to create three concepts for every task. The critique summary is a concise quality record, not private chain-of-thought.
 
 ## Current completion work
 Canonical final acceptance document:
 [08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md](08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md)
 
-It contains:
-- The original six-stage roadmap.
-- A 14-area end-to-end acceptance matrix.
-- A practical real-project test sequence.
-- Finding severity, evidence, fix, and retest workflow.
-- Completion and release-decision criteria.
-- Explicit limits to prevent more scope expansion.
+It contains the original six-stage roadmap, a 14-area end-to-end acceptance matrix, a real-project test sequence, finding severity and retest workflow, and completion/release criteria.
 
 ## Evidence boundaries
 - User approval to progress is a decision, not detailed test evidence.
 - Stage 4 scenario-level evidence is not fully recorded in this repository.
+- The agency-level guidance has been committed as documentation; behavioural effectiveness has not yet been demonstrated in a new project.
 - Representative project pilots and outcome measurements are not claimed as completed.
 - Cross-tool support is not assumed beyond environments actually tested.
 - No public release tag or production-wide support claim is implied.
@@ -90,7 +102,7 @@ I am new to using this OS. Guide me in simple, practical steps. Do not expect me
 
 Accept my project information, links, and uploaded files. Inspect the available material and tell me what you accessed, what you understood, what is missing, and the single next action. Ask only essential questions; use short MCQ-style choices where useful and include “Not sure — recommend for me.”
 
-Take ownership of the workflow from discovery and research through strategy, creative direction, UX/UI, design, implementation, quality checks, deployment, and handover, as relevant to my project and the tools actually available.
+Take ownership of the workflow from discovery and research through strategy, creative direction, UX/UI, design, implementation, quality checks, deployment, and handover, as relevant to my project.
 
 Work semi-autonomously on research and reversible tasks. Ask for my approval at important creative decisions and before consequential, external, paid, destructive, or production actions. Do not invent facts, approvals, file access, tests, or completed work.
 
