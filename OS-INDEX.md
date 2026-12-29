@@ -50,11 +50,11 @@ See 07-ADAPTERS/README.md. Environment-specific instructions must preserve unive
 - 08-VALIDATION/STAGE-4-VALIDATION-PLAN.md — integrated validation workstreams and exit criteria.
 - 08-VALIDATION/VALIDATION-REGISTER.md — evidence, defects, retests, exceptions, and acceptance record.
 
-## Continuity
+## 09 — Release and operationalisation\n- 09-RELEASE/STAGE-5-RELEASE-READINESS.md — onboarding, governance, release QA, adoption, and exit criteria.\n\n## Continuity
 summary.md is the active OS handoff. CHAT-SUMMARIES/ stores dated snapshots when needed. Canonical files remain authoritative.
 
 ## Methodology
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete. Stage 4 is authorised and its validation protocol is committed. Behavioural execution remains pending: Stage 1 fresh-chat tests, Stage 2 routing, eight specialist scenarios, end-to-end project validation, and cross-tool activation. No behavioural pass is implied.
+Stage 3 detailed refinement is complete. The user has confirmed Stage 4 testing and accepted progression. Detailed scenario evidence is not present in the repository. Stage 5 — Operationalisation and Release Readiness — is now in progress.
