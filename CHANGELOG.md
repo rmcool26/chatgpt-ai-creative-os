@@ -1,3 +1,9 @@
+## 1.1.0 — Stage 8 operational maturity and impact measurement (2026-12-29)
+- Recorded the user's approval to progress beyond Stage 7.
+- Added the Stage 8 operating model for cadence, outcome measurement, risk/dependency management, module lifecycle, and evidence-led change governance.
+- Kept ecosystem, adoption, and repository QA carry-forward work visible; no missing results or audits were invented.
+- Updated the main navigation and current status to Stage 8.
+
 ## 1.0.0 — Stage 7 ecosystem, extensibility, and scale (2026-12-29)
 - Recorded the user's approval to progress beyond Stage 6.
 - Added the Stage 7 framework for extension contracts, integrations, compatibility, contributor experience, and responsible scale.
