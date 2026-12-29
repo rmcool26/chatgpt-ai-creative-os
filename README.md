@@ -42,6 +42,7 @@ Stage 2 adds a common way to classify the engagement and route work to the right
 - [Engagement modes](02-WORKFLOWS/ENGAGEMENT-MODES.md) — defines how each mode should be approached.
 - [Shared lifecycle](02-WORKFLOWS/SHARED-LIFECYCLE.md) — Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
 - [Workflow catalogue](02-WORKFLOWS/WORKFLOW-CATALOG.md) — maps website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentations and design systems.
+- [Stage 2 routing pilot](02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md) — six scenarios to test routing in a clean chat.
 
 The lifecycle is iterative, not a fixed waterfall. Specialist workflows must preserve the different decisions, deliverables, risks, and quality gates of each discipline.
 
