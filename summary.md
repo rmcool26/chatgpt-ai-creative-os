@@ -45,7 +45,7 @@ D. End-to-end real project, with AstonGreens as the prior partial pilot if mater
 E. Cross-tool activation in another configured AI environment.
 F. Regression and repository integrity.
 
-## Validation status
+## Stage 4 acceptance\nThe user explicitly stated on 2026-12-29 that testing was complete and approved progression to the next stage. This is recorded as user acceptance. The validation register notes that detailed scenario-level evidence (prompts, environments, outputs, defects) was not supplied in this conversation.\n\n## Stage 5 — operationalisation and release readiness\nAdded `09-RELEASE/README.md` and `09-RELEASE/STAGE-5-RELEASE-READINESS.md`. Work covers release scope, onboarding, activation, documentation, governance, repository QA, adoption pilot, and release approval.\n\n## Validation status
 - Stage 3 detailed refinement: complete.
 - Stage 4 protocol: committed.
 - Stage 1 fresh-chat execution: pending.
