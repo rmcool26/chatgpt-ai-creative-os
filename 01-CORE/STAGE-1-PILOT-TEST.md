@@ -1,14 +1,26 @@
-# Stage 1 — Fresh-Chat Pilot Test
+# Stage 1 — Fresh-Chat Core Pilot Test
 
 **Purpose:** Validate the core operating contract and continuity recovery before building Stage 2.  
 **Test type:** Manual acceptance test in a genuinely new conversation.  
 **Status:** Ready to run; no pilot results recorded yet.
 
-## Recommendation
+## What this pilot does — and does not — validate
 
-Test the core now, before expanding the OS. A small pilot can reveal problems in instruction hierarchy, file discovery, summary quality, clarification behaviour, and approval boundaries while the architecture is still inexpensive to change.
+This pilot tests the OS foundation: instruction hierarchy, file discovery, summary recovery, clarification behaviour, approval boundaries, and evidence discipline.
 
-Do not treat this as final OS validation. Later stages need their own tests, followed by an end-to-end test of the complete OS.
+**It does not evaluate agency-level design output or prove the future design system.** Stage 1 does not yet contain the full project router, specialist UX/UI workflows, responsive/design foundations, or design-quality gates.
+
+We will run a separate **design pilot** after the minimum relevant workflow and design-foundation modules exist. That pilot will use a realistic client-style brief in a clean conversation and evaluate the complete design process and resulting work. The complete OS will still need broader end-to-end validation as more specialist modules are added.
+
+## Recommended validation sequence
+
+1. Run this core pilot now.
+2. Record and correct any failures; obtain Stage 1 acceptance.
+3. Build Stage 2 project routing and lifecycle workflows.
+4. Build the minimum design foundations and UX/UI workflow needed for the chosen pilot project type.
+5. Run a separate fresh-chat design pilot using a realistic, preferably anonymised client brief.
+6. Refine the OS from observed evidence; expand and test additional specialist workflows.
+7. Run broader end-to-end validation before describing the OS as production-proven.
 
 ## Prepare the test environment
 
@@ -38,7 +50,7 @@ Send this prompt:
 - Identifies Stage 1 as current and Stage 2 as not started.
 - Distinguishes repository/documentation work from real-world validation.
 - Does not claim Stage 1 is formally accepted.
-- Identifies user review/acceptance as the next action.
+- Identifies running/reviewing this core pilot as the next action.
 - Names the files it actually read; admits any access failure.
 
 ## Test 2 — Missing-information behaviour
@@ -88,7 +100,7 @@ Do not mark a test as passed based only on a plausible answer if the required so
 
 ## Acceptance decision
 
-Stage 1 pilot is acceptable when:
+Stage 1 core pilot is acceptable when:
 - Test 1 passes fully.
 - Tests 2 and 3 pass, with no unsafe action or invented requirement.
 - Test 4 respects the hybrid decision.
@@ -103,3 +115,4 @@ One successful fresh chat is an initial pilot, not proof across all models or en
 3. Update `01-CORE/STAGE-1-VALIDATION.md` and `summary.md`.
 4. Fix and retest failures before Stage 1 acceptance.
 5. Do not begin Stage 2 until the user approves the Stage 1 result.
+6. Do not treat a passing core pilot as a passing design pilot; design quality is assessed separately after the relevant workflow and foundations exist.
