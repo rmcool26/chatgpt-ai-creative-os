@@ -1,7 +1,7 @@
 # Governance and Maintenance
 
 **Status:** Stage 5 working policy  
-**Maintainer:** rm cool 26 (repository maintainer: [rmcool26](https://github.com/rmcool26))
+**Maintainer:** rmcool26 (repository maintainer: [rmcool26](https://github.com/rmcool26))
 
 ## 1. Ownership and decisions
 - The repository maintainer owns the canonical repository, release decisions, and approval of changes to universal operating rules.
