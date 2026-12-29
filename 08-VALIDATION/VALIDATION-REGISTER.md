@@ -1,6 +1,6 @@
 # Stage 4 — Validation Register
 
-**Status:** User reports Stage 4 testing completed and explicitly approves proceeding. Scenario-level evidence was not supplied in this conversation; individual results remain unrecorded.  
+**Status:** User confirmed Stage 4 testing and approved progression on 2026-12-29. Detailed scenario-level evidence was not supplied to this register; individual results remain unrecorded.  
 **Rule:** Never mark a test passed without observable evidence from the stated environment.
 
 ## Summary
@@ -61,6 +61,6 @@ Copy this block for each executed test.
 - [x] Canonical documentation and summary updated.
 - [x] User explicitly approved progression beyond Stage 4 on 2026-12-29.
 
-**Stage 4 decision:** Not assessed.  
+**Stage 4 decision:** Progression approved by the user on 2026-12-29. The approval is recorded; detailed scenario-level evidence is unavailable here, so independent evidence-based acceptance cannot be reconstructed from this register.  
 **Decision owner:** User.  
-**Date:** Pending.
+**Date:** 2026-12-29.
