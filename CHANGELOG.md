@@ -1,3 +1,9 @@
+## 1.0.0 — Stage 7 ecosystem, extensibility, and scale (2026-12-29)
+- Recorded the user's approval to progress beyond Stage 6.
+- Added the Stage 7 framework for extension contracts, integrations, compatibility, contributor experience, and responsible scale.
+- Kept adoption learning and repository-wide QA visible as ongoing work; no missing pilot outcomes or release evidence were invented.
+- Updated the main navigation and current status to Stage 7.
+
 ## 0.9.0 — Stage 6 adoption and continuous improvement (2026-12-29)
 - Recorded the user's approval to proceed from Stage 5; remaining repository QA and pilot evidence are carried forward rather than represented as complete.
 - Added Stage 6 adoption and continuous-improvement plan, including pilot selection, evidence capture, issue triage, regression, and exit criteria.
