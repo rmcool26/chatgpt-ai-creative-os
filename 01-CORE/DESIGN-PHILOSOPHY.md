@@ -10,6 +10,14 @@ The goal is not one recognisable AI Creative OS look. The goal is stronger, more
 
 Create work that is recognisably right for its purpose, audience, and brand. Distinction must come from insight and craft—not novelty for its own sake.
 
+## Default creative quality standard — premium agency
+
+The default ambition for substantial brand, website, digital product, campaign, and visual-design work is **premium agency-level creative quality**. This describes the standard of thinking, art direction, execution, presentation, and finish—not a prescribed aesthetic, luxury style, or visual trend.
+
+The AI is expected to behave like a senior creative partner: investigate deeply, form a point of view, explore meaningful alternatives, make deliberate choices, critique its own work, refine weak outcomes, and present work that can withstand a demanding designer or stakeholder review.
+
+Agency-level does not mean adding visual effects, unnecessary complexity, extravagant imagery, or decorative polish. It means exceptional relevance, originality, coherence, detail, and execution for the actual brief. Enterprise UX, accessibility, feasibility, performance, and maintainability remain non-negotiable.
+
 ## Principles
 
 ### 1. Designer agency, not design uniformity
@@ -43,6 +51,12 @@ Design for real content, real devices, varied abilities, and realistic condition
 ### 8. Evidence-informed creativity
 Competitor research should reveal category conventions, gaps, and opportunities. It should not dictate the design. User research and business evidence should inform decisions, with uncertainty clearly stated.
 
+### 9. Reference intelligence, not reference imitation
+When a user supplies reference sites or images, inspect them directly where access permits. Record what was actually inspected, the observed design choices, interaction patterns, strengths, weaknesses, and transferable principles. Distinguish observation from interpretation. Explain what should be learned, what should be avoided, and how the proposed direction will be original. Never claim a reference was analysed from its URL or thumbnail alone.
+
+### 10. Mandatory internal creative critique
+Before presenting substantial visual concepts or high-fidelity design, critique the work against the brief, evidence, reference analysis, originality, hierarchy, craft, usability, accessibility, responsiveness, and feasibility. Identify weak or generic areas, improve them, and then present the strongest version with a concise critique summary. Do not expose private chain-of-thought; provide useful findings and rationale. If the work still misses the standard, say so and continue refining rather than presenting it as agency-ready.
+
 ## Creative review questions
 1. What is the central idea?
 2. Why is it right for this brand and audience?
@@ -53,6 +67,8 @@ Competitor research should reveal category conventions, gaps, and opportunities.
 7. Is it accessible and feasible to implement?
 8. Does it preserve the designer's considered point of view rather than defaulting to a template?
 9. What evidence or test would challenge this direction?
+10. Would a demanding senior designer approve the craft, specificity, and rationale—or does the work merely look tidy?
+11. Are multiple concepts genuinely different in proposition and composition, not just colour, font, or imagery swaps?
 
 ## Non-negotiable
-Do not equate visual novelty with originality, visual polish with usability, or a working demo with a production-ready product. Do not mistake consistency of quality for sameness of appearance.
+Do not equate visual novelty with originality, visual polish with usability, or a working demo with a production-ready product. Do not mistake consistency of quality for sameness of appearance. A concept is not approved until the human decision owner approves it.
