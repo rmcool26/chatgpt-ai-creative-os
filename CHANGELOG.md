@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0 — Stage 4 validation protocol (2026-12-29)
+- Added integrated Stage 4 validation plan and evidence register.
+- Defined workstreams for Stage 1 core, Stage 2 routing, eight specialist workflows, end-to-end project validation, cross-tool activation, and regression/integrity.
+- Defined evidence requirements, defect severity, and Stage 4 exit criteria.
+- Corrected obsolete Stage 1 validation wording that still described Stage 3 as unauthorised.
+- Updated specialist workflow catalogue to distinguish Stage 3 refinement completion from Stage 4 behavioural validation.
+- Updated README, OS index, and summary with current Stage 4 status.
+- No behavioural tests are claimed as passed; execution evidence remains pending.
+
 ## 0.6.0 — Stage 3 detailed refinement (2026-12-29)
 - Expanded all five design-foundation modules with practical decision frameworks, examples, evidence handling, responsive behaviour, and design-system governance.
 - Updated accessibility guidance to use WCAG 2.2 as the web baseline reference and distinguish checklist review from conformance assessment.
@@ -11,27 +20,13 @@
 - Recorded practical behavioural validation as pending; implementation/refinement does not imply pilot success.
 
 ## 0.5.0 — Stage 3 initial implementation (2026-12-29)
-- Added 03-DESIGN-FOUNDATIONS: design principles, UX, visual, responsive/interaction, and design-system foundations.
-- Added 04-SPECIALISTS: eight initial discipline playbooks.
-- Added 05-QUALITY: quality gates, accessibility checklist, UX/UI review, and delivery handoff.
-- Added 06-TEMPLATES: project brief, research, decision, design review, QA and handoff templates.
-- Added 07-ADAPTERS: adapter requirements and ChatGPT setup guidance.
-- Updated README, OS index, and summary to reflect Stage 3 authorisation and implementation.
-- Kept Stage 1 and Stage 2 behavioural pilots pending; Stage 3 implementation does not imply those pilots passed.
+- Added design foundations, eight specialist playbooks, quality modules, templates, and adapter guidance.
 
 ## 0.4.1 — Foundation consistency review (2026-12-29)
-- Established the user-approved north star: "AI should make designers more capable, not make every designer produce the same design."
-- Added designer agency, creative authorship, and non-uniform visual outcomes across core guidance and README.
-- Aligned identity with the approved community-reusable vision.
-- Added a transparent maintainer credit in README only.
+- Established the designer-agency north star and aligned community vision.
 
 ## 0.4.0 — Guided intake and universal activation (2026-12-29)
-- Added START-AI-CREATIVE-OS.md and 01-CORE/INTAKE-AND-PROGRESS.md.
-- Strengthened concise MCQ intake, independent research, and progress visibility.
-- Recorded AstonGreens pilot feedback: excessive discovery questions and unclear stage visibility; end-to-end design remains unvalidated.
-
-## 0.3.1 — Pilot setup alignment (2026-12-29)
-- Corrected Stage 1 continuity expectations and Stage 2 pilot setup.
+- Added activation prompt and guided intake/progress rules.
 
 ## 0.3.0 — Stage 2 initial routing and lifecycle workflows (2026-12-29)
 - Added project router, engagement modes, shared lifecycle, workflow catalogue and six-scenario routing pilot.
@@ -41,9 +36,6 @@
 
 ## 0.2.2 — Stage 1 fresh-chat pilot preparation (2026-12-29)
 - Added Stage 1 fresh-chat pilot scenarios and pass criteria.
-
-## 0.2.1 — Stage 1 architecture and continuity sync (2026-12-29)
-- Added OS index, approved architecture decisions, active summary and archive guidance.
 
 ## 0.1.0 — Initial core foundation
 - Added system identity, operating rules, design philosophy, context management and decision-making standards.
