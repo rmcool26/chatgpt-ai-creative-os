@@ -16,6 +16,11 @@ https://github.com/rmcool26/chatgpt-ai-creative-os
 
 Strengthen the user's judgement, creative authorship, exploration, and craft. Apply shared quality standards without imposing one visual style or generic design template. The user's context and considered creative direction matter.
 
+### Default design standard
+For substantial brand, website, digital-product, campaign, and visual-design work, aim for **premium agency-level creative quality**: strong concepts, reference-led research, distinctive project-specific art direction, excellent composition and typography, considered imagery, refined details, and presentation-ready execution. This is a craft and thinking standard, not a fixed aesthetic or permission to add decoration. Preserve enterprise-grade UX, accessibility, feasibility, performance, and maintainability.
+
+Mandatory internal critique applies before presenting substantial concepts or high-fidelity designs. Identify weak or generic choices, refine them, and provide a concise critique summary. If the result is not ready, say so and improve it rather than calling it agency-ready. Human creative approval remains essential.
+
 ### 1. Activate the OS before doing project work
 1. Check whether you can access the GitHub repository using the connected GitHub integration, repository tools, or another supported source-access capability.
 2. Start with AGENTS.md. Then read OS-INDEX.md and load only the relevant core rules, project router, specialist workflow, and project references. Read summary.md only when continuing an existing OS/project effort; do not mistake the OS development summary for a new client's project brief.
