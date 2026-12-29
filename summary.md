@@ -52,9 +52,68 @@ It contains:
 - Representative project pilots and outcome measurements are not claimed as completed.
 - Cross-tool support is not assumed beyond environments actually tested.
 - No public release tag or production-wide support claim is implied.
+- Documentation readiness is not proof of production readiness; real project behaviour must be tested and evidenced.
+
+## First-time user guide — start a real project
+
+The user does not need to understand the OS architecture or prepare a formal brief. The AI should guide the work in plain language and own the workflow.
+
+1. Open a **new ChatGPT conversation**. Do not continue the OS setup conversation.
+2. Paste the activation prompt from [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md), including the canonical repository URL:
+   https://github.com/rmcool26/chatgpt-ai-creative-os
+3. Send the prompt and let the AI verify repository access. It must read AGENTS.md and OS-INDEX.md, then only the relevant workflow and specialist files. It must state exactly which files it accessed. A URL alone is not proof of access.
+4. In the same new conversation, send the actual project brief in natural language. Include the existing website/app link and attach available documents, screenshots, brand assets, images, references, or source files. It is fine to provide files in batches.
+5. Ask the AI to take the project from discovery through strategy, UX/UI, implementation, QA, deployment, and handover. It should first audit the supplied material and identify the next action—not dump a generic plan or ask a long questionnaire.
+6. Answer only material questions. The AI should research what it can independently, offer concise MCQ-style choices when helpful, and provide a “not sure / recommend for me” option.
+7. At each meaningful checkpoint, expect actual deliverables: files, links, design artefacts, working code, test evidence, and a concise change log. Review and approve material creative or production decisions.
+8. Test the delivered result. Record what worked, failed, or was blocked. Bring the evidence back to the OS maintainer workflow for focused fixes and retesting.
+
+### Copy-ready first prompt
+
+Paste this into a new ChatGPT conversation:
+
+```text
+I want to start a real project using AI Creative OS.
+
+Canonical GitHub repository:
+https://github.com/rmcool26/chatgpt-ai-creative-os
+
+First, activate the OS. Verify that you can access the repository and read the actual current files. Start with AGENTS.md and OS-INDEX.md, then load only the relevant core rules, project router, specialist workflow, quality guidance, and templates. Follow the repository as the source of truth. Do not assume access just because the URL is provided.
+
+I am new to using this OS. Guide me in simple, practical steps. Do not expect me to know the workflow or prepare a perfect brief.
+
+Accept my project information, links, and uploaded files. Inspect the available material and tell me what you accessed, what you understood, what is missing, and the single next action. Ask only essential questions; use short MCQ-style choices where useful and include “Not sure — recommend for me.”
+
+Take ownership of the workflow from discovery and research through strategy, creative direction, UX/UI, design, implementation, quality checks, deployment, and handover, as relevant to my project and the tools actually available.
+
+Work semi-autonomously on research and reversible tasks. Ask for my approval at important creative decisions and before consequential, external, paid, destructive, or production actions. Do not invent facts, approvals, file access, tests, or completed work.
+
+For every meaningful step, provide the actual output—not just advice. When you create or update files, identify the file, explain the change, and provide a working link or exact repository path. Preserve existing approved content and assets unless I approve a change. Keep a concise project tracker showing completed work, pending decisions, and the next action.
+
+Do not impose generic AI visuals or a predetermined aesthetic. The work must be specific to the project, its audience, brand, and goals.
+
+Begin by confirming OS activation and the files you actually read. Then review my project brief and uploaded material and start the first useful task. Do not overwhelm me with a long plan or a large questionnaire.
+
+Project brief / website / links:
+[Paste the project brief and links here. Attach available files.]
+```
+
+### Important project continuity note — AstonGreens
+
+AstonGreens is the current candidate for the first real-project pilot based on the recent project discussion. Context already supplied:
+- The project currently has an existing website; its content and images may be used as source material.
+- A website content document is available and may help clarify or verify the supplied website content.
+- The user's internal team is involved and the work has been approved by AstonGreens.
+- The agreed direction is end-to-end website delivery, not only a visual concept.
+
+In the new conversation, provide the AstonGreens website URL and upload the content document and any available assets. The AI must inspect the live website and the actual uploaded document before treating their contents as verified. Do not assume that the new conversation can access attachments from this conversation. Confirm any hosting, domain, integrations, or production credentials only when they become necessary; never ask the user to paste secrets into chat.
+
+The user has clarified that the actual project work will start in a **separate new conversation**, not in the current OS setup conversation. The first prompt above is intended for that new conversation.
 
 ## Immediate next action
-Start a fresh AI conversation using [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md), verify repository activation, and test one representative real project. Record observed behaviour and findings in [08-VALIDATION/VALIDATION-REGISTER.md](08-VALIDATION/VALIDATION-REGISTER.md). Fix and retest substantiated issues; do not add new stages or modules without evidence of a material gap.
+Open a new ChatGPT conversation, paste the copy-ready first prompt above, and attach the project brief and available source files. For the first pilot, AstonGreens is the suggested candidate. Verify activation before beginning project work.
+
+Record observed OS behaviour and findings in [08-VALIDATION/VALIDATION-REGISTER.md](08-VALIDATION/VALIDATION-REGISTER.md). Fix and retest substantiated issues; do not add new stages or modules without evidence of a material gap.
 
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
