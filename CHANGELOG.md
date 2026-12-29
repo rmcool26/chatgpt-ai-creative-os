@@ -1,3 +1,11 @@
+## 1.2.1 — Premium agency-level creative standard and mandatory critique (2026-12-29)
+- Recorded the maintainer's explicit selection of premium agency-level creative quality for substantial design work, without imposing a universal aesthetic.
+- Added mandatory internal critique and refinement before presenting substantial concepts or high-fidelity design; human creative approval remains required.
+- Strengthened reference-site inspection evidence, distinct concept territories, art direction, visual craft, and UX/UI review.
+- Updated the universal activation prompt and current summary so new conversations inherit the selected standard.
+- Preserved the original six-stage roadmap; this is a focused refinement within Stages 2–4, not a new stage.
+- Behavioural effectiveness remains unvalidated until exercised in real projects.
+
 ## 1.2.0 — Original six-stage roadmap restored; final acceptance ready (2026-12-29)
 - Restored the original six-stage roadmap as the only active roadmap.
 - Consolidated useful operationalisation, adoption, ecosystem, and measurement work from the expanded Stage 5–8 period as supporting references under final Stage 6.
@@ -19,7 +27,7 @@
 ## 1.0.0 — Stage 7 ecosystem, extensibility, and scale (2026-12-29)
 - Recorded the user's approval to progress beyond Stage 6.
 - Added the Stage 7 framework for extension contracts, integrations, compatibility, contributor experience, and responsible scale.
-- Kept adoption learning and repository-wide QA visible as ongoing work; no missing pilot outcomes or release evidence were invented.
+- Kept adoption learning and repository-wide QA carry-forward work visible; no missing pilot outcomes or release evidence were invented.
 - Updated the main navigation and current status to Stage 7.
 
 ## 0.9.0 — Stage 6 adoption and continuous improvement (2026-12-29)
