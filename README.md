@@ -30,7 +30,7 @@ The OS strengthens human judgement, creative authorship, exploration, and craft.
 - **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
 ## Development status
-Stage 3 detailed refinement is complete. Stage 4 has been authorised and its validation protocol committed. It covers Stage 1 core behaviour, Stage 2 routing, all eight specialist workflows, end-to-end project execution, cross-tool activation, and regression/integrity checks.
+Stage 3 detailed refinement is complete. The user has confirmed Stage 4 testing and approved progression. Stage 4 scenario-level evidence was not supplied in this repository; the approval is recorded without inventing individual test results. Stage 5 now focuses on onboarding, governance, repository integrity, adoption, and release readiness.
 
 **Behavioural validation has not yet been executed.** Stage 1 and Stage 2 fresh-chat pilots remain pending; the earlier AstonGreens website pilot was partial. The validation register must contain observable evidence before any test is marked passed.
 
