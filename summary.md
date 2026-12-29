@@ -3,9 +3,9 @@
 > Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 1 architecture and continuity sync (0.2.1)  
+**OS version:** Stage 1 pilot preparation (0.2.2)  
 **Current stage:** Stage 1 — Core foundation and continuity  
-**Status:** Structurally documented; real-project validation and formal user acceptance pending  
+**Status:** Structure documented; fresh-chat pilot ready but not yet executed; formal user acceptance pending  
 **Next stage:** Stage 2 — Project Routing and Lifecycle Workflows (not started)
 
 ## 1. Purpose
@@ -71,29 +71,31 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 - `01-CORE/DECISION-MAKING.md`
 - `01-CORE/ARCHITECTURE-DECISIONS.md`
 - `01-CORE/STAGE-1-VALIDATION.md`
+- `01-CORE/STAGE-1-PILOT-TEST.md`
 - `CHAT-SUMMARIES/README.md`
 
 ## 8. Work completed
 - Original core foundation created and pushed to GitHub.
 - Four architecture decisions agreed with the user.
 - Continuity summary structure defined and added as `summary.md`.
-- Repository inspected on 2026-12-29; initial main branch contained only the original foundation.
+- Repository inspected and synced with Stage 1 architecture and continuity updates.
 - Updated `AGENTS.md`, `01-CORE/CONTEXT-MANAGEMENT.md`, and `CHATGPT-PROJECT-INSTRUCTIONS.md` with summary recovery and archive rules.
 - Added `OS-INDEX.md` and `01-CORE/ARCHITECTURE-DECISIONS.md`.
 - Updated `README.md`, `CHANGELOG.md`, and `01-CORE/STAGE-1-VALIDATION.md`.
 - Added `CHAT-SUMMARIES/README.md` to document dated archive handling.
-- Verified the repository tree and key file presence on the main branch after the sync.
+- Added a fresh-chat pilot test with four scenarios, explicit pass criteria, and result-recording instructions.
+- Pilot has not yet been executed; no test results have been fabricated.
 
 ## 9. Outstanding validation and decisions
+- Run the fresh-chat pilot in a genuinely new conversation.
+- Confirm actual file access; do not rely on an unverified repository URL.
+- Record pass/partial/fail outcomes and observed evidence in `01-CORE/STAGE-1-PILOT-TEST.md`.
+- Fix and retest any failures.
 - Stage 1 has not been formally accepted by the user.
-- Run real-project trials against different project types.
-- Validate file retrieval and summary recovery across a new chat/environment.
-- Validate responsive and design foundations against real website, app, and dashboard examples in the appropriate later stage.
-- Define community configuration boundaries and governance before public release.
-- Do not begin Stage 2 until Stage 1 is accepted.
+- Do not begin Stage 2 until the pilot is reviewed and Stage 1 is accepted.
 
 ## 10. Immediate next action
-Ask the user to review the updated GitHub repository and confirm whether Stage 1 is accepted. If accepted, begin Stage 2 planning/build: project router and lifecycle workflows. If not, capture requested corrections first.
+Open a genuinely new ChatGPT conversation, provide the required OS files or verify repository access, and run the four scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`. Bring the observed responses back here for review and correction.
 
 ## Archive
 No dated snapshot required yet; this is the first active summary in the repository.
