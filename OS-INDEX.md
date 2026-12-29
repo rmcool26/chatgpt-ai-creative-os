@@ -11,18 +11,18 @@
 2. Read summary.md only when continuing OS development or an established project.
 3. Load relevant core modules.
 4. Route substantial work through 02-WORKFLOWS/PROJECT-ROUTER.md.
-5. Load only the relevant foundation, specialist, quality, and template modules.
+5. Load only relevant foundation, specialist, quality, and template modules.
 6. Verify canonical files and record evidence; summaries are not substitutes.
 
 ## 01 — Core
-- 01-CORE/IDENTITY.md — purpose and role.
-- 01-CORE/OPERATING-RULES.md — universal execution and approval rules.
-- 01-CORE/INTAKE-AND-PROGRESS.md — guided intake and tracker.
-- 01-CORE/DESIGN-PHILOSOPHY.md — creative agency, originality, UX and craft.
-- 01-CORE/CONTEXT-MANAGEMENT.md — continuity and progressive disclosure.
-- 01-CORE/DECISION-MAKING.md — evidence and decisions.
-- 01-CORE/ARCHITECTURE-DECISIONS.md — approved architecture.
-- 01-CORE/STAGE-1-VALIDATION.md and STAGE-1-PILOT-TEST.md — core behavioural acceptance.
+- IDENTITY.md — purpose and role.
+- OPERATING-RULES.md — universal execution and approval rules.
+- INTAKE-AND-PROGRESS.md — guided intake and tracker.
+- DESIGN-PHILOSOPHY.md — creative agency, originality, UX and craft.
+- CONTEXT-MANAGEMENT.md — continuity and progressive disclosure.
+- DECISION-MAKING.md — evidence and decisions.
+- ARCHITECTURE-DECISIONS.md — approved architecture.
+- STAGE-1-VALIDATION.md and STAGE-1-PILOT-TEST.md — core behavioural acceptance.
 
 ## 02 — Project routing
 - PROJECT-ROUTER.md — engagement and project-family routing.
@@ -32,14 +32,10 @@
 - STAGE-2-ROUTING-PILOT.md — six-scenario routing test.
 
 ## 03 — Design foundations
-- 03-DESIGN-FOUNDATIONS/DESIGN-PRINCIPLES.md — design decision framework.
-- UX-FOUNDATIONS.md — research, IA, flows and usability.
-- VISUAL-FOUNDATIONS.md — hierarchy, typography, colour and imagery.
-- RESPONSIVE-AND-INTERACTION.md — responsive behaviour, states and motion.
-- DESIGN-SYSTEMS.md — tokens, components and governance.
+See 03-DESIGN-FOUNDATIONS/README.md. Includes design principles, UX, visual, responsive/interaction, and design-system foundations.
 
 ## 04 — Specialist workflows
-See 04-SPECIALISTS/README.md. Playbooks cover websites, SaaS/web apps, mobile, brand identity, graphic communication, motion/video, research/strategy, and presentations/reports.
+See 04-SPECIALISTS/README.md. Eight playbooks: website, SaaS/web app, mobile, brand identity, graphic communication, motion/video, research/strategy, and presentation/report.
 
 ## 05 — Quality
 See 05-QUALITY/README.md. Includes quality gates, accessibility, UX/UI review, and delivery handoff.
@@ -48,13 +44,17 @@ See 05-QUALITY/README.md. Includes quality gates, accessibility, UX/UI review, a
 See 06-TEMPLATES/README.md for briefs, research logs, decision logs, design reviews, QA records and handoffs.
 
 ## 07 — Adapters
-See 07-ADAPTERS/README.md. Environment-specific instructions must preserve universal OS rules and disclose tool limitations. CHATGPT-PROJECT-INSTRUCTIONS.md remains the concise project instruction layer.
+See 07-ADAPTERS/README.md. Environment-specific instructions must preserve universal OS rules and disclose tool limitations.
+
+## 08 — Validation
+- 08-VALIDATION/STAGE-4-VALIDATION-PLAN.md — integrated validation workstreams and exit criteria.
+- 08-VALIDATION/VALIDATION-REGISTER.md — evidence, defects, retests, exceptions, and acceptance record.
 
 ## Continuity
 summary.md is the active OS handoff. CHAT-SUMMARIES/ stores dated snapshots when needed. Canonical files remain authoritative.
 
 ## Methodology
-Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. This is iterative; specialist workflows tailor it. Do not force different disciplines through identical steps.
+Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete: foundations, all eight specialist workflows, quality modules, templates, and ChatGPT adapter have been expanded and re-fetched for verification. Practical end-to-end validation remains pending. Stage 1 and Stage 2 fresh-chat pilots also remain pending; no behavioural pass is implied.
+Stage 3 detailed refinement is complete. Stage 4 is authorised and its validation protocol is committed. Behavioural execution remains pending: Stage 1 fresh-chat tests, Stage 2 routing, eight specialist scenarios, end-to-end project validation, and cross-tool activation. No behavioural pass is implied.
