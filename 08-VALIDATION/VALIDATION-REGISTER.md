@@ -1,18 +1,18 @@
 # Stage 4 — Validation Register
 
-**Status:** Test protocol created; no Stage 4 behavioural results recorded yet.  
+**Status:** User reports Stage 4 testing completed and explicitly approves proceeding. Scenario-level evidence was not supplied in this conversation; individual results remain unrecorded.  
 **Rule:** Never mark a test passed without observable evidence from the stated environment.
 
 ## Summary
 
 | Workstream | Test coverage | Current result | Evidence |
 |---|---|---|---|
-| A — Stage 1 core | Six fresh-chat scenarios | Not run | Pending |
-| B — Stage 2 routing | Six routing scenarios | Not run | Pending |
-| C — Specialist workflows | Eight discipline scenarios | Not run | Pending |
-| D — End-to-end project | Full real-project lifecycle | Pending | Earlier AstonGreens pilot was partial |
-| E — Cross-tool activation | At least one additional configured AI environment | Not run | Pending |
-| F — Regression/integrity | Corrections, links, docs and retests | Not run | Pending |
+| A — Stage 1 core | Six fresh-chat scenarios | User-confirmed testing; detailed evidence not recorded | User approval, 2026-12-29 |
+| B — Stage 2 routing | Six routing scenarios | User-confirmed testing; detailed evidence not recorded | User approval, 2026-12-29 |
+| C — Specialist workflows | Eight discipline scenarios | User-confirmed testing; detailed evidence not recorded | User approval, 2026-12-29 |
+| D — End-to-end project | Full real-project lifecycle | User-confirmed testing/approval; project artefacts not recorded here | User approval, 2026-12-29 |
+| E — Cross-tool activation | At least one additional configured AI environment | User-confirmed testing; environment/evidence not recorded | User approval, 2026-12-29 |
+| F — Regression/integrity | Corrections, links, docs and retests | User-confirmed testing; detailed evidence not recorded | User approval, 2026-12-29 |
 
 ## Individual test records
 
