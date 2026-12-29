@@ -3,79 +3,47 @@
 A modular, reusable operating framework for AI-assisted research, strategy, design, product development, implementation, QA, and delivery.
 
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
-**Initial environment:** ChatGPT; designed for cross-tool adaptation  
 **Operating mode:** Semi-autonomous  
-**Current status:** Static foundation audit complete; behavioural acceptance pending  
-**Stage 1 acceptance:** Pending fresh-chat pilot and user review
+**Current stage:** Stage 3 — foundations and specialist workflows  
+**Validation:** Implementation in progress; behavioural acceptance pending
 
 ## Our guiding principle
 
 > **AI should make designers more capable, not make every designer produce the same design.**
 
-AI Creative OS should strengthen human judgement, creative authorship, exploration, and craft. It should help designers research better, think more clearly, challenge assumptions, explore possibilities, and produce work that fits its context.
-
-The OS standardises responsible practice and quality—not visual taste. It must never turn every designer's work into the same AI-generated style.
-
-## What this is
-AI Creative OS is not a prompt collection. It separates universal operating rules from specialist workflows, project knowledge, platform adapters, and each user's personal agent configuration. Its long-term goal is a community-reusable OS that helps people configure capable agents without imposing one person's preferences on everyone.
+The OS strengthens human judgement, creative authorship, exploration, and craft. It standardises responsible practice and quality—not visual taste or aesthetic outcomes.
 
 ## Start here
-1. Open [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md) and copy its universal activation prompt into a new AI conversation.
-2. The AI must verify it can access the GitHub repository; a URL alone does not grant access.
-3. The AI reads AGENTS.md, then OS-INDEX.md and only relevant modules.
-4. For a continuing OS/project effort, verify summary.md and canonical files.
-5. For substantial work, route through [02-WORKFLOWS/PROJECT-ROUTER.md](02-WORKFLOWS/PROJECT-ROUTER.md).
-6. Provide the project brief naturally; a formal brief is not required.
+1. Copy the prompt in START-AI-CREATIVE-OS.md into a new AI conversation.
+2. Verify actual GitHub/repository access; a URL alone does not grant access.
+3. Read AGENTS.md and OS-INDEX.md, then load only relevant modules.
+4. Give the project brief naturally; a formal brief is not required.
 
 ## Guided intake
-The OS is designed to manage the process for the user:
-- Up to three consolidated intake rounds for substantial projects where practical: basic brief, AI-led investigation, consolidated confirmation.
-- Concise MCQ/multi-select for simple choices, with Other, Not sure / recommend, Not decided, and AI can research where useful.
-- All of the above only when logically valid.
-- Independent research before asking the user for information that can be verified.
-- A compact project-stage tracker at meaningful checkpoints.
-- No repeated discovery questions without a material reason.
+The AI manages discovery. It asks only material questions, researches independently where possible, uses concise MCQ/multi-select for straightforward choices, permits partial answers, and shows progress at meaningful checkpoints. See 01-CORE/INTAKE-AND-PROGRESS.md.
 
-See [01-CORE/INTAKE-AND-PROGRESS.md](01-CORE/INTAKE-AND-PROGRESS.md).
+## Architecture
+- **01-CORE/** — identity, operating rules, decisions, context and validation.
+- **02-WORKFLOWS/** — project router, engagement modes and shared lifecycle.
+- **03-DESIGN-FOUNDATIONS/** — reusable UX, visual, responsive, interaction and design-system principles.
+- **04-SPECIALISTS/** — tailored playbooks for websites, web apps/SaaS, mobile, branding, graphic communication, motion/video, research and presentations.
+- **05-QUALITY/** — quality gates, accessibility, UX/UI review and handoff.
+- **06-TEMPLATES/** — project brief, research, decision, design review, QA and handoff templates.
+- **07-ADAPTERS/** — environment-specific setup and capability guidance.
+- **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
-## Architecture decisions
-- Responsive design — Hybrid: universal baseline principles adapted to project/content/platform.
-- File management — Balanced: focused cohesive files; no rigid 100-line cap.
-- Methodology — Hybrid: shared lifecycle plus specialist workflows.
-- Community vision — Both: reusable community OS plus separate personal configuration.
-- Creative agency — Human-led, AI-enabled: strengthen designer judgement without standardising visual outcomes.
+## How the system works
+The shared lifecycle is Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. It is iterative, not a rigid waterfall. Specialist playbooks tailor the work to the discipline and project context.
 
-See [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md) and [01-CORE/DESIGN-PHILOSOPHY.md](01-CORE/DESIGN-PHILOSOPHY.md).
+Foundations are decision aids, not aesthetic templates. A design system supports consistency where it helps, while allowing justified exceptions. AI must not flatten individual creative direction.
 
-## Current development and validation
-The initial core and routing foundations are documented. Guided intake and cross-tool activation have been added. Static documentation review is complete, but behavioural validation is not.
+## Development and validation
+Stage 1 core and Stage 2 routing are documented; their fresh-chat pilots remain pending. Stage 3 implementation is now authorised and initial modules have been added. Static review, depth checks, link checks, and behavioural testing are still required. The AstonGreens website pilot remains partial: discovery was observed, but full design execution and validation were not completed.
 
-- Stage 1 core fresh-chat pilot: pending.
-- Guided MCQ intake and project progress behaviour: pending fresh-chat retest.
-- Stage 2 six-scenario routing pilot: pending.
-- AstonGreens real-world design pilot: partial; research and discovery were observed, but complete UX/UI execution and final design validation remain outstanding.
-- Specialist playbooks and detailed design foundations: not yet implemented.
-
-Do not describe the OS as production-proven until the relevant pilots and real-world workflows have passed.
-
-## Repository map
-- [AGENTS.md](AGENTS.md) — primary operating contract.
-- [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md) — universal new-chat activation prompt.
-- [OS-INDEX.md](OS-INDEX.md) — navigation and progressive loading.
-- [summary.md](summary.md) — active OS continuity handoff.
-- [CHATGPT-PROJECT-INSTRUCTIONS.md](CHATGPT-PROJECT-INSTRUCTIONS.md) — ChatGPT adapter.
-- [CHANGELOG.md](CHANGELOG.md) — meaningful OS changes.
-- 01-CORE/ — universal foundation, guided intake, decisions, and Stage 1 validation.
-- 02-WORKFLOWS/ — router, engagement modes, lifecycle, workflow catalogue, and routing pilot.
-
-## Continuity
-summary.md is the active handoff for OS development, not a substitute for canonical files or a new client's brief. Client projects should maintain their own handoff and source of truth.
+Do not describe the OS as production-proven until relevant pilots and real-world workflows pass.
 
 ## Maintainer
-Maintained by [rmcool26](https://rmcool26.netlify.app/). This is a transparent maintainer credit.
+Maintained by [rmcool26](https://rmcool26.netlify.app/).
 
 ## Cross-tool limitation
-A repository URL alone does not provide repository access. Each AI tool must have a working GitHub integration or another supported way to read the files. The activation prompt requires access verification and prohibits claims of automatic synchronisation without evidence.
-
-## Validation status
-The static foundation audit is complete and findings are recorded in 01-CORE/STAGE-1-VALIDATION.md. Fresh-chat tests remain open. Stage 3 should begin only after the behavioural acceptance gates are complete and reviewed.
+A repository URL does not provide access by itself. Each AI tool must have a working connector or another supported way to read files. Capabilities vary by environment; adapters must state what was actually verified.
