@@ -1,5 +1,7 @@
-# Operational Maturity and Impact Measurement
+# Operating Review and Measurement Reference
 
-Stage 8 establishes how AI Creative OS is maintained, measured, reviewed, and improved over time.
+This folder contains supporting guidance for lightweight operating reviews, outcome evidence, risk/dependency management, and maintenance.
 
-Start with [STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md](STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md). Measures must be evidence-based; no baseline or outcome should be invented.
+The former Stage 8 label in [STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md](STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md) is historical, not a separate active roadmap stage. Use this guidance only when it helps final Stage 6 acceptance, real-project learning, or maintenance. It is not a mandatory process layer for every project.
+
+Measures must be evidence-based; do not invent baselines or outcomes.
