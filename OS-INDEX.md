@@ -60,6 +60,10 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 - [10-ADOPTION/README.md](10-ADOPTION/README.md) — adoption overview.
 - [10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md](10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md) — pilot execution, feedback triage, improvement cycle, and exit criteria.
 
+## 11 — Ecosystem, extensibility, and scale
+- [11-ECOSYSTEM/README.md](11-ECOSYSTEM/README.md) — overview and entry point.
+- [11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md](11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md) — extension contracts, integrations, compatibility, contributor experience, and scale gates.
+
 ## Continuity
 [summary.md](summary.md) is the active OS handoff. [CHAT-SUMMARIES/](CHAT-SUMMARIES/) stores dated continuity snapshots when needed. Canonical files remain authoritative.
 
@@ -67,4 +71,4 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 6 — Adoption, Learning, and Continuous Improvement — is in progress.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 7 — Ecosystem, Extensibility, and Scale — is active. The user approved progression beyond Stage 6; adoption learning and repository-wide QA remain ongoing.
