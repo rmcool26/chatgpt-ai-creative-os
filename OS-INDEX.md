@@ -64,6 +64,10 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 - [11-ECOSYSTEM/README.md](11-ECOSYSTEM/README.md) — overview and entry point.
 - [11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md](11-ECOSYSTEM/STAGE-7-ECOSYSTEM-AND-SCALE.md) — extension contracts, integrations, compatibility, contributor experience, and scale gates.
 
+## 12 — Operational maturity and impact measurement
+- [12-OPERATIONS/README.md](12-OPERATIONS/README.md) — Stage 8 overview and entry point.
+- [12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md](12-OPERATIONS/STAGE-8-OPERATIONAL-MATURITY-AND-MEASUREMENT.md) — operating cadence, outcome measures, risk register, module lifecycle, and change governance.
+
 ## Continuity
 [summary.md](summary.md) is the active OS handoff. [CHAT-SUMMARIES/](CHAT-SUMMARIES/) stores dated continuity snapshots when needed. Canonical files remain authoritative.
 
@@ -71,4 +75,4 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 7 — Ecosystem, Extensibility, and Scale — is active. The user approved progression beyond Stage 6; adoption learning and repository-wide QA remain ongoing.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 8 — Operational Maturity and Impact Measurement — is active. The user approved progression beyond Stage 7; adoption learning, ecosystem evidence, and repository-wide QA remain ongoing.
