@@ -3,9 +3,9 @@
 > Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 2 initial routing and lifecycle (0.3.0)  
+**OS version:** Stage 2 initial routing and lifecycle (0.3.1)  
 **Current stage:** Stage 2 — Project Routing and Lifecycle Workflows  
-**Status:** Initial router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot created; all new and updated repository files fetched successfully for static verification; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
+**Status:** Initial router, engagement modes, shared lifecycle, workflow catalogue, and Stage 2 routing pilot created; both pilot guides aligned with the current authorised stage status and setup; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
 **Progression note:** User explicitly authorised proceeding to Stage 2 despite the pending Stage 1 pilot. This is not a retroactive Stage 1 pass.
 
 ## 1. Purpose
