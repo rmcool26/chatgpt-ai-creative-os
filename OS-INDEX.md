@@ -17,6 +17,7 @@
 | `01-CORE/DECISION-MAKING.md` | Evidence, decisions, assumptions and approval records |
 | `01-CORE/ARCHITECTURE-DECISIONS.md` | Approved architecture choices for the OS |
 | `01-CORE/STAGE-1-VALIDATION.md` | Stage 1 scope and validation status |
+| `01-CORE/STAGE-1-PILOT-TEST.md` | Fresh-chat pilot scenarios and pass criteria |
 
 ## Continuity
 - `summary.md`: current compact handoff; read first for continuity.
@@ -48,4 +49,4 @@ No hard line cap. Keep files cohesive and easy to retrieve:
 Split when a file contains multiple independently useful topics or becomes difficult to retrieve—not simply because it crosses a line count. Token budgets vary by model; lines are not a reliable measure of AI capacity.
 
 ## Status
-Stage 1 foundation and continuity architecture are documented. Real-project validation and formal user acceptance remain pending. Stage 2 has not started.
+Stage 1 structure and continuity architecture are documented. The fresh-chat pilot is ready but not yet executed. Formal user acceptance remains pending. Stage 2 has not started.
