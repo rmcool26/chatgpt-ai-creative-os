@@ -1,6 +1,6 @@
 # Stage 5 — Operationalisation and Release Readiness
 
-**Status:** In progress  
+**Status:** User approved progression to Stage 6; remaining QA and adoption items carried forward  
 **Purpose:** Prepare the approved AI Creative OS for repeatable day-to-day use, controlled maintenance, and a responsible first release.
 
 Stage 5 is not a claim that every tool, model, project type, or deployment environment is production-proven. It packages the current system, makes activation and maintenance understandable, and establishes a safe release process.
@@ -75,5 +75,5 @@ Stage 5 is complete when:
 - Key navigation documents checked for relative Markdown links: no missing file targets found; the CHAT-SUMMARIES directory reference resolves to an existing repository directory.
 - Full-repository link/index audit, first-release scope decision, adoption pilot, and final release QA: pending.
 
-## 9. Next action
-Complete the full repository integrity review and first-release scope definition, then prepare a versioned release candidate for user review.
+## 9. Stage transition
+The user approved progression beyond Stage 5. This is recorded as a stage-transition decision, not as evidence that every Stage 5 exit criterion was independently completed. The full repository audit, adoption pilot, and final release decision are carried forward into Stage 6. No release tag or public release is implied.
