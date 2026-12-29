@@ -57,4 +57,4 @@ summary.md is the active OS handoff. CHAT-SUMMARIES/ stores dated snapshots when
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. This is iterative; specialist workflows tailor it. Do not force different disciplines through identical steps.
 
 ## Status
-Stage 3 modules have been added as an initial implementation. Static link and consistency review, specialist depth review, and behavioural validation remain in progress. Stage 1 and Stage 2 fresh-chat pilots remain pending; their status is not silently changed by Stage 3 authorisation.
+Stage 3 detailed refinement is complete: foundations, all eight specialist workflows, quality modules, templates, and ChatGPT adapter have been expanded and re-fetched for verification. Practical end-to-end validation remains pending. Stage 1 and Stage 2 fresh-chat pilots also remain pending; no behavioural pass is implied.
