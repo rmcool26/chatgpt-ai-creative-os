@@ -6,7 +6,7 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 **Initial environment:** ChatGPT  
 **Operating mode:** Semi-autonomous  
 **Current status:** Stage 1 — Core foundation and continuity architecture  
-**Stage 1 acceptance:** Pending user review
+**Stage 1 acceptance:** Pending fresh-chat pilot and user review
 
 ## What this is
 
@@ -46,7 +46,7 @@ This lifecycle is iterative, not a fixed waterfall. Each project type will have 
 - [`summary.md`](summary.md) — current conversation/project handoff.
 - [`CHATGPT-PROJECT-INSTRUCTIONS.md`](CHATGPT-PROJECT-INSTRUCTIONS.md) — ChatGPT adapter instructions.
 - [`CHANGELOG.md`](CHANGELOG.md) — meaningful OS changes.
-- `01-CORE/` — identity, operating rules, design philosophy, context management, decision-making, architecture decisions, and Stage 1 validation.
+- `01-CORE/` — identity, operating rules, design philosophy, context management, decision-making, architecture decisions, and Stage 1 validation/pilot.
 - `CHAT-SUMMARIES/` — dated summary snapshots when the active summary needs archival.
 
 See [`OS-INDEX.md`](OS-INDEX.md) for the full file map and target architecture. Future modules are not considered implemented until their files exist and are validated.
@@ -58,6 +58,10 @@ See [`OS-INDEX.md`](OS-INDEX.md) for the full file map and target architecture. 
 Update it after meaningful decisions, approvals, scope changes, research conclusions, major deliverables, validation, or changes to the next step. When it approaches approximately 180 lines or 6,000 tokens, create a dated snapshot under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` before condensing it. These are maintenance heuristics, not model context limits.
 
 The summary is not a substitute for source files. Detailed requirements, evidence, designs, and technical decisions belong in their canonical documents. Verify file updates before reporting success.
+
+## Stage 1 pilot
+
+Run [`01-CORE/STAGE-1-PILOT-TEST.md`](01-CORE/STAGE-1-PILOT-TEST.md) in a genuinely new conversation before starting Stage 2. The pilot checks continuity recovery, missing-information behaviour, approval boundaries, and respect for the hybrid responsive-design decision.
 
 ## How to use in ChatGPT
 
@@ -74,4 +78,4 @@ Add the relevant instructions to the ChatGPT Project and attach the files the pr
 
 ## Validation status
 
-The written Stage 1 structure and continuity rules are documented. Real-project trials, cross-environment recovery tests, and formal user acceptance are still pending. Do not describe the OS as production-proven yet.
+The written Stage 1 structure and continuity rules are documented. The fresh-chat pilot is ready but not yet run. Real-project trials, cross-environment recovery tests, and formal user acceptance remain pending. Do not describe the OS as production-proven yet.
