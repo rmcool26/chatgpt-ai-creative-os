@@ -3,10 +3,10 @@
 > Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 1 core-pilot clarification (0.2.3)  
-**Current stage:** Stage 1 — Core foundation and continuity  
-**Status:** Core pilot ready but not executed; design-output pilot deliberately deferred until the relevant workflow and foundations exist; formal Stage 1 acceptance pending  
-**Next stage:** Stage 2 — Project Routing and Lifecycle Workflows (blocked until Stage 1 core pilot is reviewed and accepted)
+**OS version:** Stage 2 initial routing and lifecycle (0.3.0)  
+**Current stage:** Stage 2 — Project Routing and Lifecycle Workflows  
+**Status:** Initial router, engagement modes, shared lifecycle, and workflow catalogue created; static repository verification pending completion; fresh-chat Stage 1 pilot remains unrun and formal Stage 1 acceptance remains pending.  
+**Progression note:** User explicitly authorised proceeding to Stage 2 despite the pending Stage 1 pilot. This is not a retroactive Stage 1 pass.
 
 ## 1. Purpose
 AI Creative OS is a modular, reusable operating framework for AI-assisted research, strategy, design, product development, build, QA, and delivery. It should support individual designers, developers, freelancers, and community members in configuring capable personal agents without re-teaching their working methods every time.
@@ -32,32 +32,29 @@ See `01-CORE/ARCHITECTURE-DECISIONS.md` for the canonical decision record.
 ## 4. Shared lifecycle
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve.
 
-This is iterative, not a rigid waterfall. Specialist workflows tailor deliverables, decisions, and quality gates to the project type.
+This is iterative, not a rigid waterfall. Specialist workflows tailor deliverables, decisions, and quality gates to the project type. See `02-WORKFLOWS/SHARED-LIFECYCLE.md`.
 
-## 5. Target architecture
-- Universal core and operating rules.
-- Foundations: design, UX, responsive systems, accessibility, typography, grids/spacing, product principles.
-- Project router and lifecycle workflows.
-- Specialist workflows: marketing website, web app/SaaS, mobile app, branding, graphic communication, motion/video, research, and others as validated.
-- Quality and validation modules.
-- Templates and reusable project records.
-- Tool/platform adapters.
-- Separate personal-agent configuration for each community member.
+## 5. Stage 2 — Project routing and lifecycle workflows
+Initial modules created:
+- `02-WORKFLOWS/PROJECT-ROUTER.md` — routes by engagement mode and project family; defines intake and routing output.
+- `02-WORKFLOWS/ENGAGEMENT-MODES.md` — create, audit, revamp, extend, maintain, troubleshoot, research, advise.
+- `02-WORKFLOWS/SHARED-LIFECYCLE.md` — lifecycle goals, activities, possible outputs, exit checks, cross-stage rules.
+- `02-WORKFLOWS/WORKFLOW-CATALOG.md` — routes website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentations/reports, and design systems.
 
-This is a target structure; not all modules have been created yet. See `OS-INDEX.md`.
+The catalogue is a routing map, not a claim that detailed specialist playbooks already exist. Specialist modules and minimum design foundations remain future work.
 
-## 6. Validation strategy — approved next-step approach
-Use staged validation rather than waiting until the entire OS is complete or judging unfinished modules prematurely.
+## 6. Validation strategy
+- **Stage 1 core pilot:** still pending. It checks continuity recovery, missing-information behaviour, approval boundaries, and evidence/decision discipline using `01-CORE/STAGE-1-PILOT-TEST.md`.
+- **Stage 2 workflow validation:** now required. Test the router with representative briefs across project families and engagement modes; verify it asks only material questions and selects sensible workflows.
+- **Design pilot:** after minimum UX/UI workflow and design foundations exist, use a realistic, preferably anonymised client-style brief in a clean chat.
+- **Broader validation:** repeat end-to-end testing as additional specialist workflows are built. Do not call the OS production-proven based on one successful pilot.
 
-**Pilot A — Core pilot (now):** test continuity recovery, missing-information behaviour, approval boundaries, and decision/evidence discipline using `01-CORE/STAGE-1-PILOT-TEST.md` in a genuinely new chat. This validates the Stage 1 operating foundation, not design quality.
+## 7. Stage 1 status and progression exception
+Stage 1 repository/static documentation work is complete as documented, but its fresh-chat pilot has not been run and formal user acceptance remains pending. On 2026-12-29, the user explicitly instructed: "Ok proceed to stage 2 .." This authorises Stage 2 work despite the pending pilot. Do not rewrite the Stage 1 status as passed or accepted. Keep the pilot open for later review.
 
-**Pilot B — Design pilot (after Stage 2 and minimum design foundations):** use a realistic, preferably anonymised client-style brief in a clean chat. Evaluate brief interpretation, research, project routing, UX/IA, user flows, visual direction, responsive behaviour, accessibility, feasibility, and QA against explicit criteria.
-
-**Broader validation:** repeat end-to-end testing as additional specialist workflows are built. Do not call the OS production-proven based on one successful pilot.
-
-## 7. Continuity system
+## 8. Continuity system
 - `summary.md` is the active compact handoff.
-- Update it after meaningful decisions, approvals, scope changes, research conclusions, deliverables, validation, blockers, and next-step changes.
+- Update after meaningful decisions, approvals, scope changes, research conclusions, deliverables, validation, blockers, and next-step changes.
 - Use dated snapshots under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` when the active summary approaches approximately 180 lines or 6,000 tokens.
 - `CHAT-SUMMARIES/README.md` documents archive naming and handling.
 - Keep the summary as an index/handoff, not a replacement for detailed canonical documents.
@@ -66,43 +63,24 @@ Use staged validation rather than waiting until the entire OS is complete or jud
 
 Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 
-## 8. Current repository files
+## 9. Repository structure
 - `AGENTS.md`
 - `OS-INDEX.md`
 - `README.md`
 - `summary.md`
 - `CHATGPT-PROJECT-INSTRUCTIONS.md`
 - `CHANGELOG.md`
-- `01-CORE/IDENTITY.md`
-- `01-CORE/OPERATING-RULES.md`
-- `01-CORE/DESIGN-PHILOSOPHY.md`
-- `01-CORE/CONTEXT-MANAGEMENT.md`
-- `01-CORE/DECISION-MAKING.md`
-- `01-CORE/ARCHITECTURE-DECISIONS.md`
-- `01-CORE/STAGE-1-VALIDATION.md`
-- `01-CORE/STAGE-1-PILOT-TEST.md`
-- `CHAT-SUMMARIES/README.md`
+- `01-CORE/` — universal foundation and Stage 1 validation.
+- `02-WORKFLOWS/` — project router, engagement modes, shared lifecycle, workflow catalogue.
+- `CHAT-SUMMARIES/` — dated continuity snapshots.
 
-## 9. Work completed
-- Original core foundation created and pushed to GitHub.
-- Four architecture decisions agreed with the user.
-- Continuity summary structure defined and added as `summary.md`.
-- Repository synced with Stage 1 architecture and continuity updates.
-- Added a fresh-chat core pilot with four scenarios, explicit pass criteria, and result-recording instructions.
-- Clarified that the core pilot does not assess design-output quality.
-- Defined a separate design pilot to run after project workflows and minimum design foundations are available.
-- No pilot results have been fabricated or recorded.
-
-## 10. Outstanding validation and decisions
-- Run the core pilot in a genuinely new conversation.
-- Confirm actual file access; do not rely on an unverified repository URL.
-- Record pass/partial/fail outcomes and observed evidence in `01-CORE/STAGE-1-PILOT-TEST.md`.
-- Fix and retest any failures.
-- Stage 1 has not been formally accepted by the user.
-- Stage 2 remains blocked until the core pilot is reviewed and Stage 1 is accepted.
-
-## 11. Immediate next action
-Open a genuinely new ChatGPT conversation, provide the required OS files or verify repository access, and run the four scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`. Bring the observed responses back here for review and correction. After Stage 1 acceptance, proceed to Stage 2. Plan the design pilot only after the relevant workflow and foundations are implemented.
+## 10. Next actions
+1. Verify the newly created Stage 2 files and all updated navigation/instruction files.
+2. Review routing coverage and remove contradictions or unnecessary process.
+3. Run a Stage 2 fresh-chat routing pilot with representative website, SaaS/web app, mobile, branding, communication, and motion briefs.
+4. Correct routing failures and record actual evidence.
+5. Build the first detailed specialist workflow and minimum relevant design foundations; then plan the separate design pilot.
+6. Run the Stage 1 core pilot when practical and record its results independently.
 
 ## Archive
-No dated snapshot required yet; this is the first active summary in the repository.
+No dated snapshot required yet; active summary remains below the documented maintenance heuristic.
