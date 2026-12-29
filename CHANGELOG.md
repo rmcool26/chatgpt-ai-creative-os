@@ -1,11 +1,20 @@
 # Changelog
 
+## 0.3.0 — Stage 2 initial routing and lifecycle workflows (2026-12-29)
+- Added project router for engagement modes and project-family selection.
+- Added focused engagement-mode playbooks for create, audit, revamp, extend, maintain, troubleshoot, research, and advise.
+- Added shared iterative lifecycle with goals, activities, possible outputs, and exit checks.
+- Added specialist workflow catalogue with clear boundaries between routing foundations and detailed future playbooks.
+- Integrated project routing into the primary agent instructions and ChatGPT adapter.
+- Updated README, OS index, Stage 1 validation record, and active summary.
+- Recorded the user's explicit authorisation to begin Stage 2 while the Stage 1 fresh-chat pilot remains pending; Stage 1 is not marked passed or accepted.
+
 ## 0.2.3 — Staged validation strategy (2026-12-29)
 - Clarified that the Stage 1 fresh-chat pilot validates core operating behaviour, not agency-level design output.
 - Defined a separate design pilot to run after project routing/workflows and minimum design foundations exist.
 - Set staged validation as the approach: core pilot, workflow/foundation pilot, then broader end-to-end validation.
 - Updated the active summary with the agreed next action and validation sequence.
-- Stage 2 remains blocked until the Stage 1 core pilot is reviewed and Stage 1 is accepted.
+- Stage 2 was originally held pending Stage 1 pilot review and acceptance; the user later explicitly authorised progression, recorded in 0.3.0.
 
 ## 0.2.2 — Stage 1 fresh-chat pilot preparation (2026-12-29)
 - Added `01-CORE/STAGE-1-PILOT-TEST.md` with four fresh-chat scenarios and explicit pass criteria.
@@ -18,7 +27,7 @@
 - Added `summary.md` as the active continuity handoff.
 - Added `CHAT-SUMMARIES/README.md` with dated snapshot naming and archive rules.
 - Added summary update and dated archive rules to the primary agent contract and context-management guide.
-- Updated README, Stage 1 validation, and ChatGPT Project Instructions for the new architecture and continuity recovery.
+- Updated README, Stage 1 validation, and ChatGPT Project Instructions for the new architecture and continuity updates.
 - Kept Stage 2 out of scope; real-project validation and formal Stage 1 acceptance remain pending.
 
 ## 0.1.0 — Initial core foundation
