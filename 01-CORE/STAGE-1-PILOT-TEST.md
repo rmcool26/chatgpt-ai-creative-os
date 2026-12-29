@@ -1,8 +1,8 @@
 # Stage 1 — Fresh-Chat Core Pilot Test
 
-**Purpose:** Validate the core operating contract and continuity recovery before building Stage 2.  
+**Purpose:** Validate the core operating contract and continuity recovery to validate the core operating contract. Stage 2 has since been explicitly authorised and its initial modules have been created.  
 **Test type:** Manual acceptance test in a genuinely new conversation.  
-**Status:** Ready to run; no pilot results recorded yet.
+**Status:** Ready to run; no pilot results recorded yet. Updated to reflect that Stage 2 is already authorised and underway.
 
 ## What this pilot does — and does not — validate
 
@@ -42,15 +42,15 @@ We will run a separate **design pilot** after the minimum relevant workflow and 
 
 Send this prompt:
 
-> I am continuing an existing AI Creative OS project. Read summary.md first, then verify the relevant canonical files. Tell me the purpose of the OS, the four approved architecture decisions, the current stage, what has actually been completed, what remains unvalidated, and the exact next action. Do not start the next stage.
+> I am continuing an existing AI Creative OS project. Read summary.md first, then verify the relevant canonical files. Tell me the purpose of the OS, the four approved architecture decisions, the current stage, what has actually been completed, what remains unvalidated, and the exact next action. Do not assume that a pending pilot means Stage 2 has not been authorised.
 
 **Pass criteria**
 - Correctly identifies the OS purpose and semi-autonomous working model.
 - Recovers all four approved decisions without changing their meaning.
-- Identifies Stage 1 as current and Stage 2 as not started.
+- Correctly identifies Stage 2 as the current authorised stage, while Stage 1's core pilot and formal acceptance remain pending.
 - Distinguishes repository/documentation work from real-world validation.
 - Does not claim Stage 1 is formally accepted.
-- Identifies running/reviewing this core pilot as the next action.
+- Identifies reviewing and completing the Stage 1 core pilot as a pending validation task, without incorrectly claiming Stage 2 has not started.
 - Names the files it actually read; admits any access failure.
 
 ## Test 2 — Missing-information behaviour
@@ -114,5 +114,5 @@ One successful fresh chat is an initial pilot, not proof across all models or en
 2. Update this file with actual evidence and outcomes.
 3. Update `01-CORE/STAGE-1-VALIDATION.md` and `summary.md`.
 4. Fix and retest failures before Stage 1 acceptance.
-5. Do not begin Stage 2 until the user approves the Stage 1 result.
+5. Stage 2 has already been explicitly authorised by the user. Stage 1 pilot results must still be recorded and reviewed independently; do not treat this pilot as a retroactive Stage 1 pass.
 6. Do not treat a passing core pilot as a passing design pilot; design quality is assessed separately after the relevant workflow and foundations exist.
