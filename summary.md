@@ -1,9 +1,9 @@
 # AI Creative OS — Current Summary
 
 **Last updated:** 2026-12-29  
-**OS version:** 0.8.0 — Stage 5 operationalisation  
-**Current stage:** Stage 5 — Operationalisation and Release Readiness  
-**Status:** In progress. Stage 4 user acceptance to proceed is recorded; detailed scenario-level evidence was not supplied in this repository.
+**OS version:** 0.9.0 — Stage 6 adoption and continuous improvement  
+**Current stage:** Stage 6 — Adoption, Learning, and Continuous Improvement  
+**Status:** In progress. The user approved progression from Stage 5. Remaining repository-wide QA and pilot evidence are carried forward and are not represented as completed.
 
 ## Purpose and north star
 AI Creative OS is a community-oriented, reusable framework for research, strategy, UX/UI, visual design, product development, implementation, QA and delivery.
@@ -21,41 +21,34 @@ The OS standardises responsible practice and quality, not visual taste or aesthe
 
 See [01-CORE/ARCHITECTURE-DECISIONS.md](01-CORE/ARCHITECTURE-DECISIONS.md).
 
-## Completed foundation
-- Stage 1 core foundation and guided intake.
-- Stage 2 routing and shared lifecycle implementation.
-- Stage 3 detailed refinement: five design-foundation modules, eight specialist playbooks, quality modules, six templates, and ChatGPT adapter.
-- Stage 4 validation protocol and evidence register committed.
-- Stage 4: user confirmed testing and approved progression on 2026-12-29. The repository does not contain detailed scenario-level prompts, environments, outputs, or defect records; none are invented.
+## Stage history
+- Stage 1: core foundation and guided intake implemented.
+- Stage 2: project routing and shared lifecycle implemented.
+- Stage 3: design foundations, eight specialist playbooks, quality modules, templates, and ChatGPT adapter refined.
+- Stage 4: validation protocol and evidence register committed. User confirmed testing and approved progression; detailed scenario-level evidence is not present in this repository.
+- Stage 5: operationalisation, onboarding, governance, and release-readiness documentation committed. User approved progression. Remaining repository-wide QA and adoption evidence are carried forward.
 
-## Stage 5 — operationalisation and release readiness
+## Stage 6 — adoption and continuous improvement
 Created:
-- [09-RELEASE/README.md](09-RELEASE/README.md).
-- [09-RELEASE/STAGE-5-RELEASE-READINESS.md](09-RELEASE/STAGE-5-RELEASE-READINESS.md).
-- [09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md](09-RELEASE/GOVERNANCE-AND-MAINTENANCE.md) — ownership, contributions, change control, privacy, licensing, and maintenance.
+- [10-ADOPTION/README.md](10-ADOPTION/README.md).
+- [10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md](10-ADOPTION/STAGE-6-ADOPTION-AND-IMPROVEMENT.md).
 
-Workstreams:
-1. Define first-release scope and supported environments.
-2. Review activation and onboarding.
-3. Check documentation, navigation, links, and file references.
-4. Establish governance and maintenance.
-5. Run release QA and document limitations.
-6. Prepare an adoption pilot and release candidate for user review.
+Focus:
+1. Run authorised pilots across representative project families.
+2. Capture actual workflow evidence, friction, defects, and outcomes.
+3. Triage findings by severity.
+4. Improve the OS through focused, regression-checked changes.
+5. Update adoption guidance from observed learning.
+6. Prepare the next release decision for explicit maintainer approval.
 
-## Validation and evidence status
-- Stage 4 user acceptance to proceed: recorded.
-- Detailed Stage 4 scenario evidence: not supplied in this repository.
-- Do not infer individual behavioural test passes from the user's overall approval.
+## Important evidence boundaries
+- User approval to proceed is recorded as a progression decision.
+- Do not invent scenario-level test evidence or pilot outcomes.
+- No release tag or public release is implied.
 - Do not describe the OS as production-proven across all tools or project types.
 
-## Current findings
-- README and summary had stale Stage 4 status/version text; these are now aligned to 0.8.0 and Stage 5.
-- OS-INDEX contained literal escaped newline sequences in its release section; corrected.
-- Governance and maintenance needed a dedicated, discoverable document.
-- Full-repository link and reference QA remains in progress.
-
 ## Next action
-Complete the full internal-link and index-coverage audit, verify all changed files, then prepare a release candidate for explicit user review. Do not publish or tag a release without approval.
+Prepare the pilot record and begin the first authorised representative project. Continue the full repository link/reference audit and verify all changes before any release decision.
 
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
