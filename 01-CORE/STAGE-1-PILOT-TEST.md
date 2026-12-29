@@ -1,6 +1,6 @@
 # Stage 1 — Fresh-Chat Core Pilot Test
 
-**Purpose:** Validate the core operating contract and continuity recovery to validate the core operating contract. Stage 2 has since been explicitly authorised and its initial modules have been created.  
+**Purpose:** Validate the core operating contract and continuity recovery. Stage 2 has since been explicitly authorised and its initial modules have been created.  
 **Test type:** Manual acceptance test in a genuinely new conversation.  
 **Status:** Ready to run; no pilot results recorded yet. Updated to reflect that Stage 2 is already authorised and underway.
 
