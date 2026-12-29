@@ -34,6 +34,15 @@ The original roadmap ends at Stage 6. No Stage 7, 8, or 9 will be added.
 ## Consolidation decision
 During implementation, operationalisation, adoption, ecosystem, and measurement work was labelled Stages 5–8. That expanded roadmap is now closed. Useful material in 09-RELEASE/, 10-ADOPTION/, 11-ECOSYSTEM/, and 12-OPERATIONS/ remains as supporting reference material and is consolidated under final Stage 6. The old labels are historical, not additional stages or required gates.
 
+## UX research canvas and CRO addition
+A reusable [UX Research & Product Strategy Canvas](06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md) has been added as an optional, stakeholder-facing research synthesis artefact. It translates research into a visual story: problem/context, users and roles, evidence and insights, competitive alternatives, hypotheses, role-based user/system flows, CRO opportunities, forecast scenarios, measurement, scope, and decisions.
+
+For substantial UX, website, portal, SaaS, and product research, the AI should consider producing board-ready content suitable for Figma/FigJam/Miro. Provide clear frames/sections, concise cards, connectors/branches, role-based flows, and an evidence appendix. Use the destination tool's native integration only when available and verified; otherwise deliver copy-ready structured content and honest paste/import instructions.
+
+Stakeholder outcome expectations are now explicitly addressed. Establish metric definitions and baselines first. Where reliable data exists, calculate conservative/expected/upside scenarios and show formulas, inputs, assumptions, uncertainty, guardrails, and measurement method. Where no baseline exists, say so and propose instrumentation/baseline collection. Never invent conversion rates, uplift, revenue, traffic, or guaranteed outcomes. Forecasts are scenarios, not promises.
+
+This is a refinement within the existing research/strategy workflow and shared lifecycle—not a new roadmap stage, mandatory artefact, or separate governance layer. Use it when it materially helps the decision; tailor or omit sections when unnecessary.
+
 ## Current completion work
 Canonical final acceptance document:
 [08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md](08-VALIDATION/CORE-OS-COMPLETION-AND-ACCEPTANCE.md)
@@ -55,12 +64,10 @@ It contains:
 - Documentation readiness is not proof of production readiness; real project behaviour must be tested and evidenced.
 
 ## First-time user guide — start a real project
-
 The user does not need to understand the OS architecture or prepare a formal brief. The AI should guide the work in plain language and own the workflow.
 
 1. Open a **new ChatGPT conversation**. Do not continue the OS setup conversation.
-2. Paste the activation prompt from [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md), including the canonical repository URL:
-   https://github.com/rmcool26/chatgpt-ai-creative-os
+2. Paste the activation prompt from [START-AI-CREATIVE-OS.md](START-AI-CREATIVE-OS.md), including the canonical repository URL: https://github.com/rmcool26/chatgpt-ai-creative-os
 3. Send the prompt and let the AI verify repository access. It must read AGENTS.md and OS-INDEX.md, then only the relevant workflow and specialist files. It must state exactly which files it accessed. A URL alone is not proof of access.
 4. In the same new conversation, send the actual project brief in natural language. Include the existing website/app link and attach available documents, screenshots, brand assets, images, references, or source files. It is fine to provide files in batches.
 5. Ask the AI to take the project from discovery through strategy, UX/UI, implementation, QA, deployment, and handover. It should first audit the supplied material and identify the next action—not dump a generic plan or ask a long questionnaire.
@@ -69,7 +76,6 @@ The user does not need to understand the OS architecture or prepare a formal bri
 8. Test the delivered result. Record what worked, failed, or was blocked. Bring the evidence back to the OS maintainer workflow for focused fixes and retesting.
 
 ### Copy-ready first prompt
-
 Paste this into a new ChatGPT conversation:
 
 ```text
@@ -99,16 +105,11 @@ Project brief / website / links:
 ```
 
 ### Important project continuity note — AstonGreens
+AstonGreens is the current candidate for the first real-project pilot based on the recent project discussion. The project has an existing website; its content and images may be used as source material; the user's internal team is involved and the work has been approved by AstonGreens; the agreed direction is end-to-end website delivery, not only a visual concept.
 
-AstonGreens is the current candidate for the first real-project pilot based on the recent project discussion. Context already supplied:
-- The project currently has an existing website; its content and images may be used as source material.
-- A website content document is available and may help clarify or verify the supplied website content.
-- The user's internal team is involved and the work has been approved by AstonGreens.
-- The agreed direction is end-to-end website delivery, not only a visual concept.
+In the new conversation, provide the AstonGreens website URL and upload the content document and available assets. The AI must inspect the live website and actual uploaded document before treating their contents as verified. Do not assume that the new conversation can access attachments from this conversation. Confirm hosting, domain, integrations, or production credentials only when necessary; never ask the user to paste secrets into chat.
 
-In the new conversation, provide the AstonGreens website URL and upload the content document and any available assets. The AI must inspect the live website and the actual uploaded document before treating their contents as verified. Do not assume that the new conversation can access attachments from this conversation. Confirm any hosting, domain, integrations, or production credentials only when they become necessary; never ask the user to paste secrets into chat.
-
-The user has clarified that the actual project work will start in a **separate new conversation**, not in the current OS setup conversation. The first prompt above is intended for that new conversation.
+The user has clarified that actual project work will start in a **separate new conversation**, not in the current OS setup conversation.
 
 ## Immediate next action
 Open a new ChatGPT conversation, paste the copy-ready first prompt above, and attach the project brief and available source files. For the first pilot, AstonGreens is the suggested candidate. Verify activation before beginning project work.
