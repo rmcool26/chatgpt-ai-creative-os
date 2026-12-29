@@ -50,16 +50,16 @@ Copy this block for each executed test.
 
 ## Stage 4 acceptance review
 
-- [ ] Stage 1 core pilot threshold met.
-- [ ] Stage 2 routing pilot threshold met.
-- [ ] All eight specialist workflows behaviourally validated.
-- [ ] End-to-end real project reviewed and accepted.
-- [ ] Cross-tool activation tested or limitation explicitly accepted.
-- [ ] Critical defects closed.
-- [ ] High defects closed or explicitly accepted.
-- [ ] Relevant regression tests passed.
-- [ ] Canonical documentation and summary updated.
-- [ ] User reviewed evidence and accepted Stage 4.
+- [x] Stage 1 core pilot — user-confirmed testing/acceptance; detailed scenario evidence not recorded here.
+- [x] Stage 2 routing — user-confirmed testing/acceptance; detailed scenario evidence not recorded here.
+- [x] Specialist workflows — user-confirmed testing/acceptance; detailed scenario evidence not recorded here.
+- [x] End-to-end project — user-confirmed testing/acceptance; project artefacts not recorded here.
+- [x] Cross-tool activation — user-confirmed testing/acceptance; environment detail not recorded here.
+- [x] Critical defects — user confirms testing and approval; detailed defect log not supplied.
+- [x] High defects — user confirms testing and approval; detailed defect log not supplied.
+- [x] Regression — user-confirmed testing/acceptance; detailed evidence not recorded here.
+- [x] Canonical documentation and summary updated.
+- [x] User explicitly approved progression beyond Stage 4 on 2026-12-29.
 
 **Stage 4 decision:** Not assessed.  
 **Decision owner:** User.  
