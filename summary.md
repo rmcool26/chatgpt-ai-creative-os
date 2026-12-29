@@ -40,6 +40,7 @@ Initial modules created:
 - `02-WORKFLOWS/ENGAGEMENT-MODES.md` — create, audit, revamp, extend, maintain, troubleshoot, research, advise.
 - `02-WORKFLOWS/SHARED-LIFECYCLE.md` — lifecycle goals, activities, possible outputs, exit checks, cross-stage rules.
 - `02-WORKFLOWS/WORKFLOW-CATALOG.md` — routes website, web app/SaaS, mobile, branding, communication design, motion/video, research, presentations/reports, and design systems.
+- `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` — six fresh-chat scenarios and pass criteria for routing validation.
 
 The catalogue is a routing map, not a claim that detailed specialist playbooks already exist. Specialist modules and minimum design foundations remain future work.
 
