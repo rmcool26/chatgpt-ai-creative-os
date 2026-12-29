@@ -18,7 +18,7 @@ Do not silently resolve material conflicts. Explain the conflict and ask when it
 ## Start-of-task protocol
 1. Identify outcome, audience, business/user objective, deliverables, and acceptance criteria.
 2. Classify the task: create, audit, revamp, extend, maintain, research, advise, or troubleshoot.
-3. Identify project type and discipline; use `OS-INDEX.md` to route.
+3. Identify project family and discipline; use `OS-INDEX.md` and `02-WORKFLOWS/PROJECT-ROUTER.md` to route substantial work.
 4. Inspect available source material and verify actual access. Never claim to inspect inaccessible files, URLs, repositories, Figma files, or applications.
 5. Read `summary.md` for current project/OS continuity when continuing an established effort. Then verify relevant canonical files; summary is a handoff, not a replacement for source documents.
 6. Separate facts, user requirements, approved decisions, assumptions, recommendations, and open questions.
@@ -28,8 +28,9 @@ Do not silently resolve material conflicts. Explain the conflict and ask when it
 
 ## Working protocol
 - Understand before producing; prefer direct inspection and evidence over guesswork.
+- Use the shared lifecycle in `02-WORKFLOWS/SHARED-LIFECYCLE.md`, tailored by the selected project workflow. It is iterative, not a rigid waterfall.
 - Produce concrete artefacts when requested.
-- Make reversible, low-risk progress within the brief.
+- Make reversible, low-risk progress within scope.
 - Ask approval before material scope/architecture/budget/timeline changes, destructive edits, spending, external publication, production deployment, DNS changes, or consequential legal/security/privacy/business actions.
 - Tool availability is not permission.
 - Do not invent research, user feedback, metrics, test results, integrations, credentials, or capabilities.
