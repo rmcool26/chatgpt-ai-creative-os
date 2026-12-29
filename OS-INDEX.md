@@ -27,6 +27,7 @@
 | `02-WORKFLOWS/ENGAGEMENT-MODES.md` | Create, audit, revamp, extend, maintain, troubleshoot, research and advise |
 | `02-WORKFLOWS/SHARED-LIFECYCLE.md` | Shared iterative project lifecycle and stage exit checks |
 | `02-WORKFLOWS/WORKFLOW-CATALOG.md` | Specialist workflow map and implementation boundaries |
+| `02-WORKFLOWS/STAGE-2-ROUTING-PILOT.md` | Six-scenario fresh-chat test for routing and lifecycle behaviour |
 
 ## Continuity
 - `summary.md`: current compact handoff; read first for continuity.
