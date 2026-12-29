@@ -1,7 +1,7 @@
 # Stage 8 — Operational Maturity and Impact Measurement
 
 **Status:** Active  
-**Version:** 1.1.0  
+**Version:** 1.1.1  
 **Purpose:** Establish a sustainable operating model for AI Creative OS: measurable usefulness, accountable maintenance, risk visibility, and evidence-led prioritisation.
 
 The user approved progression beyond Stage 7. This records a stage-transition decision. It does not imply that every Stage 7 exit criterion has been independently evidenced or that the OS is production-proven across all environments. Outstanding ecosystem, adoption, and repository QA work remains visible and carries forward.
@@ -44,7 +44,7 @@ For each reported measure, record:
 - Interpretation, kept separate from the observation.
 - Owner and next action, if required.
 
-Use anonymised or synthetic examples in public records. Keep confidential project evidence in an approved private location.
+Use anonymised or synthetic examples in public records. Keep confidential project evidence in an approved private location. Use [OUTCOME-MEASUREMENT-RECORD.md](../06-TEMPLATES/OUTCOME-MEASUREMENT-RECORD.md) for a focused record.
 
 ## 5. Risk and dependency management
 Maintain a concise register for material risks:
@@ -56,7 +56,7 @@ Maintain a concise register for material risks:
 - Trigger for review.
 - Status and decision.
 
-Prioritise safety, privacy, security, fabricated evidence, unauthorised actions, and material quality failures above convenience improvements.
+Prioritise safety, privacy, security, fabricated evidence, unauthorised actions, and material quality failures above convenience improvements. Use [RISK-AND-DEPENDENCY-REGISTER.md](../06-TEMPLATES/RISK-AND-DEPENDENCY-REGISTER.md) as the register structure.
 
 ## 6. Module lifecycle
 Every maintained module should have:
@@ -81,7 +81,7 @@ Evaluate proposals against:
 - Risk, privacy, security, and maintenance cost.
 - Compatibility and regression implications.
 
-Prefer fixing root causes and simplifying existing guidance over adding another layer of process.
+Prefer fixing root causes and simplifying existing guidance over adding another layer of process. Record material reviews using [OPERATING-REVIEW-RECORD.md](../06-TEMPLATES/OPERATING-REVIEW-RECORD.md), and use the existing decision and QA records rather than duplicating them.
 
 ## 8. Stage 8 workstreams
 - **A — Operating cadence:** establish review triggers and ownership.
@@ -102,4 +102,4 @@ Stage 8 can be considered complete when:
 - The maintainer reviews the resulting version and explicitly approves the next transition or release decision.
 
 ## 10. Immediate next action
-Create the operating register templates and connect them to the existing change, adoption, and release processes. Do not invent baselines, measured improvements, or completed audit results.
+Use the operating review, outcome measurement, and risk/dependency templates in the next real review cycle. Continue the repository-wide link/reference audit and resolve or assign carry-forward work. Do not invent baselines, measured improvements, or completed audit results.
