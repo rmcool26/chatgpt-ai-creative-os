@@ -1,7 +1,7 @@
 # Specialist Workflow Catalogue
 
-**Stage:** 3 — Initial specialist playbooks implemented  
-**Status:** Playbooks are baseline modules; depth review and behavioural validation remain open.
+**Stage:** 3 — Detailed refinement complete  
+**Validation:** Stage 4 behavioural validation pending
 
 This catalogue routes work to the correct discipline. Load the matching playbook under 04-SPECIALISTS and combine it with the shared lifecycle, relevant design foundations, and quality gates.
 
@@ -22,8 +22,10 @@ This catalogue routes work to the correct discipline. Load the matching playbook
 ## Shared expectations
 Every workflow should define trigger/scope, inputs/access, material questions, lifecycle activities, deliverables, acceptance criteria, quality gates, risks/approvals, handoff, and evidence/standards. Tailor depth to project size and risk.
 
-## Stage 3 implementation boundary
-Initial specialist playbooks and design foundations now exist. They are starting baselines, not exhaustive methods. Refine each through domain research, project evidence, examples, and practical validation. Do not claim that a workflow is production-proven solely because a file exists.
+## Refinement and validation boundary
+All eight specialist playbooks have completed the Stage 3 detailed refinement pass. They now contain discipline-specific activities, deliverables, acceptance gates, and risk/approval guardrails. This is a documentation/refinement milestone, not proof that the workflows have passed fresh-chat behavioural tests.
+
+Stage 4 validation is defined in 08-VALIDATION/STAGE-4-VALIDATION-PLAN.md. Record observed results in 08-VALIDATION/VALIDATION-REGISTER.md. Do not claim a workflow is production-proven solely because its file exists.
 
 ## Adding or refining a workflow
 Keep specialist details in the relevant module. Link to canonical universal rules rather than duplicating them. Update this catalogue and OS-INDEX.md when adding or renaming a module.
