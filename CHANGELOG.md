@@ -1,3 +1,8 @@
+## 1.1.1 — Stage 8 operating templates (2026-12-29)
+- Added operating review, outcome measurement, and risk/dependency register templates.
+- Connected the templates to the Stage 8 framework and template index.
+- Updated the current summary; evidence gaps and carry-forward work remain explicit.
+
 ## 1.1.0 — Stage 8 operational maturity and impact measurement (2026-12-29)
 - Recorded the user's approval to progress beyond Stage 7.
 - Added the Stage 8 operating model for cadence, outcome measurement, risk/dependency management, module lifecycle, and evidence-led change governance.
