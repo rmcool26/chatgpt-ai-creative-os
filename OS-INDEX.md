@@ -42,7 +42,7 @@ See [04-SPECIALISTS/README.md](04-SPECIALISTS/README.md). Eight playbooks: websi
 See [05-QUALITY/README.md](05-QUALITY/README.md). Includes quality gates, accessibility, UX/UI review, and delivery handoff.
 
 ## 06 — Templates
-See [06-TEMPLATES/README.md](06-TEMPLATES/README.md) for briefs, research logs, decision logs, design reviews, QA records and handoffs.
+See [06-TEMPLATES/README.md](06-TEMPLATES/README.md) for project, research, decision, design review, QA, handoff, adoption, and Stage 8 operating records.
 
 ## 07 — Adapters
 See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instructions must preserve universal OS rules and disclose tool limitations.
@@ -75,4 +75,4 @@ See [07-ADAPTERS/README.md](07-ADAPTERS/README.md). Environment-specific instruc
 Discover → Define → Explore → Design → Prototype/Build → Validate → Deliver → Measure/Improve. Iterative, not rigid waterfall. Specialist workflows tailor the work.
 
 ## Status
-Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 8 — Operational Maturity and Impact Measurement — is active. The user approved progression beyond Stage 7; adoption learning, ecosystem evidence, and repository-wide QA remain ongoing.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression. Detailed scenario evidence is not present in the repository. Stage 5 progression was approved by the user. Stage 8 — Operational Maturity and Impact Measurement — is active. Stage 8 operating templates are implemented; adoption learning, ecosystem evidence, and repository-wide QA remain ongoing.
