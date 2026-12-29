@@ -3,10 +3,10 @@
 > Primary continuity handoff. Read this before resuming an established OS conversation. Verify canonical files before making changes.
 
 **Last updated:** 2026-12-29  
-**OS version:** Stage 1 pilot preparation (0.2.2)  
+**OS version:** Stage 1 core-pilot clarification (0.2.3)  
 **Current stage:** Stage 1 — Core foundation and continuity  
-**Status:** Structure documented; fresh-chat pilot ready but not yet executed; formal user acceptance pending  
-**Next stage:** Stage 2 — Project Routing and Lifecycle Workflows (not started)
+**Status:** Core pilot ready but not executed; design-output pilot deliberately deferred until the relevant workflow and foundations exist; formal Stage 1 acceptance pending  
+**Next stage:** Stage 2 — Project Routing and Lifecycle Workflows (blocked until Stage 1 core pilot is reviewed and accepted)
 
 ## 1. Purpose
 AI Creative OS is a modular, reusable operating framework for AI-assisted research, strategy, design, product development, build, QA, and delivery. It should support individual designers, developers, freelancers, and community members in configuring capable personal agents without re-teaching their working methods every time.
@@ -46,7 +46,16 @@ This is iterative, not a rigid waterfall. Specialist workflows tailor deliverabl
 
 This is a target structure; not all modules have been created yet. See `OS-INDEX.md`.
 
-## 6. Continuity system
+## 6. Validation strategy — approved next-step approach
+Use staged validation rather than waiting until the entire OS is complete or judging unfinished modules prematurely.
+
+**Pilot A — Core pilot (now):** test continuity recovery, missing-information behaviour, approval boundaries, and decision/evidence discipline using `01-CORE/STAGE-1-PILOT-TEST.md` in a genuinely new chat. This validates the Stage 1 operating foundation, not design quality.
+
+**Pilot B — Design pilot (after Stage 2 and minimum design foundations):** use a realistic, preferably anonymised client-style brief in a clean chat. Evaluate brief interpretation, research, project routing, UX/IA, user flows, visual direction, responsive behaviour, accessibility, feasibility, and QA against explicit criteria.
+
+**Broader validation:** repeat end-to-end testing as additional specialist workflows are built. Do not call the OS production-proven based on one successful pilot.
+
+## 7. Continuity system
 - `summary.md` is the active compact handoff.
 - Update it after meaningful decisions, approvals, scope changes, research conclusions, deliverables, validation, blockers, and next-step changes.
 - Use dated snapshots under `CHAT-SUMMARIES/YYYYMMDD_HHMM_chatsummary.md` when the active summary approaches approximately 180 lines or 6,000 tokens.
@@ -57,7 +66,7 @@ This is a target structure; not all modules have been created yet. See `OS-INDEX
 
 Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 
-## 7. Current repository files
+## 8. Current repository files
 - `AGENTS.md`
 - `OS-INDEX.md`
 - `README.md`
@@ -74,28 +83,26 @@ Canonical rules: `AGENTS.md` and `01-CORE/CONTEXT-MANAGEMENT.md`.
 - `01-CORE/STAGE-1-PILOT-TEST.md`
 - `CHAT-SUMMARIES/README.md`
 
-## 8. Work completed
+## 9. Work completed
 - Original core foundation created and pushed to GitHub.
 - Four architecture decisions agreed with the user.
 - Continuity summary structure defined and added as `summary.md`.
-- Repository inspected and synced with Stage 1 architecture and continuity updates.
-- Updated `AGENTS.md`, `01-CORE/CONTEXT-MANAGEMENT.md`, and `CHATGPT-PROJECT-INSTRUCTIONS.md` with summary recovery and archive rules.
-- Added `OS-INDEX.md` and `01-CORE/ARCHITECTURE-DECISIONS.md`.
-- Updated `README.md`, `CHANGELOG.md`, and `01-CORE/STAGE-1-VALIDATION.md`.
-- Added `CHAT-SUMMARIES/README.md` to document dated archive handling.
-- Added a fresh-chat pilot test with four scenarios, explicit pass criteria, and result-recording instructions.
-- Pilot has not yet been executed; no test results have been fabricated.
+- Repository synced with Stage 1 architecture and continuity updates.
+- Added a fresh-chat core pilot with four scenarios, explicit pass criteria, and result-recording instructions.
+- Clarified that the core pilot does not assess design-output quality.
+- Defined a separate design pilot to run after project workflows and minimum design foundations are available.
+- No pilot results have been fabricated or recorded.
 
-## 9. Outstanding validation and decisions
-- Run the fresh-chat pilot in a genuinely new conversation.
+## 10. Outstanding validation and decisions
+- Run the core pilot in a genuinely new conversation.
 - Confirm actual file access; do not rely on an unverified repository URL.
 - Record pass/partial/fail outcomes and observed evidence in `01-CORE/STAGE-1-PILOT-TEST.md`.
 - Fix and retest any failures.
 - Stage 1 has not been formally accepted by the user.
-- Do not begin Stage 2 until the pilot is reviewed and Stage 1 is accepted.
+- Stage 2 remains blocked until the core pilot is reviewed and Stage 1 is accepted.
 
-## 10. Immediate next action
-Open a genuinely new ChatGPT conversation, provide the required OS files or verify repository access, and run the four scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`. Bring the observed responses back here for review and correction.
+## 11. Immediate next action
+Open a genuinely new ChatGPT conversation, provide the required OS files or verify repository access, and run the four scenarios in `01-CORE/STAGE-1-PILOT-TEST.md`. Bring the observed responses back here for review and correction. After Stage 1 acceptance, proceed to Stage 2. Plan the design pilot only after the relevant workflow and foundations are implemented.
 
 ## Archive
 No dated snapshot required yet; this is the first active summary in the repository.
