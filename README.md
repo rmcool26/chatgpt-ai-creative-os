@@ -4,8 +4,8 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Operating mode:** Semi-autonomous  
-**Current stage:** Stage 4 — Integrated Validation & Real-World Testing  
-**Version:** 0.7.0
+**Current stage:** Stage 5 — Operationalisation and Release Readiness  
+**Version:** 0.8.0
 
 ## Our guiding principle
 > **AI should make designers more capable, not make every designer produce the same design.**
@@ -26,15 +26,14 @@ The OS strengthens human judgement, creative authorship, exploration, and craft.
 - **05-QUALITY/** — quality gates, accessibility, UX/UI review and handoff.
 - **06-TEMPLATES/** — brief, research, decision, design review, QA and handoff templates.
 - **07-ADAPTERS/** — environment-specific setup and capability guidance.
-- **08-VALIDATION/** — Stage 4 integrated validation plan and evidence register.
+- **08-VALIDATION/** — integrated validation plan and evidence register.
+- **09-RELEASE/** — onboarding, governance, release QA and adoption readiness.
 - **CHAT-SUMMARIES/** — dated continuity snapshots when needed.
 
 ## Development status
-Stage 3 detailed refinement is complete. The user has confirmed Stage 4 testing and approved progression. Stage 4 scenario-level evidence was not supplied in this repository; the approval is recorded without inventing individual test results. Stage 5 now focuses on onboarding, governance, repository integrity, adoption, and release readiness.
+Stage 3 detailed refinement is complete. The user confirmed Stage 4 testing and approved progression to Stage 5. That approval is recorded; detailed scenario-level evidence was not supplied in this repository and is not fabricated here. Stage 5 covers onboarding, governance, repository integrity, adoption, and release readiness.
 
-**Behavioural validation has not yet been executed.** Stage 1 and Stage 2 fresh-chat pilots remain pending; the earlier AstonGreens website pilot was partial. The validation register must contain observable evidence before any test is marked passed.
-
-Do not describe the OS as production-proven until the Stage 4 exit criteria are met and accepted.
+The OS is not being described as production-proven across all tools or project types. Stage 1/2 pilot records and other behavioural evidence must retain their actual evidence status; user approval to proceed is not a substitute for detailed test records.
 
 ## Cross-tool limitation
 A repository URL does not provide access by itself. Each AI tool must have a working connector or another supported way to read files. Capabilities vary by environment; adapters must state what was actually verified.
