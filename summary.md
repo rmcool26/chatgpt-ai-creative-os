@@ -1,7 +1,7 @@
 # AI Creative OS — Current Summary
 
-**Last updated:** 2026-12-29  
-**OS version:** 1.2.0  
+**Last updated:** 2026-12-30  
+**OS version:** 1.3.0  
 **Current stage:** Stage 6 — Core OS Completion and Acceptance  
 **Status:** Acceptance framework committed. Agency-level creative standard and mandatory critique guidance integrated. Real-project behavioural validation remains pending; not publicly released or production-proven.
 
@@ -131,3 +131,13 @@ Record observed OS behaviour and findings in [08-VALIDATION/VALIDATION-REGISTER.
 ## Repository
 https://github.com/rmcool26/chatgpt-ai-creative-os  
 Maintainer: https://rmcool26.netlify.app/
+
+
+## Reference-led creative and design-engineering update — 1.3.0
+The maintainer's resource set has been reviewed and distilled into existing canonical workflows rather than added as a large mandatory resource library. Emons and Andika are personal quality benchmarks, not templates. The wider set contributes reference discovery, immersive storytelling, product UI patterns, motion, micro-interactions, component libraries, design-system documentation, accessibility, and Figma-to-development options.
+
+The OS now explicitly distinguishes inspiration sources, research methods, interaction patterns, implementation libraries, accessibility guidance, and production tools. It requires source inspection and disclosure of access limits; project-specific art direction; purposeful motion and immersive effects; reduced-motion and accessible fallbacks; and selective skill/library adoption after checking scope, maintenance, licensing, compatibility, security, and overlap.
+
+Relevant existing workflows were updated: AGENTS.md, DESIGN-PHILOSOPHY.md, VISUAL-FOUNDATIONS.md, RESPONSIVE-AND-INTERACTION.md, WEBSITE-WORKFLOW.md, RESEARCH-STRATEGY-WORKFLOW.md, ACCESSIBILITY-CHECKLIST.md, UX-UI-REVIEW.md, and START-AI-CREATIVE-OS.md. No new stage or mandatory resource folder was added.
+
+**Validation status:** Documentation consistency was updated; this does not prove agent behaviour, cross-tool skill availability, live-site interaction fidelity, usability, accessibility conformance, or production quality. Those require execution evidence in supported environments and real projects.
