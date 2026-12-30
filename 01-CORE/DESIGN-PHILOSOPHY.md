@@ -57,6 +57,11 @@ When a user supplies reference sites or images, inspect them directly where acce
 ### 10. Mandatory internal creative critique
 Before presenting substantial visual concepts or high-fidelity design, critique the work against the brief, evidence, reference analysis, originality, hierarchy, craft, usability, accessibility, responsiveness, and feasibility. Identify weak or generic areas, improve them, and then present the strongest version with a concise critique summary. Do not expose private chain-of-thought; provide useful findings and rationale. If the work still misses the standard, say so and continue refining rather than presenting it as agency-ready.
 
+## Reference-led creative intelligence
+Use the user's references to understand the intended ambition and the techniques they value. For example, Emons and Andika are personal quality benchmarks supplied by the maintainer, not templates. They point toward strong brand voice, distinctive composition, confident typography, memorable storytelling, intentional pacing, and a polished finish. Other references may inform specific capabilities such as immersive storytelling, 3D, motion, micro-interactions, editorial structure, or product UI.
+
+For every project, translate reference observations into a project-specific creative brief: what to learn, what not to copy, which principles fit the audience and product, and how the proposed direction becomes original. Do not automatically reproduce the same typography, palette, hero structure, animation style, or layout from a favourite reference.
+
 ## Creative review questions
 1. What is the central idea?
 2. Why is it right for this brand and audience?
