@@ -29,7 +29,12 @@ Create a project brief that distinguishes:
 
 Do not assume every existing page must be retained or every requested feature is necessary. Recommend scope changes with evidence and obtain approval for material changes.
 
-## 3. Explore — research, references, and information structure
+## Reference-resource roles
+Use discovery resources such as One Page Love for broad website inspiration; use portfolio and product references such as Emons, Andika, Primland, San Rita, QBurst, 3D Discovery, Neutomni, HeronAI, and Edolus as examples to inspect for specific qualities. Do not assume every reference is relevant to every project. State which pages and behaviours were actually inspected.
+
+Use Details and Refero for interface-pattern discovery, Design Spells for micro-interaction study, VideoBG for cinematic background possibilities, and component/library resources for implementation options. These sources inform exploration; they do not replace user research, content strategy, accessibility, or original art direction.
+
+### Reference-site analysis (required when references are supplied or requested)
 Research audience needs, category expectations, direct competitors, adjacent references, and relevant conventions. Compare actual evidence; do not copy competitors or invent their capabilities.
 
 ### Reference-site analysis (required when references are supplied or requested)
