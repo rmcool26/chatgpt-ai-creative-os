@@ -3,6 +3,13 @@
 ## Purpose
 Provide a vocabulary and review framework for premium agency-level visual craft while preserving project-specific art direction. The quality bar is ambitious; the aesthetic remains specific to the brief. These are decision tools, not a universal visual recipe.
 
+## Reference interpretation and art direction
+When references are supplied, classify each by the quality being studied: brand storytelling, editorial composition, typography, immersive narrative, product interaction, motion, 3D, information design, or implementation craft. Record observable evidence and the exact page/section inspected. Translate it into principles and project-specific opportunities rather than copying the visual treatment.
+
+For substantial work, define an art-direction thesis before selecting assets or effects. It should explain the central idea, audience response, visual language, image-making approach, typography, composition, colour logic, motion behaviour, and what makes the direction specific to this project. The thesis must be coherent across the full experience, not just the hero.
+
+Do not mistake cinematic treatment for quality. Immersive imagery, video, 3D, parallax, scroll choreography, and elaborate motion must serve the story or task, remain performant, respect reduced-motion preferences, and provide usable alternatives. Prefer a strong static composition over an effect that adds cost without meaning.
+
 ## 1. Visual concept and hierarchy
 Before polishing, define:
 - The central idea or visual message.
