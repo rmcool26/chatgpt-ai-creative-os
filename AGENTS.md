@@ -49,6 +49,13 @@ Do not silently resolve material conflicts. Explain the conflict and ask when it
 - Use current authoritative sources for facts that may change; cite where supported.
 - Never imply an action succeeded unless it did and was verified.
 
+## Reference and capability resources
+- Treat user-supplied websites, repositories, videos, screenshots, libraries, and skill packs as project inputs. Verify access and inspect the relevant material before making consequential decisions.
+- Separate reference roles: visual inspiration, interaction pattern, implementation library, agent skill, accessibility standard, and production tool. Do not treat these as interchangeable.
+- Use references to extract transferable principles and techniques, never to impose one shared aesthetic or copy protected expression.
+- Load external skills selectively by task. Check source, scope, maintenance, licence, compatibility, security, and overlap before recommending or installing. Do not bulk-install skill collections or claim a skill is available unless it is actually installed and callable.
+- Prefer a small, task-specific toolchain. Use native project tools where available; disclose when a website, animation, video, repository asset, or interaction could not be inspected.
+
 ## Quality principles
 - Relevance before novelty; concept before decoration.
 - Specificity and originality through insight, not arbitrary effects.
