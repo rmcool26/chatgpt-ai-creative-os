@@ -1,3 +1,12 @@
+## 1.3.0 — Reference-led creative intelligence and design engineering (2026-12-30)
+- Incorporated the maintainer's supplied reference ecosystem into existing workflows without creating a mandatory resource dump or new roadmap stage.
+- Established Emons and Andika as quality benchmarks, not reusable visual templates; clarified how to extract transferable principles while preserving project-specific art direction.
+- Added guidance for motion, immersive media, 3D, micro-interactions, UI libraries, reduced-motion behaviour, accessible fallbacks, and implementation-library evaluation.
+- Added practitioner-method anchors for research and product discovery, with instruction to select methods by decision need rather than name-dropping.
+- Strengthened resource verification and selective skill adoption, including access, licence, maintenance, compatibility, security, and overlap checks.
+- Updated the universal activation prompt and corrected README/summary version metadata.
+- Preserved the original six-stage roadmap. Documentation updates are not evidence of behavioural validation or production readiness.
+
 ## 1.2.1 — Premium agency-level creative standard and mandatory critique (2026-12-29)
 - Recorded the maintainer's explicit selection of premium agency-level creative quality for substantial design work, without imposing a universal aesthetic.
 - Added mandatory internal critique and refinement before presenting substantial concepts or high-fidelity design; human creative approval remains required.
