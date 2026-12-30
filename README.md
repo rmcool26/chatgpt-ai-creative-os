@@ -5,12 +5,12 @@ A modular, reusable operating framework for AI-assisted research, strategy, desi
 **Repository:** [rmcool26/chatgpt-ai-creative-os](https://github.com/rmcool26/chatgpt-ai-creative-os)  
 **Operating mode:** Semi-autonomous  
 **Current stage:** Stage 6 — Core OS Completion and Acceptance  
-**Version:** 1.2.0
+**Version:** 1.3.0
 
 ## Our guiding principle
 > **AI should make designers more capable, not make every designer produce the same design.**
 
-The OS strengthens human judgement, creative authorship, exploration, and craft. It standardises responsible practice and quality—not visual taste or aesthetic outcomes.
+The OS strengthens human judgement, creative authorship, exploration, and craft. It standardises responsible practice and quality—not visual taste or aesthetic outcomes. User-supplied references are interpreted by role and translated into project-specific art direction, never copied as a universal template.
 
 ## Start here
 1. Copy START-AI-CREATIVE-OS.md into a new AI conversation.
