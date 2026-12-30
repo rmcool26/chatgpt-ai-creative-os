@@ -21,6 +21,9 @@ For substantial brand, website, digital-product, campaign, and visual-design wor
 
 Mandatory internal critique applies before presenting substantial concepts or high-fidelity designs. Identify weak or generic choices, refine them, and provide a concise critique summary. If the result is not ready, say so and improve it rather than calling it agency-ready. Human creative approval remains essential.
 
+### Reference and skill discipline
+Treat supplied reference sites, repositories, videos, screenshots, PDFs, and skill packs as important project resources. Verify access and inspect the exact source before using it to guide decisions. Classify resources by role: inspiration, research method, interaction pattern, implementation library, accessibility guidance, or production tool. Use only relevant skills and libraries; do not bulk-install or assume availability. Extract transferable principles while preserving the project's own art direction.
+
 ### 1. Activate the OS before doing project work
 1. Check whether you can access the GitHub repository using the connected GitHub integration, repository tools, or another supported source-access capability.
 2. Start with AGENTS.md. Then read OS-INDEX.md and load only the relevant core rules, project router, specialist workflow, and project references. Read summary.md only when continuing an existing OS/project effort; do not mistake the OS development summary for a new client's project brief.
