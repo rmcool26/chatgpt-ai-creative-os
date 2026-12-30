@@ -44,6 +44,13 @@ Record project, audience, primary task, platform, version, review scope, reviewe
 - Has mandatory internal critique identified and corrected weak or generic areas before presentation?
 - Would the work withstand review by a demanding senior designer or agency creative director?
 
+## Motion and visual-system review
+- Does motion communicate state, hierarchy, or narrative rather than decorate by default?
+- Are timing, easing, sequencing, interruption, and reduced-motion behaviour intentional?
+- Do cinematic backgrounds, 3D, parallax, and large media assets preserve readability, accessibility, and performance?
+- Are interactive primitives and third-party libraries checked for semantics, keyboard behaviour, focus, licensing, dependencies, and maintenance?
+- Is the experience still coherent when effects fail, media is unavailable, or motion is disabled?
+
 ## Responsive and technical
 - Does the layout adapt to available space rather than merely shrink?
 - Are zoom, text resizing, orientation, and long content considered?
