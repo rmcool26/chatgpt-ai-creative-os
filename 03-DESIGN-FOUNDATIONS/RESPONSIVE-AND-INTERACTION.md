@@ -1,5 +1,10 @@
 # Responsive and Interaction Foundations
 
+## Motion and interaction quality
+Treat motion as communication: establish cause and effect, hierarchy, continuity, feedback, spatial relationships, and state change. Choose duration and easing to support the task rather than applying a global animation preset. Consider entry, exit, interruption, loading, success, error, hover, focus, touch, and reduced-motion behaviour.
+
+Use interaction libraries and effects (for example skeletons, card resizing, border beams, staged product demos, and animated primitives) only when they improve comprehension, feedback, orientation, or delight without obscuring content. Check keyboard and pointer parity, focus visibility, semantic roles, screen-reader announcements, performance, and graceful fallback. A decorative effect must never become the only way to access information or complete a task.
+
 ## 1. Responsive approach
 Use the approved hybrid model. Start with content, tasks, and available space—not a fixed device list. Define breakpoints where content, layout, or interaction stops working.
 
