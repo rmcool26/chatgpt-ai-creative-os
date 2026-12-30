@@ -3,6 +3,9 @@
 ## Trigger
 Use for market, competitor, user, technology, opportunity, product, service, and design research. Research must support a defined decision; avoid collecting information without a purpose.
 
+## Practitioner and method anchors
+Use established methods where they fit the research question: human-centred design and iterative observation/prototyping (Don Norman); continuous discovery and opportunity-solution trees (Teresa Torres); research-question discipline and qualitative research craft (Erika Hall); goal-directed design and user goals (Alan Cooper); and usability research, heuristic evaluation, and evidence-based practice (Nielsen Norman Group). These are method anchors, not name-dropping requirements. Select the method because it helps answer the decision, and cite original sources when making claims about the methods.
+
 ## 1. Frame the decision
 Define:
 - Decision or action the research must support.
