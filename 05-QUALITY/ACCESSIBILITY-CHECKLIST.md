@@ -45,6 +45,15 @@ W3C overview and supporting resources: https://www.w3.org/WAI/standards-guidelin
 - Custom components work with supported browsers and assistive technologies.
 - Markup and component behaviour follow platform accessibility patterns.
 
+## Motion, animation, and advanced interaction checks
+- Every essential interaction is operable by keyboard and has a visible, logical focus state.
+- Animated content does not create avoidable distraction, vestibular discomfort, flashing risk, or time pressure.
+- Respect the user's reduced-motion preference and provide a meaningful non-motion experience.
+- Hover-only content has a touch, keyboard, and assistive-technology equivalent.
+- Loading skeletons do not replace accessible status communication; announce meaningful asynchronous state changes where appropriate.
+- Resizing, drag, scroll-linked, canvas, 3D, and immersive interactions have understandable alternatives where needed.
+- Decorative effects do not reduce text contrast, obscure controls, or interfere with reading and task completion.
+
 ## Test beyond automated scans
 Combine automated checks with manual review. At minimum, evaluate keyboard operation, focus visibility/order, zoom/reflow, contrast, names/roles/states, forms and errors, and critical task flows. Include screen-reader testing and people with relevant lived experience when risk, scope, or assurance needs justify it. Automated tools can identify some issues but cannot establish accessibility by themselves.
 
