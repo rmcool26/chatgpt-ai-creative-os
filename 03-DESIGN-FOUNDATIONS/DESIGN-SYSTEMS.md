@@ -57,3 +57,19 @@ Useful signals may include adoption across eligible product areas, duplicate pat
 
 ## 8. Exceptions
 Permit justified product-specific exceptions. Record why the shared pattern does not fit, who accepted the exception, and whether it should inform a future system change. Reuse patterns when it reduces cognitive load or implementation cost; do not force sameness for its own sake.
+
+
+## 9. Capability without aesthetic uniformity
+
+The OS north star applies directly to design-system work: **AI should make designers more capable, not make every designer produce the same design.**
+
+A design system should make repeated decisions safer, clearer, more accessible, and less expensive to maintain. It must not define one universal visual identity for unrelated products or erase a designer's authorship.
+
+Keep three layers distinct:
+- **Shared quality baseline:** accessibility, semantic structure, responsive behaviour, interaction states, content resilience, performance and implementation hygiene.
+- **Product design language:** brand-specific tokens, typography, colour, imagery, motion, component expression and interaction character.
+- **Project-specific creative direction:** the idea, story, audience response and distinctive choices that make this product recognisably itself.
+
+Do not copy one project's tokens, component styling, layouts or motion into another project merely because they are available. Reuse a component only when its user purpose and behaviour fit; allow visual and structural variation where context requires it. Treat component libraries as capability multipliers, not as a mandate to make every product look alike.
+
+For each project, record which foundations are inherited, which are adapted, and which are intentionally unique. The designer and product owner retain approval of the product's creative direction.
