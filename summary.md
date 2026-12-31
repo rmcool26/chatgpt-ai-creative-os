@@ -141,3 +141,74 @@ The OS now explicitly distinguishes inspiration sources, research methods, inter
 Relevant existing workflows were updated: AGENTS.md, DESIGN-PHILOSOPHY.md, VISUAL-FOUNDATIONS.md, RESPONSIVE-AND-INTERACTION.md, WEBSITE-WORKFLOW.md, RESEARCH-STRATEGY-WORKFLOW.md, ACCESSIBILITY-CHECKLIST.md, UX-UI-REVIEW.md, and START-AI-CREATIVE-OS.md. No new stage or mandatory resource folder was added.
 
 **Validation status:** Documentation consistency was updated; this does not prove agent behaviour, cross-tool skill availability, live-site interaction fidelity, usability, accessibility conformance, or production quality. Those require execution evidence in supported environments and real projects.
+
+## Stage 6 real-project pilot — RENXT (31 Dec 2026)
+
+RENXT is now the active end-to-end behavioural validation project for the OS. This is a pilot in progress, not a completed acceptance test or production release.
+
+### Project decisions and context
+- Project: RENXT real-estate investment website.
+- Primary audience: investors; secondary audience: property owners and agents.
+- Business direction: platform plus property-owner services.
+- **Latest explicit user decision: Option C — direct fractional ownership of the property.** This supersedes earlier project notes that described shares/interests in a property-owning company/SPV. Do not silently revert to the SPV assumption.
+- Important legal boundary: Option C is the approved product direction, but the exact legal mechanism, title registration, co-ownership rights, jurisdictional requirements, transfer/exit rules, fees and distributions still require client documents and qualified counsel approval. Do not claim that a token or platform record alone establishes legal title.
+- Markets mentioned in the earlier brief: Dubai, India and London. Their operating/launch status and investor eligibility remain unverified.
+- The earlier preview URL refused connection; no live-site audit is claimed.
+
+### Prototype delivered
+A fresh static multi-page website prototype was created because the user confirmed there is no existing repository to continue. Deliverable: `RENXT-website-prototype.zip` (downloaded from the preceding conversation and attach it when continuing in a new chat).
+
+Included pages:
+- `index.html` — investor-first homepage.
+- `how-it-works.html` — explanatory ownership journey.
+- `markets.html` — Dubai, India and London with unverified status clearly marked.
+- `trust.html` — evidence, risk and publication gates.
+- `enquire.html` — investor enquiry form prototype.
+- `owners.html` — secondary property-owner enquiry.
+- Shared `styles.css`, `script.js`, README and project documentation.
+
+The forms validate locally and show prototype-only confirmation. They do not send or store data. There is no backend, CRM, authentication, real property inventory, investment checkout, trading, portfolio dashboard or real transaction functionality. Images are conceptual remote Unsplash assets, not RENXT listings.
+
+### QA evidence and limitations
+Executed checks recorded in the prototype's `docs/qa-report.md`:
+- JavaScript syntax check passed.
+- Python HTML parsing of all six pages passed.
+- Local internal-link existence check passed.
+- Shared CSS/JS presence confirmed.
+- Headless Chromium screenshot attempt timed out. Visual browser rendering is therefore not verified.
+- No real browser interaction, user testing, accessibility certification, Lighthouse, performance, security or production QA is claimed.
+
+Do not describe this prototype as production-ready or the OS as fully validated. Next, inspect the actual ZIP/source, run reliable browser QA at desktop and mobile sizes, critique and refine the visual design, correct content against Option C, and record evidence in the OS validation register. Replace conceptual imagery with client-approved licensed property assets when supplied.
+
+### Next conversation handoff
+The user wants to continue in a new conversation within the AI Learning project to avoid losing continuity. In the new conversation:
+1. Read this `summary.md` and verify the canonical OS files as required by `START-AI-CREATIVE-OS.md`.
+2. Treat RENXT as the active Stage 6 pilot; do not restart discovery or ask the user to repeat known decisions.
+3. Ask the user to attach `RENXT-website-prototype.zip` if it is not available in the new conversation. Inspect its contents before claiming anything about the implementation.
+4. Continue with visual/browser QA, critique, refinement and functional validation. Clearly separate checks actually run from checks still blocked.
+5. Preserve the direct fractional ownership (Option C) decision and its legal evidence gate.
+6. Update the RENXT project tracker and the OS validation register with findings, fixes, retests and unresolved limitations.
+7. Do not declare Stage 6 complete or the OS production-ready until acceptance criteria have evidence.
+
+**Copy-ready new-chat prompt:**
+
+```text
+Continue the AI Creative OS Stage 6 real-project pilot using RENXT.
+
+Canonical OS repository:
+https://github.com/rmcool26/chatgpt-ai-creative-os
+
+Read summary.md first, then verify AGENTS.md, OS-INDEX.md, START-AI-CREATIVE-OS.md and the relevant Stage 6 acceptance/validation files. Tell me exactly which canonical files you accessed.
+
+RENXT is the active pilot. Do not restart discovery or ask me to repeat known decisions. The latest approved investor direction is Option C: direct fractional ownership of the property. This supersedes earlier SPV-share assumptions. The exact legal mechanism, title registration, rights, transfer/exit terms, fees, distributions and jurisdictional approvals remain evidence-gated; do not invent them.
+
+A fresh static multi-page prototype was delivered as RENXT-website-prototype.zip in the previous conversation. If the file is not available here, ask me to attach it. Inspect the actual archive and source before making claims.
+
+Continue the real work: run browser-based visual and functional QA at desktop and mobile sizes, critique the art direction, identify and fix weak design or interaction details, verify navigation and forms, and record actual test evidence. The prior QA notes say JavaScript syntax, HTML parsing and internal-link checks passed, but the headless Chromium screenshot attempt timed out. Do not treat visual browser QA as passed.
+
+Do not call the site production-ready. There is no backend or CRM; enquiry forms are local-only prototypes; there are no verified live property listings or production investment flows. Use conceptual imagery only as clearly labelled placeholders until client-approved assets arrive.
+
+Update the RENXT progress/QA documentation and the AI Creative OS validation register with completed checks, failures, fixes, retests and blockers. Keep the original six-stage roadmap unchanged. Do not declare Stage 6 complete until its acceptance criteria are supported by evidence.
+
+Work directly and efficiently. Ask only for a genuinely blocking input. Start by verifying the repository and prototype attachment, then perform the next useful validation task.
+```
