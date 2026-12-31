@@ -199,3 +199,98 @@ Do not claim a board was created in Figma/Miro unless the integration actually c
 - [ ] Forecasts show formulas, inputs, scenarios, and uncertainty; no unsupported promises.
 - [ ] Measurement plan has events, owners, review window, and decision rules.
 - [ ] Board-ready content and evidence appendix are both handed over.
+
+
+## 10. Route selector and project story
+
+**Lead route:** Existing experience UX audit / revamp | Fresh UX research / greenfield | Combined  
+**Why this route fits:**  
+**Current product state:** Live / prototype / concept / process-only / unknown  
+**Evidence access:** Product access / analytics / support data / interviews / stakeholder input / public sources / none yet
+
+Use the route-specific sequence in [RESEARCH-STRATEGY-WORKFLOW.md](../04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md). Keep this board adaptable; do not fill a section with invented content simply to complete a template.
+
+### Stakeholder story — required for substantial research
+
+Arrange the board as a connected narrative. Each frame should answer one stakeholder question and point to the next:
+
+1. **Decision and context** — why this research exists and what decision it must unlock.
+2. **Problem / opportunity** — what is wrong or possible; current state versus desired state.
+3. **Who is affected** — roles, goals, tasks, context, pain points, and evidence confidence.
+4. **Evidence and findings** — what we observed, heard, measured, or sourced; method and limitations.
+5. **Root causes / insights** — why the problem may occur; distinguish tested causes from interpretation.
+6. **Competitors and alternatives** — actual observed comparison, workarounds, and gaps worth exploring.
+7. **Design/product decisions** — what we recommend and why, with links to evidence IDs, trade-offs, and unresolved questions.
+8. **Future-state journey / workflow** — role-based steps, system response, branches, permissions, handoffs, and states.
+9. **Scope and phases** — MVP/Phase 1, subsequent phases, dependencies, exclusions, risks, and approvals.
+10. **Outcomes and validation** — user and business measures, baseline status, test method, guardrails, and decision criteria.
+11. **Decisions and next actions** — decision owner, status, open questions, owner, and next checkpoint.
+
+### Additional frames for an existing-product audit
+
+- Current-state sitemap / workflow inventory.
+- Findings heatmap by journey step and affected role.
+- UX issue cards with severity, confidence, frequency (if known), evidence, and impact.
+- Root-cause tree or friction clusters.
+- Keep / fix / simplify / remove / investigate recommendations.
+- Before/after flow comparison and migration implications.
+
+### Additional frames for greenfield research
+
+- Research questions and hypotheses.
+- Jobs, triggers, workarounds, and unmet needs.
+- Stakeholder / permission / responsibility map.
+- Opportunity areas and product proposition hypotheses.
+- Assumptions to validate before solution commitment.
+- Concept/prototype validation plan.
+
+### Copy-ready issue, insight, and decision cards
+
+**Finding card**
+- ID / title:
+- Journey step / context:
+- What was observed / reported / measured:
+- Affected user or role:
+- User impact:
+- Business or operational impact:
+- Evidence IDs and method:
+- Severity / confidence / frequency:
+- Limitations / alternative explanations:
+
+**Insight / root-cause card**
+- ID:
+- Finding IDs:
+- Why this may be happening:
+- Supporting evidence:
+- Confidence and what could disprove it:
+- Opportunity opened:
+
+**Design decision card**
+- Decision ID / statement:
+- Evidence and insight IDs:
+- User/role served:
+- Rationale:
+- Alternatives considered / rejected:
+- Trade-offs and risks:
+- Assumption or validation needed:
+- Approver / status:
+
+**Scope and phase card**
+- Phase / priority:
+- User outcome:
+- Included requirements / decision IDs:
+- Dependencies:
+- Exclusions:
+- Risks:
+- Acceptance criteria:
+- Validation and release gate:
+
+**Outcome card**
+- Outcome / metric:
+- Definition, event and denominator:
+- Segment:
+- Baseline value / date / source, or “not available”:
+- Target/scenario and assumptions:
+- Guardrail:
+- Measurement owner and window:
+- Decision threshold:
