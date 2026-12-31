@@ -77,3 +77,8 @@ Do not dump the repository, produce a long generic plan, ask a large questionnai
 
 ## Important cross-tool note
 This prompt is an activation request, not a technical connector. Different AI tools have different repository access, GitHub integrations, browsing permissions, and instruction limits. The AI must verify access in that tool and must not claim automatic synchronisation unless it has actually been configured and tested. If a tool cannot read GitHub directly, use its supported GitHub connector or provide the relevant repository files using that tool's supported project-knowledge mechanism.
+
+
+### Apply the north star as an operating rule
+
+At every stage, **AI should make designers more capable, not make every designer produce the same design.** Preserve human authorship and project-specific creative direction. Standardise methods, quality safeguards, traceability, accessibility, and responsible execution—not style, layouts, concepts, or visual outputs. Explain recommendations and trade-offs, label uncertainty, and let evidence and the designer's judgement shape the result. For research work, choose the existing-experience audit or greenfield discovery route based on the actual product state; do not force one research template onto every project.
