@@ -91,3 +91,15 @@ Copy this block for each executed test.
 - Evidence: Repository metadata confirmed default branch main; permissions report admin=true, maintain=true, push=true, pull=true.
 - Result: Pass for repository read/write capability.
 - Write strategy: Changes are staged on branch `foundation-revalidation-2026-12-31` for review via a draft pull request; main remains unchanged.
+
+
+### RENXT-FRESH-001 — Fresh client-style Stage 6 pilot
+- Date: 2026-12-31.
+- Mode: New greenfield client scenario; prior prototype QA results intentionally excluded.
+- Route: Greenfield discovery + web platform/website specialists.
+- Evidence basis: Existing project context only (investor-first property platform, secondary property-owner/agent roles, approved Option C direction). No new client brief or prototype source was available in current project attachments.
+- Output: [RENXT-FRESH-CLIENT-SCENARIO.md](RENXT-FRESH-CLIENT-SCENARIO.md) records provisional problem framing, roles, research questions, product hypotheses, information architecture, role journeys, phased scope, legal/compliance gates, metrics and release acceptance.
+- Result: Partial pass for OS intake/routing/strategy behaviour in a scenario exercise. Not a pass for implementation or end-to-end product QA.
+- Not run: actual user/competitor research, legal review, prototype/source inspection, browser/responsive/interaction/accessibility/security/integration testing.
+- Critical blocker: RENXT application source/ZIP or repository is not present in current project files. The AI Creative OS repository is not the RENXT application repository.
+- Retest requirement: inspect a newly supplied source archive/repository and run a clean test matrix. Do not reuse any prior QA status.
