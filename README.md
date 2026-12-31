@@ -55,3 +55,9 @@ A repository URL does not provide access by itself. Each AI tool must have a wor
 
 ## Maintainer
 Maintained by [rmcool26](https://rmcool26.netlify.app/).
+
+## North-star decision rule
+
+Across every workflow, apply **AI should make designers more capable, not make every designer produce the same design.** The OS standardises evidence, responsible methods, accessibility, craft expectations and quality gates—not visual taste, layouts, concepts or outputs. See [Design Philosophy](01-CORE/DESIGN-PHILOSOPHY.md).
+
+Substantial UX research follows one of two routes within the existing specialist workflow: existing-experience audit/revamp or fresh/greenfield discovery. Both lead to a stakeholder-ready, evidence-traceable research canvas. See [Research Strategy Workflow](04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md).
