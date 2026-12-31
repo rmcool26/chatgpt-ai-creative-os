@@ -212,3 +212,33 @@ Update the RENXT progress/QA documentation and the AI Creative OS validation reg
 
 Work directly and efficiently. Ask only for a genuinely blocking input. Start by verifying the repository and prototype attachment, then perform the next useful validation task.
 ```
+
+
+## Foundation revalidation — 31 Dec 2026
+
+**Maintainer's foundational principle:** **AI should make designers more capable, not make every designer produce the same design.** This is the primary decision rule across all stages. AI Creative OS standardises responsible methods, evidence, accessibility, craft expectations, approvals and validation—not visual taste or creative outputs. Human authorship, project-specific art direction and the designer's right to disagree remain essential.
+
+### Repository access
+The canonical repository was re-verified through the connected GitHub integration. The authenticated connection has read and push/admin permissions. Foundation changes are staged on branch `foundation-revalidation-2026-12-31`; a reviewable PR will be created rather than writing directly to `main`.
+
+### Research workflow enhancement
+The existing Research & Strategy specialist now distinguishes:
+- Existing Experience UX Audit / Revamp — inspired by the maintainer's description of XpertCoding as an audit/revamp of an existing flow.
+- Fresh UX Research / Greenfield — inspired by the maintainer's description of SCADA as fresh portal workflow research.
+
+Both routes use a flexible stakeholder narrative: problem, affected users, evidence, insights/root causes, competitive alternatives, opportunities, design decisions, role-based workflows, phased scope, validation and outcomes. A traceability chain connects evidence through decisions and scope to validation and measurement.
+
+**Reference-access limitation:** the two Figma links were opened and Figma read sessions created, but the connected tool hit its Starter-plan call limit before their board content could be fully extracted. No detailed XpertCoding or SCADA board findings, wording, frames or visual structure are claimed as inspected. Use PDF exports or renewed Figma access for board-specific fidelity review.
+
+### Revalidation outcome
+- North-star principle: already present in the repository, but unevenly operationalised; strengthened across AGENTS, activation, lifecycle and quality guidance.
+- Research route distinction: gap identified and addressed in existing workflow/router/canvas files.
+- Documentation integration: changes staged for review; do not mark foundation behaviour validated until fresh-project pilots are run.
+- Stage roadmap: unchanged — original six stages only.
+- RENXT remains active Stage 6 pilot; Option C direct fractional property ownership remains approved and legally evidence-gated.
+
+### Open validation work
+1. Inspect the actual XpertCoding and SCADA FigJam exports to align board structure and terminology.
+2. Run one audit/revamp pilot and one greenfield research pilot from natural-language briefs in fresh conversations.
+3. Check all 14 Stage 6 acceptance areas with execution evidence.
+4. Continue RENXT browser QA in a permitted environment.
