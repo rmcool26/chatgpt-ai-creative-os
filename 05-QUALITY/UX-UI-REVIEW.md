@@ -85,3 +85,16 @@ Approve / revise / hold.
 - Evidence still required:
 
 Human approval is required at the agreed creative direction gate. Approval does not prove usability or accessibility.
+
+
+## Research-to-design traceability review
+
+For substantial product or UX work, verify:
+- The lead research route fits an existing product audit, greenfield discovery, or clearly justified combination.
+- Current-state evidence (for audits) or problem/need evidence (for greenfield) is visible.
+- Each material finding identifies who is affected and its evidence source/method.
+- Findings, insights/root causes, opportunities, design decisions, scope items, and validation measures link to one another.
+- Competitor analysis is based on inspected evidence and includes alternatives/workarounds where relevant.
+- Phases identify user outcomes, dependencies, exclusions, acceptance criteria, and decision owners.
+- Expected outcomes are not presented as measured results; baseline gaps and assumptions are explicit.
+- The research canvas tells a clear stakeholder story without forcing irrelevant sections or invented content.
