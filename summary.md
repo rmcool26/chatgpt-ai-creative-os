@@ -212,3 +212,19 @@ Update the RENXT progress/QA documentation and the AI Creative OS validation reg
 
 Work directly and efficiently. Ask only for a genuinely blocking input. Start by verifying the repository and prototype attachment, then perform the next useful validation task.
 ```
+
+
+## RENXT Stage 6 pilot — source QA update (31 Dec 2026)
+
+**Status:** Active pilot; source-level refinements committed to the working branch. Desktop/mobile browser QA remains blocked by this execution environment. Stage 6 is not complete and no production-readiness claim is made.
+
+- Inspected the uploaded `RENXT-website-prototype.zip`: six HTML pages (`index.html`, `how-it-works.html`, `markets.html`, `trust.html`, `enquire.html`, `owners.html`), shared `styles.css`/`script.js`, README and project/QA notes.
+- Preserved investor-first positioning and secondary owner/agent pathway. Corrected homepage wording that still described an ownership vehicle/company arrangement; it now reflects approved Option C direct fractional ownership. The exact legal mechanism, title registration, rights, fees, distributions, governance, transfer and exit terms remain unverified and subject to client evidence and qualified counsel approval.
+- Code refinements: accessible mobile menu semantics/controls, Escape and link-close behaviour, visible keyboard focus, progressive enhancement for reveal effects, and focused prototype-form success feedback.
+- Static evidence: all six pages parsed; each has a title, one H1 and one main landmark; no duplicate IDs, broken local links, missing image alt attributes or unlabeled input/select/textarea controls found. `node --check script.js` passed; CSS brace counts balanced; revised ZIP integrity test passed.
+- Browser evidence: Playwright Chromium navigation to localhost HTTP and file URLs returned `ERR_BLOCKED_BY_ADMINISTRATOR`; direct headless Chromium DOM dump timed out. Desktop/mobile rendering, menu and form interaction were therefore not browser-verified. No Lighthouse, axe, assistive-technology, user, performance, security or production QA is claimed.
+- Detailed evidence and outstanding retests are in the prototype's `docs/qa-report.md` and `docs/project-progress.md`.
+
+**Next:** Run browser QA in a permitted environment at desktop/intermediate/mobile widths; inspect rendered screenshots and retest navigation, form invalid/success states, keyboard/focus, zoom/reflow and reduced motion. Obtain client/legal evidence before finalising ownership and market claims; replace conceptual imagery and wire forms only after approved assets, privacy wording and secure backend decisions.
+
+**Prototype download:** `RENXT-website-prototype-refined.zip` (supplied as a separate conversation artifact; not stored in this OS repository).
