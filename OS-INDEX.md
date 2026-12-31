@@ -75,3 +75,16 @@ Discover → Define → Explore → Design → Prototype/Build → Validate → 
 
 ## Current status
 Stage 6 — Core OS Completion and Acceptance — is active. The acceptance framework is prepared and real-project testing can begin. Behavioural evidence, pilot outcomes, and cross-environment compatibility must be recorded only when actually tested. No public release or universal production-readiness claim is implied.
+
+
+## Research route selection and stakeholder synthesis
+
+Substantial research uses two lead routes within the existing Research & Strategy specialist:
+- Existing Experience UX Audit / Revamp — diagnose a current product, user friction, root causes, and redesign opportunities.
+- Fresh UX Research / Greenfield — investigate user needs, problem validity, alternatives, product opportunity, future workflows, and phased scope.
+
+Both use the [UX Research & Product Strategy Canvas](06-TEMPLATES/UX-RESEARCH-AND-PRODUCT-STRATEGY-CANVAS.md) as a flexible stakeholder narrative. The routes and evidence-to-decision chain are defined in [04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md](04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md). This is a refinement of existing Stage 3 specialist guidance, not a new stage.
+
+
+## Stage 6 — RENXT fresh client scenario
+- [08-VALIDATION/RENXT-FRESH-CLIENT-SCENARIO.md](08-VALIDATION/RENXT-FRESH-CLIENT-SCENARIO.md) — fresh client-style greenfield discovery and product strategy baseline. It intentionally excludes prior prototype QA claims and clearly records missing evidence, legal/operating gates, phased scope, and what remains untested.

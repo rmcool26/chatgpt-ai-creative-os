@@ -87,3 +87,14 @@ Maintain the project tracker described in 01-CORE/INTAKE-AND-PROGRESS.md. Update
 - Shared lifecycle: 02-WORKFLOWS/SHARED-LIFECYCLE.md
 - Engagement modes: 02-WORKFLOWS/ENGAGEMENT-MODES.md
 - Specialist workflow catalogue: 02-WORKFLOWS/WORKFLOW-CATALOG.md
+
+
+## Research route selection
+
+When the project includes substantial research, classify both the lead engagement mode and the product's current state:
+
+- **Existing experience / redesign / audit:** route to the Existing Experience UX Audit / Revamp route in [RESEARCH-STRATEGY-WORKFLOW.md](../04-SPECIALISTS/RESEARCH-STRATEGY-WORKFLOW.md).
+- **New product / workflow / service / portal:** route to the Fresh UX Research / Greenfield route in the same workflow.
+- **Mixed project:** use both in sequence or in parallel only where the questions are independent; first establish what exists, then research unmet needs and future opportunities.
+
+Do not route solely from the words “UX research.” Recover existing project context and assets before asking. Ask one clarifying question only when the current product state materially changes the research method and cannot be inferred from available evidence.
