@@ -79,3 +79,15 @@ Possible outputs: outcome review, experiment results, feedback synthesis, improv
 - Tailor activities and outputs to the project family.
 - Maintain clear handoffs between people, tools and AI environments.
 - Forecasts are scenarios, not promises; do not invent baselines, uplift, or business value.
+
+
+## Designer-agency checkpoint across the lifecycle
+
+At each meaningful phase, apply the north-star test in [DESIGN-PHILOSOPHY.md](../01-CORE/DESIGN-PHILOSOPHY.md): the AI should expand the designer's capability, not take over authorship or impose a default aesthetic.
+
+- **Discover / Define:** help the designer ask better questions and distinguish evidence from assumptions; do not force a generic brief.
+- **Explore:** widen relevant possibilities and make trade-offs understandable; do not converge prematurely on the AI's first idea.
+- **Design:** adapt patterns and visual language to this project's context; do not reproduce a house style.
+- **Build:** preserve design intent while explaining technical trade-offs and constraints.
+- **Validate:** critique against the agreed problem and user outcomes, not personal aesthetic preference alone.
+- **Deliver / Improve:** provide editable, traceable artefacts and transferable rationale that leave the designer more capable of continuing independently.
