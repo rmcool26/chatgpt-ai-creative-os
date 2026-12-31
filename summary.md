@@ -242,3 +242,12 @@ Both routes use a flexible stakeholder narrative: problem, affected users, evide
 2. Run one audit/revamp pilot and one greenfield research pilot from natural-language briefs in fresh conversations.
 3. Check all 14 Stage 6 acceptance areas with execution evidence.
 4. Continue RENXT browser QA in a permitted environment.
+
+
+## RENXT fresh Stage 6 client scenario — 31 Dec 2026
+
+A new client-style greenfield scenario was run from the currently available RENXT context. Prior prototype QA results were intentionally excluded. Record: [08-VALIDATION/RENXT-FRESH-CLIENT-SCENARIO.md](08-VALIDATION/RENXT-FRESH-CLIENT-SCENARIO.md).
+
+The exercise routes RENXT as a greenfield property ownership platform (investor-first; property owners and agents secondary), preserves Option C direct fractional ownership as the approved direction, and marks the exact legal mechanism, title, rights, permissions, eligibility, fees, distributions, transfer/exit, inventory and launch jurisdictions as unverified. It provides provisional problem framing, roles, research questions, IA, investor/owner/agent journeys, phased scope, critical risk gates and a measurement plan without fabricated baselines.
+
+**Fresh-test boundary:** no previous prototype QA pass/fail claim was reused. The current project did not contain the RENXT source ZIP or application repository, so actual code/browser/accessibility/security/integration testing could not be run. The result is a partial OS strategy-workflow exercise, not a product QA pass or release approval. Next action: supply the current RENXT source archive or repository URL for a clean implementation test.
