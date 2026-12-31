@@ -95,3 +95,62 @@ As scoped: research brief, method plan, source log, competitor matrix, interview
 
 ## Guardrails
 Use current sources for changing facts. Cite material claims. Do not invent interviews, survey results, analytics, market numbers, quotes, uplift, or citations. Avoid false precision and unsupported causal claims. Treat sensitive research data with appropriate consent, minimisation, access, and retention controls.
+
+
+## 4A. Choose the research route
+
+Choose the lead route from the engagement and current product state. The routes can be combined when a project includes both diagnosis and new discovery, but do not force both.
+
+### Route A — Existing experience UX audit / revamp
+Use when a website, portal, app, service, workflow, or product already exists and the task is to understand what should be fixed, retained, simplified, or redesigned.
+
+1. **Context and success:** business model, product purpose, audience, priority tasks, operating context, constraints, decision owners, and outcome measures.
+2. **Current-state inspection:** inspect the actual product and available evidence. Record pages/flows, account or role used, environment, date, viewport, access limits, and what could not be tested. Map the as-is journey.
+3. **Users affected:** identify researched or stakeholder-defined user groups, their goals, context, frequency, capabilities, and dependencies. Make clear who is affected by each issue. Do not invent persona facts.
+4. **Problem and friction inventory:** document observable issue, location/step, expected versus actual behaviour, user consequence, business consequence, frequency/severity if evidenced, and supporting evidence ID.
+5. **Root-cause analysis:** distinguish symptom from cause. State confidence and alternative explanations. A heuristic observation is not proof of actual user behaviour.
+6. **Competitor and benchmark analysis:** inspect relevant direct competitors, adjacent products, established patterns, and workarounds. Compare actual observable experience; do not copy or invent capabilities.
+7. **Opportunity and design decisions:** turn evidence into prioritised opportunities. For each decision show problem/evidence IDs, affected role, rationale, trade-offs, rejected alternatives, and what remains uncertain.
+8. **To-be journey and scope:** map the revised experience, role/system interactions, exception states, dependencies, out-of-scope work, and implementation phases.
+9. **Validation and outcomes:** specify prototype/usability/technical tests and metrics. Use baselines where available; otherwise define instrumentation and baseline collection. Separate expected outcomes from measured outcomes.
+
+### Route B — Fresh UX research / greenfield discovery
+Use when a new product, portal, service, or workflow is being considered and there is no established experience to audit.
+
+1. **Context and research questions:** business opportunity, desired decision, market/geography, assumptions, constraints, and what must be learned before committing.
+2. **Problem discovery:** investigate the situation, jobs, workarounds, unmet needs, risks, and existing alternatives. Do not begin by assuming the proposed solution is correct.
+3. **Users and stakeholders:** identify roles, responsibilities, permissions, goals, triggers, tasks, and relationships. Distinguish actual research participants from hypothesised user groups.
+4. **Evidence and synthesis:** collect source-backed desk research and/or consented primary research. Record methods, sample, dates, limitations, evidence IDs, insights, contradictions, and confidence.
+5. **Current alternatives and competitor landscape:** include direct competitors, adjacent solutions, manual workarounds, internal tools, and doing nothing. Inspect sources and record the comparison basis.
+6. **Product/service opportunity:** define the problem worth solving, value to each role, unmet need, proposition, risks, and differentiation hypothesis.
+7. **Design decisions and future workflows:** map role-based happy paths, decisions, handoffs, exceptions, errors, permissions, and system responsibilities. Explain decisions using evidence or label them as hypotheses.
+8. **MVP and phased scope:** define must-have, should-have, later, and explicitly out-of-scope. Include dependencies, assumptions, risks, non-functional requirements, and release gates.
+9. **Outcome and validation plan:** define user and business success measures, baseline needs, prototype/research tests, instrumentation, and decision criteria before build.
+
+### Required traceability chain
+
+For either route, maintain a visible chain:
+
+**Evidence → Finding → Affected user/role → Insight or root cause → Opportunity → Design/product decision → Scope/phase → Validation method → Outcome measure.**
+
+Assign IDs where the project is substantial (for example E-01, F-01, I-01, D-01, S-01, M-01). Every material design decision must link to supporting evidence or be clearly marked as an assumption/hypothesis. Every major scope item should link to a decision or requirement. Every expected outcome should link to a defined measure and baseline status.
+
+### Minimum stakeholder narrative
+
+The research should answer, in plain language:
+- What is the problem or opportunity?
+- Who is suffering or affected, and in what situation?
+- What evidence shows this?
+- What is happening today (or what alternatives exist)?
+- Why does the problem occur / what is the unmet need?
+- What did we learn from competitors and workarounds?
+- What should we change or create, and why?
+- What are we deliberately not doing?
+- What is included in each phase?
+- How will we validate and measure whether it worked?
+
+### Route-specific quality gates
+
+**Audit route:** No redesign recommendation before documenting the current-state journey and evidence. Prioritise findings by user impact, risk, confidence, and frequency where known. Separate heuristic findings from observed user-test or analytics findings.
+
+**Greenfield route:** No solution-first IA or feature list before framing the problem and researching users, context, and alternatives. Label unvalidated assumptions and define the smallest useful validation step before committing to build.
